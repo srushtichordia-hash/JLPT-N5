@@ -72,7 +72,11 @@ export function GuidedKanjiPad({
 
   const handlePointerDown = (e: React.PointerEvent<SVGSVGElement>) => {
     if (guidedMode && strokes.length > 0 && completedCount >= strokes.length) return;
-    e.currentTarget.setPointerCapture(e.pointerId);
+    try {
+      e.currentTarget.setPointerCapture(e.pointerId);
+    } catch {
+      // Ignore synthetic pointer events without active pointerId
+    }
     drawingRef.current = true;
     setHintMsg(null);
     setErrorFlash(false);

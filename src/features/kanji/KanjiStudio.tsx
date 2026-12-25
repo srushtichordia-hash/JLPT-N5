@@ -95,6 +95,11 @@ export function KanjiStudio({
     fetch(`/kanjivg/${active.codepoint}.svg`)
       .then((r) => (r.ok && r.headers.get('content-type')?.includes('svg') ? r.text() : null))
       .then((txt) => {
+        if (txt && txt.includes('<svg')) return txt;
+        return fetch(`https://raw.githubusercontent.com/KanjiVG/kanjivg/master/kanji/${active.codepoint}.svg`)
+          .then((r2) => (r2.ok ? r2.text() : null));
+      })
+      .then((txt) => {
         if (!cancelled && txt && txt.includes('<svg')) {
           setSvgMarkup(txt);
         }

@@ -28,6 +28,9 @@ export default defineConfig({
         ],
       },
       workbox: {
+        cleanupOutdatedCaches: true,
+        skipWaiting: true,
+        clientsClaim: true,
         globPatterns: ['**/*.{js,css,html,ico,png,svg,json}'],
         globIgnores: ['**/kanjivg/**'],
         maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
