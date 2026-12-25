@@ -1,5 +1,5 @@
-const CACHE_NAME = 'nihongo-os-v2';
-const ASSETS = ['/', '/index.html', '/data/plan.json', '/manifest.json'];
+const CACHE_NAME = 'nihongo-os-v3';
+const ASSETS = ['/', '/index.html', '/data/plan.js', '/data/plan.json', '/manifest.json'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE_NAME).then((c) => c.addAll(ASSETS)));
