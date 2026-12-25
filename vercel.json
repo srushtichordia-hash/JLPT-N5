@@ -1,7 +1,7 @@
 {
   "rewrites": [
     {
-      "source": "/((?!assets/|data/|kanjivg/|sw\\.js|manifest\\.webmanifest|favicon\\.svg).*)",
+      "source": "/((?!api/|assets/|data/|kanjivg/|sw\\.js|manifest\\.webmanifest|favicon\\.svg).*)",
       "destination": "/index.html"
     }
   ],
