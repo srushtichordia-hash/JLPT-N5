@@ -1,11 +1,12 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
-import { Eraser, Layers, Pause, Play, RotateCcw, SkipForward, Volume2 } from 'lucide-react';
+import { useEffect, useMemo, useState } from 'react';
+import { Layers, Pause, Play, RotateCcw, SkipForward, Volume2 } from 'lucide-react';
 import { createInitialFsrsRecord, makeCardId } from '../../domain/fsrs/scheduler';
 import type { FsrsCardRecord, KanjiItem } from '../../domain/types';
 import { db } from '../../db/database';
 import { recordAssessmentResult } from '../../db/actions';
 import type { LoadedCurriculum } from '../../lib/curriculum';
 import { speakJapanese } from '../../lib/speech';
+import { GuidedKanjiPad } from './GuidedKanjiPad';
 
 interface KanjiStudioProps {
   curriculum: LoadedCurriculum;
@@ -65,8 +66,6 @@ export function KanjiStudio({
   const [replayNonce, setReplayNonce] = useState(0);
   const [quizAnswer, setQuizAnswer] = useState('');
   const [quizFb, setQuizFb] = useState<{ ok: boolean; msg: string } | null>(null);
-  const canvasRef = useRef<HTMLCanvasElement | null>(null);
-  const drawingRef = useRef(false);
 
   const queuedIds = useMemo(
     () => new Set(fsrsCards.filter((c) => c.kind === 'kanji').map((c) => c.itemId)),
@@ -152,40 +151,6 @@ export function KanjiStudio({
     setVisibleStrokes(1);
     setReplayNonce((n) => n + 1);
     setIsPlaying(true);
-  };
-
-  const clearCanvas = () => {
-    const cvs = canvasRef.current;
-    if (!cvs) return;
-    const ctx = cvs.getContext('2d');
-    ctx?.clearRect(0, 0, cvs.width, cvs.height);
-  };
-
-  const handlePointerDown = (e: React.PointerEvent<HTMLCanvasElement>) => {
-    const cvs = canvasRef.current;
-    if (!cvs) return;
-    const ctx = cvs.getContext('2d');
-    if (!ctx) return;
-    drawingRef.current = true;
-    const rect = cvs.getBoundingClientRect();
-    ctx.strokeStyle = getComputedStyle(document.documentElement).getPropertyValue('--primary') || '#1E3A5F';
-    ctx.lineWidth = 4;
-    ctx.lineCap = 'round';
-    ctx.beginPath();
-    ctx.moveTo(e.clientX - rect.left, e.clientY - rect.top);
-  };
-
-  const handlePointerMove = (e: React.PointerEvent<HTMLCanvasElement>) => {
-    if (!drawingRef.current || !canvasRef.current) return;
-    const ctx = canvasRef.current.getContext('2d');
-    if (!ctx) return;
-    const rect = canvasRef.current.getBoundingClientRect();
-    ctx.lineTo(e.clientX - rect.left, e.clientY - rect.top);
-    ctx.stroke();
-  };
-
-  const handlePointerUp = () => {
-    drawingRef.current = false;
   };
 
   if (!active) return null;
@@ -405,38 +370,17 @@ export function KanjiStudio({
           </div>
         </div>
 
-        {/* Practice Writing Grid + Reading Check */}
+        {/* Guided Stroke Practice Pad + Reading Check */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-          <div className="subcard-surface p-3.5 space-y-2">
-            <div className="flex items-center justify-between">
-              <span className="text-xs font-bold uppercase" style={{ color: 'var(--muted)' }}>
-                Writing Practice Pad
-              </span>
-              <button
-                type="button"
-                onClick={clearCanvas}
-                className="text-xs flex items-center gap-1 cursor-pointer"
-                style={{ color: 'var(--primary)' }}
-              >
-                <Eraser className="w-3.5 h-3.5" /> Clear
-              </button>
-            </div>
-            <div className="relative w-[180px] h-[180px] mx-auto border rounded-xl overflow-hidden" style={{ borderColor: 'var(--border)', backgroundColor: 'var(--surface)' }}>
-              <span className="font-kanji text-[120px] leading-none absolute inset-0 flex items-center justify-center opacity-10 pointer-events-none select-none">
-                {active.char}
-              </span>
-              <canvas
-                ref={canvasRef}
-                width={180}
-                height={180}
-                onPointerDown={handlePointerDown}
-                onPointerMove={handlePointerMove}
-                onPointerUp={handlePointerUp}
-                onPointerLeave={handlePointerUp}
-                className="relative z-10 touch-none cursor-crosshair"
-              />
-            </div>
-          </div>
+          <GuidedKanjiPad
+            char={active.char}
+            strokes={parsedSvg?.strokes ?? []}
+            numbers={parsedSvg?.numbers ?? []}
+            onCompleteKanji={() => {
+              onToast(`Nice! Completed all ${totalStrokes} strokes for ${active.char}!`);
+              void recordAssessmentResult('kanji', active.id, active.lesson, true);
+            }}
+          />
 
           {active.compounds[0] && (
             <div className="subcard-surface p-3.5 space-y-2.5 flex flex-col justify-between">
