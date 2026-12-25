@@ -2,7 +2,7 @@
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/srushtichordia-hash/jlpt-n4-2027-dashboard)
 
-> **Live Vercel Deployment:** `https://jlpt-n4-2027-dashboard.vercel.app` *(Update this URL with your exact Vercel project URL once deployed from your Vercel dashboard)*
+> **Live Vercel Deployment:** https://nihongo-chi-two.vercel.app/
 
 A production-ready, offline-capable (PWA), **100% free** Japanese learning web app and 185-day JLPT N4 study planner.
 
