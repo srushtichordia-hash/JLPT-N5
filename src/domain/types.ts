@@ -131,6 +131,33 @@ export interface DayCurriculumMap {
   kanjiIds: string[];
 }
 
+export interface ReadingGlossaryItem {
+  word: string;
+  reading: string;
+  meaning: string;
+}
+
+export interface ReadingQuestion {
+  id: string;
+  prompt: string;
+  options: string[];
+  answer: string;
+  explanation: string;
+}
+
+export interface ReadingPassage {
+  id: string;
+  level: 'N5' | 'N4';
+  lesson: number;
+  title: string;
+  kind: 'passage' | 'notice' | 'dialogue';
+  jp: string;
+  furigana: string;
+  en: string;
+  glossary: ReadingGlossaryItem[];
+  questions: ReadingQuestion[];
+}
+
 export interface FsrsCardRecord {
   id: string; // `${kind}:${itemId}`
   kind: CardKind;

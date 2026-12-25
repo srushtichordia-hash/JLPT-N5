@@ -3,6 +3,7 @@ import {
   Award,
   BarChart3,
   BookOpen,
+  BookOpenText,
   Calendar,
   Download,
   Flame,
@@ -17,6 +18,8 @@ import {
   Target,
   Upload,
 } from 'lucide-react';
+import { useLiveQuery } from 'dexie-react-hooks';
+import { db } from './db/database';
 import {
   useAllAssessments,
   useAllDayProgress,
@@ -35,6 +38,8 @@ import { DailySessionView, type NavTab } from './features/daily/DailySessionView
 import { GrammarStudio } from './features/grammar/GrammarStudio';
 import { VocabStudio } from './features/vocab/VocabStudio';
 import { KanjiStudio } from './features/kanji/KanjiStudio';
+import { ReadingStudio } from './features/reading/ReadingStudio';
+import { OnboardingModal } from './features/onboarding/OnboardingModal';
 import { RevisionQueueView } from './features/revision/RevisionQueueView';
 import { AnalyticsView } from './features/analytics/AnalyticsView';
 import { HeatmapCalendarView } from './features/calendar/HeatmapCalendarView';
@@ -82,6 +87,7 @@ const NAV_ITEMS: Array<{ id: NavTab; label: string; icon: React.ComponentType<{ 
   { id: 'grammar', label: 'Grammar', icon: BookOpen },
   { id: 'vocab', label: 'Vocab', icon: Languages },
   { id: 'kanji', label: 'Kanji', icon: GraduationCap },
+  { id: 'reading', label: 'Reading', icon: BookOpenText },
   { id: 'revision', label: 'FSRS Queue', icon: Layers },
   { id: 'analytics', label: 'Analytics', icon: BarChart3 },
   { id: 'calendar', label: 'Heatmap', icon: Calendar },
@@ -97,12 +103,14 @@ function NihongoApp() {
   const [furigana, setFurigana] = useState(true);
   const [toast, setToast] = useState<string | null>(null);
   const [prefsOpen, setPrefsOpen] = useState(false);
+  const [onboardingOpen, setOnboardingOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [creditsOpen, setCreditsOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const [timerPreset, setTimerPreset] = useState<{ mins: number; label: string; nonce: number } | null>(null);
 
   const settings = useUserSettings();
+  const onboardingMeta = useLiveQuery(async () => (await db.meta.get('onboardingDone')) ?? null, []);
   const dayProgress = useAllDayProgress();
   const lessonProgress = useAllLessonProgress();
   const fsrsCards = useAllFsrsCards();
@@ -123,6 +131,12 @@ function NihongoApp() {
     setDraftBudget(settings.dailyBudget);
     setDraftGenki(settings.genkiMode);
   }, [settings]);
+
+  useEffect(() => {
+    if (onboardingMeta === null) {
+      setOnboardingOpen(true);
+    }
+  }, [onboardingMeta]);
 
   useEffect(() => {
     loadCurriculum()
@@ -427,6 +441,13 @@ function NihongoApp() {
               onToast={showToast}
             />
           )}
+          {activeTab === 'reading' && (
+            <ReadingStudio
+              curriculum={curriculum}
+              furiganaEnabled={furigana}
+              onToast={showToast}
+            />
+          )}
           {activeTab === 'revision' && (
             <RevisionQueueView
               curriculum={curriculum}
@@ -506,11 +527,24 @@ function NihongoApp() {
       {prefsOpen && (
         <div className="fixed inset-0 z-50 bg-black/55 backdrop-blur-sm flex items-center justify-center p-4">
           <div className="card-surface max-w-lg w-full p-5 space-y-4">
-            <div className="flex items-center justify-between pb-2" style={{ borderBottom: '1px solid var(--border)' }}>
+              <div className="flex items-center justify-between pb-2" style={{ borderBottom: '1px solid var(--border)' }}>
               <h2 className="text-base font-bold">Study Plan &amp; Backup</h2>
-              <button type="button" onClick={() => setPrefsOpen(false)} className="text-xs underline cursor-pointer">
-                Close
-              </button>
+              <div className="flex items-center gap-3">
+                <button
+                  type="button"
+                  onClick={() => {
+                    setPrefsOpen(false);
+                    setOnboardingOpen(true);
+                  }}
+                  className="text-xs underline cursor-pointer"
+                  style={{ color: 'var(--primary)' }}
+                >
+                  Setup Wizard
+                </button>
+                <button type="button" onClick={() => setPrefsOpen(false)} className="text-xs underline cursor-pointer">
+                  Close
+                </button>
+              </div>
             </div>
             <div className="space-y-3 text-xs">
               <label className="block space-y-1">
@@ -679,6 +713,14 @@ function NihongoApp() {
           </div>
         </div>
       )}
+
+      {/* Onboarding Wizard */}
+      <OnboardingModal
+        open={onboardingOpen}
+        initialSettings={settings}
+        onComplete={(msg) => showToast(msg)}
+        onClose={() => setOnboardingOpen(false)}
+      />
 
       {/* Toast */}
       {toast && (

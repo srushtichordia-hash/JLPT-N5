@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Eraser, Layers, Volume2 } from 'lucide-react';
+import { Eraser, Layers, Pause, Play, RotateCcw, SkipForward, Volume2 } from 'lucide-react';
 import { createInitialFsrsRecord, makeCardId } from '../../domain/fsrs/scheduler';
 import type { FsrsCardRecord, KanjiItem } from '../../domain/types';
 import { db } from '../../db/database';
@@ -12,6 +12,39 @@ interface KanjiStudioProps {
   fsrsCards: FsrsCardRecord[];
   initialFocusId?: string;
   onToast: (msg: string) => void;
+}
+
+interface ParsedKanjiSvg {
+  strokes: { id: string; d: string }[];
+  numbers: { transform: string; text: string }[];
+}
+
+function parseKanjiVgSvg(markup: string | null): ParsedKanjiSvg | null {
+  if (!markup) return null;
+  try {
+    const doc = new DOMParser().parseFromString(markup, 'image/svg+xml');
+    const pathNodes = Array.from(doc.querySelectorAll('g[id^="kvg:StrokePaths_"] path, path[id^="kvg:"]'));
+    const uniquePaths = new Map<string, { id: string; d: string }>();
+    pathNodes.forEach((node, idx) => {
+      const d = node.getAttribute('d');
+      if (!d) return;
+      const id = node.getAttribute('id') || `stroke-${idx + 1}`;
+      if (!uniquePaths.has(id)) {
+        uniquePaths.set(id, { id, d });
+      }
+    });
+    const strokes = Array.from(uniquePaths.values());
+    if (strokes.length === 0) return null;
+
+    const numbers = Array.from(doc.querySelectorAll('g[id^="kvg:StrokeNumbers_"] text')).map((node) => ({
+      transform: node.getAttribute('transform') || '',
+      text: node.textContent?.trim() || '',
+    }));
+
+    return { strokes, numbers };
+  } catch {
+    return null;
+  }
 }
 
 export function KanjiStudio({
@@ -27,6 +60,9 @@ export function KanjiStudio({
   );
   const [level, setLevel] = useState<'ALL' | 'N5' | 'N4'>('ALL');
   const [svgMarkup, setSvgMarkup] = useState<string | null>(null);
+  const [visibleStrokes, setVisibleStrokes] = useState(0);
+  const [isPlaying, setIsPlaying] = useState(false);
+  const [replayNonce, setReplayNonce] = useState(0);
   const [quizAnswer, setQuizAnswer] = useState('');
   const [quizFb, setQuizFb] = useState<{ ok: boolean; msg: string } | null>(null);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
@@ -45,23 +81,78 @@ export function KanjiStudio({
   const active: KanjiItem | undefined =
     curriculum.kanjiById.get(selectedId) ?? filtered[0];
 
+  const parsedSvg = useMemo(() => parseKanjiVgSvg(svgMarkup), [svgMarkup]);
+  const totalStrokes = parsedSvg?.strokes.length ?? active?.strokes ?? 0;
+
   // Lazy-load KanjiVG SVG if cached/present under /kanjivg/{codepoint}.svg
   useEffect(() => {
     if (!active) return;
     setSvgMarkup(null);
+    setIsPlaying(false);
+    setVisibleStrokes(0);
     setQuizFb(null);
     setQuizAnswer('');
     let cancelled = false;
     fetch(`/kanjivg/${active.codepoint}.svg`)
       .then((r) => (r.ok && r.headers.get('content-type')?.includes('svg') ? r.text() : null))
       .then((txt) => {
-        if (!cancelled && txt) setSvgMarkup(txt);
+        if (!cancelled && txt && txt.includes('<svg')) {
+          setSvgMarkup(txt);
+        }
       })
       .catch(() => {});
     return () => {
       cancelled = true;
     };
   }, [active]);
+
+  // Initialize visible stroke count when parsed SVG loads
+  useEffect(() => {
+    if (parsedSvg) {
+      setVisibleStrokes(parsedSvg.strokes.length);
+      setIsPlaying(false);
+    }
+  }, [parsedSvg]);
+
+  // Sequential stroke playback timer
+  useEffect(() => {
+    if (!isPlaying || !parsedSvg) return;
+    if (visibleStrokes >= parsedSvg.strokes.length) {
+      setIsPlaying(false);
+      return;
+    }
+    const timer = window.setTimeout(() => {
+      setVisibleStrokes((prev) => Math.min(prev + 1, parsedSvg.strokes.length));
+    }, 650);
+    return () => window.clearTimeout(timer);
+  }, [isPlaying, visibleStrokes, parsedSvg]);
+
+  const handlePlayPause = () => {
+    if (!parsedSvg) return;
+    if (isPlaying) {
+      setIsPlaying(false);
+      return;
+    }
+    if (visibleStrokes >= parsedSvg.strokes.length) {
+      setVisibleStrokes(1);
+      setReplayNonce((n) => n + 1);
+    }
+    setIsPlaying(true);
+  };
+
+  const handleStep = () => {
+    if (!parsedSvg) return;
+    setIsPlaying(false);
+    setVisibleStrokes((prev) => (prev >= parsedSvg.strokes.length ? 1 : prev + 1));
+    setReplayNonce((n) => n + 1);
+  };
+
+  const handleReplay = () => {
+    if (!parsedSvg) return;
+    setVisibleStrokes(1);
+    setReplayNonce((n) => n + 1);
+    setIsPlaying(true);
+  };
 
   const clearCanvas = () => {
     const cvs = canvasRef.current;
@@ -173,12 +264,52 @@ export function KanjiStudio({
       <div className="lg:col-span-7 card-surface p-4 sm:p-6 space-y-4">
         <div className="flex flex-wrap items-start justify-between gap-3 pb-3" style={{ borderBottom: '1px solid var(--border)' }}>
           <div className="flex items-center gap-4">
-            <div className="relative w-20 h-20 subcard-surface flex items-center justify-center overflow-hidden">
-              {svgMarkup ? (
-                <div
-                  className="w-16 h-16"
-                  dangerouslySetInnerHTML={{ __html: svgMarkup }}
-                />
+            <div className="relative w-24 h-24 subcard-surface flex items-center justify-center overflow-hidden p-1.5">
+              {parsedSvg ? (
+                <svg viewBox="0 0 109 109" className="w-full h-full">
+                  <style>{`@keyframes kanjivg-draw { to { stroke-dashoffset: 0; } }`}</style>
+                  {/* Ghosted guide strokes */}
+                  <g style={{ fill: 'none', stroke: 'currentColor', strokeWidth: 3, strokeLinecap: 'round', strokeLinejoin: 'round', opacity: 0.14 }}>
+                    {parsedSvg.strokes.map((s) => (
+                      <path key={`bg-${s.id}`} d={s.d} />
+                    ))}
+                  </g>
+                  {/* Revealed & animated strokes */}
+                  <g style={{ fill: 'none', strokeWidth: 3.5, strokeLinecap: 'round', strokeLinejoin: 'round' }}>
+                    {parsedSvg.strokes.slice(0, visibleStrokes).map((s, idx) => {
+                      const isCurrent = idx === visibleStrokes - 1;
+                      return (
+                        <path
+                          key={isCurrent ? `${s.id}-${replayNonce}` : s.id}
+                          d={s.d}
+                          pathLength={1}
+                          style={{
+                            stroke: isCurrent ? 'var(--primary)' : 'var(--text)',
+                            ...(isCurrent
+                              ? {
+                                  strokeDasharray: 1,
+                                  strokeDashoffset: 1,
+                                  animation: 'kanjivg-draw 500ms ease-out forwards',
+                                }
+                              : {}),
+                          }}
+                        />
+                      );
+                    })}
+                  </g>
+                  {/* Stroke numbers */}
+                  <g style={{ fontSize: 8, fontWeight: 700 }}>
+                    {parsedSvg.numbers.slice(0, visibleStrokes).map((num, idx) => (
+                      <text
+                        key={`num-${idx}`}
+                        transform={num.transform}
+                        style={{ fill: idx === visibleStrokes - 1 ? 'var(--primary)' : 'var(--muted)' }}
+                      >
+                        {num.text}
+                      </text>
+                    ))}
+                  </g>
+                </svg>
               ) : (
                 <span className="font-kanji text-5xl font-bold">{active.char}</span>
               )}
@@ -196,6 +327,36 @@ export function KanjiStudio({
                   <strong>Kun&apos;yomi:</strong> {active.kunyomi.join('・') || '—'}
                 </span>
               </div>
+              {parsedSvg && (
+                <div className="flex flex-wrap items-center gap-1.5 mt-2">
+                  <button
+                    type="button"
+                    onClick={handlePlayPause}
+                    className="px-2 py-1 rounded-lg text-[11px] font-semibold cursor-pointer flex items-center gap-1"
+                    style={{ backgroundColor: 'var(--primary)', color: 'var(--primary-fg)' }}
+                  >
+                    {isPlaying ? <Pause className="w-3 h-3" /> : <Play className="w-3 h-3" />}
+                    {isPlaying ? 'Pause' : 'Play'}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={handleStep}
+                    className="subcard-surface px-2 py-1 rounded-lg text-[11px] font-semibold cursor-pointer flex items-center gap-1"
+                  >
+                    <SkipForward className="w-3 h-3" /> Step
+                  </button>
+                  <button
+                    type="button"
+                    onClick={handleReplay}
+                    className="subcard-surface px-2 py-1 rounded-lg text-[11px] font-semibold cursor-pointer flex items-center gap-1"
+                  >
+                    <RotateCcw className="w-3 h-3" /> Replay
+                  </button>
+                  <span className="text-[11px] font-semibold ml-1" style={{ color: 'var(--muted)' }}>
+                    Stroke {visibleStrokes} / {totalStrokes}
+                  </span>
+                </div>
+              )}
             </div>
           </div>
           <button

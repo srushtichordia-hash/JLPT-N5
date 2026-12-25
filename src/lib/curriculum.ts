@@ -3,6 +3,7 @@ import type {
   GrammarConcept,
   KanjiItem,
   PlanDataset,
+  ReadingPassage,
   VocabItem,
 } from '../domain/types';
 
@@ -11,10 +12,12 @@ export interface LoadedCurriculum {
   grammar: GrammarConcept[];
   vocab: VocabItem[];
   kanji: KanjiItem[];
+  reading: ReadingPassage[];
   dayMap: DayCurriculumMap[];
   grammarById: Map<string, GrammarConcept>;
   vocabById: Map<string, VocabItem>;
   kanjiById: Map<string, KanjiItem>;
+  readingById: Map<string, ReadingPassage>;
   dayMapByDay: Map<number, DayCurriculumMap>;
 }
 
@@ -28,11 +31,12 @@ async function fetchJson<T>(url: string): Promise<T> {
 
 export async function loadCurriculum(): Promise<LoadedCurriculum> {
   if (cached) return cached;
-  const [plan, grammar, vocab, kanji, dayMap] = await Promise.all([
+  const [plan, grammar, vocab, kanji, reading, dayMap] = await Promise.all([
     fetchJson<PlanDataset>('/data/plan.json'),
     fetchJson<GrammarConcept[]>('/data/grammar.json'),
     fetchJson<VocabItem[]>('/data/vocab.json'),
     fetchJson<KanjiItem[]>('/data/kanji.json'),
+    fetchJson<ReadingPassage[]>('/data/reading.json'),
     fetchJson<DayCurriculumMap[]>('/data/day_map.json'),
   ]);
 
@@ -41,10 +45,12 @@ export async function loadCurriculum(): Promise<LoadedCurriculum> {
     grammar,
     vocab,
     kanji,
+    reading,
     dayMap,
     grammarById: new Map(grammar.map((g) => [g.id, g])),
     vocabById: new Map(vocab.map((v) => [v.id, v])),
     kanjiById: new Map(kanji.map((k) => [k.id, k])),
+    readingById: new Map(reading.map((r) => [r.id, r])),
     dayMapByDay: new Map(dayMap.map((m) => [m.day, m])),
   };
   return cached;

@@ -1,0 +1,678 @@
+[
+  {
+    "id": "r-01",
+    "level": "N5",
+    "lesson": 2,
+    "title": "カフェでの ちゅうもん (At a Cafe)",
+    "kind": "dialogue",
+    "jp": "てんいん：いらっしゃいませ。なにに なさいますか。\nアキラ：ホットコーヒーを ください。いくらですか。\nてんいん：400えんです。\nアキラ：じゃ、あの パンも ひとつ ください。ぜんぶで いくらですか。\nてんいん：パンは 250えんですから、ぜんぶで 650えんです。",
+    "furigana": "てんいん：いらっしゃいませ。なにに なさいますか。\nアキラ：ホットコーヒーを ください。いくらですか。\nてんいん：よんひゃくえんです。\nアキラ：じゃ、あの パンも ひとつ ください。ぜんぶで いくらですか。\nてんいん：パンは にひゃくごじゅうえんですから、ぜんぶで ろっぴゃくごじゅうえんです。",
+    "en": "Clerk: Welcome. What would you like?\nAkira: A hot coffee, please. How much is it?\nClerk: It's 400 yen.\nAkira: Then, one of that bread too, please. How much in total?\nClerk: The bread is 250 yen, so it's 650 yen in total.",
+    "glossary": [
+      {
+        "word": "てんいん",
+        "reading": "てんいん",
+        "meaning": "shop clerk"
+      },
+      {
+        "word": "ひとつ",
+        "reading": "ひとつ",
+        "meaning": "one (item)"
+      },
+      {
+        "word": "ぜんぶで",
+        "reading": "ぜんぶで",
+        "meaning": "in total"
+      },
+      {
+        "word": "いくら",
+        "reading": "いくら",
+        "meaning": "how much"
+      }
+    ],
+    "questions": [
+      {
+        "id": "rq-01-1",
+        "prompt": "アキラさんは なにを かいましたか。",
+        "options": [
+          "コーヒーだけ",
+          "パンだけ",
+          "コーヒーと パン",
+          "おちゃと パン"
+        ],
+        "answer": "コーヒーと パン",
+        "explanation": "Akira ordered ホットコーヒー and あの パンも ひとつ."
+      },
+      {
+        "id": "rq-01-2",
+        "prompt": "パンは ひとつ いくらですか。",
+        "options": [
+          "250えん",
+          "400えん",
+          "650えん",
+          "500えん"
+        ],
+        "answer": "250えん",
+        "explanation": "The clerk says パンは 250えんです."
+      },
+      {
+        "id": "rq-01-3",
+        "prompt": "ぜんぶで いくら はらいますか。",
+        "options": [
+          "400えん",
+          "550えん",
+          "650えん",
+          "750えん"
+        ],
+        "answer": "650えん",
+        "explanation": "400 yen + 250 yen = 650 yen (ぜんぶで 650えんです)."
+      }
+    ]
+  },
+  {
+    "id": "r-02",
+    "level": "N5",
+    "lesson": 4,
+    "title": "としょかんの ごあんない (Library Hours Notice)",
+    "kind": "notice",
+    "jp": "さくら としょかん\nあいている じかん：\nげつようび〜きんようび：9:00〜19:00\nどようび：10:00〜17:00\nやすみ：にちようび・しゅくじつ\n※ほんは ひとり 5さつまで 2しゅうかん かりられます。",
+    "furigana": "さくら としょかん\nあいている じかん：\nげつようび〜きんようび：くじ〜しちじ（19じ）\nどようび：じゅうじ〜ごじ（17じ）\nやすみ：にちようび・しゅくじつ\n※ほんは ひとり ごさつまで にしゅうかん かりられます。",
+    "en": "Sakura Library\nOpening Hours:\nMon–Fri: 9:00–19:00\nSat: 10:00–17:00\nClosed: Sundays & National Holidays\n*You may borrow up to 5 books per person for 2 weeks.",
+    "glossary": [
+      {
+        "word": "あいている",
+        "reading": "あいている",
+        "meaning": "open"
+      },
+      {
+        "word": "しゅくじつ",
+        "reading": "しゅくじつ",
+        "meaning": "national holiday"
+      },
+      {
+        "word": "さつ",
+        "reading": "さつ",
+        "meaning": "counter for books"
+      },
+      {
+        "word": "かりる",
+        "reading": "かりる",
+        "meaning": "to borrow"
+      }
+    ],
+    "questions": [
+      {
+        "id": "rq-02-1",
+        "prompt": "どようびは なんじから なんじまで あいていますか。",
+        "options": [
+          "9:00〜19:00",
+          "10:00〜17:00",
+          "9:00〜17:00",
+          "やすみです"
+        ],
+        "answer": "10:00〜17:00",
+        "explanation": "Saturday hours are listed as 10:00〜17:00."
+      },
+      {
+        "id": "rq-02-2",
+        "prompt": "としょかんの やすみは いつですか。",
+        "options": [
+          "げつようび",
+          "どようび",
+          "にちようびと しゅくじつ",
+          "まいにち あいています"
+        ],
+        "answer": "にちようびと しゅくじつ",
+        "explanation": "やすみ specifies Sundays and national holidays."
+      },
+      {
+        "id": "rq-02-3",
+        "prompt": "ひとりで ほんを なんさつ かりられますか。",
+        "options": [
+          "2さつまで",
+          "5さつまで",
+          "10さつまで",
+          "3さつまで"
+        ],
+        "answer": "5さつまで",
+        "explanation": "ひとり 5さつまで 2しゅうかん かりられます."
+      }
+    ]
+  },
+  {
+    "id": "r-03",
+    "level": "N5",
+    "lesson": 6,
+    "title": "だいがくの プール・ルール (Pool Rules)",
+    "kind": "notice",
+    "jp": "プールの おやくそく\n1. はいる まえに、シャワーを あびてください。\n2. プールの中で たべたり、のんだり してはいけません。\n3. しゃしんを とってはいけません。\n4. げんきが ない ときは、およがないでください。",
+    "furigana": "プールの おやくそく\n1. はいる まえに、シャワーを あびてください。\n2. プールのなかで たべたり、のんだり してはいけません。\n3. しゃしんを とってはいけません。\n4. げんきが ない ときは、およがないでください。",
+    "en": "Pool Rules\n1. Please take a shower before entering.\n2. You must not eat or drink inside the pool.\n3. You must not take photos.\n4. When you don't feel well, please do not swim.",
+    "glossary": [
+      {
+        "word": "はいる",
+        "reading": "はいる",
+        "meaning": "to enter"
+      },
+      {
+        "word": "あびる",
+        "reading": "あびる",
+        "meaning": "to take (a shower)"
+      },
+      {
+        "word": "〜てはいけません",
+        "reading": "てはいけません",
+        "meaning": "must not"
+      },
+      {
+        "word": "およぐ",
+        "reading": "およぐ",
+        "meaning": "to swim"
+      }
+    ],
+    "questions": [
+      {
+        "id": "rq-03-1",
+        "prompt": "プールに はいる まえに なにを しますか。",
+        "options": [
+          "しゃしんを とります",
+          "シャワーを あびます",
+          "みずを のみます",
+          "ごはんを たべます"
+        ],
+        "answer": "シャワーを あびます",
+        "explanation": "Rule 1 says はいる まえに、シャワーを あびてください."
+      },
+      {
+        "id": "rq-03-2",
+        "prompt": "プールの中で してもいい ことは どれですか。",
+        "options": [
+          "しゃしんを とる",
+          "パンを たべる",
+          "およぐ（げんきな とき）",
+          "ジュースを のむ"
+        ],
+        "answer": "およぐ（げんきな とき）",
+        "explanation": "Eating/drinking and taking photos are prohibited; swimming when healthy is allowed."
+      }
+    ]
+  },
+  {
+    "id": "r-04",
+    "level": "N5",
+    "lesson": 9,
+    "title": "きのうの どようび (Saturday Diary)",
+    "kind": "passage",
+    "jp": "きのうは いい てんきでした。あさ ともだちの ユキさんと こうえんへ いって、さんぽしました。ひるに えきの そばの ちいさい レストランで カレーを たべました。すこし からかったですが、とても おいしかったです。ごごは うちへ かえって、あたらしい にほんごの ほんを よみました。たのしい いちにちでした。",
+    "furigana": "きのうは いい てんきでした。あさ ともだちの ユキさんと こうえんへ いって、さんぽしました。ひるに えきの そばの ちいさい レストランで カレーを たべました。すこし からかったですが、とても おいしかったです。ごごは うちへ かえって、あたらしい にほんごの ほんを よみました。たのしい いちにちでした。",
+    "en": "The weather was nice yesterday. In the morning I went to the park with my friend Yuki and took a walk. At noon we ate curry at a small restaurant near the station. It was a little spicy, but very delicious. In the afternoon I went home and read a new Japanese book. It was a fun day.",
+    "glossary": [
+      {
+        "word": "さんぽする",
+        "reading": "さんぽする",
+        "meaning": "to take a walk"
+      },
+      {
+        "word": "そば",
+        "reading": "そば",
+        "meaning": "near; beside"
+      },
+      {
+        "word": "からい",
+        "reading": "からい",
+        "meaning": "spicy"
+      },
+      {
+        "word": "いちにち",
+        "reading": "いちにち",
+        "meaning": "one day / whole day"
+      }
+    ],
+    "questions": [
+      {
+        "id": "rq-04-1",
+        "prompt": "あさ、だれと こうえんへ いきましたか。",
+        "options": [
+          "かぞくと",
+          "ひとりで",
+          "ユキさんと",
+          "せんせいと"
+        ],
+        "answer": "ユキさんと",
+        "explanation": "Text states ともだちの ユキさんと こうえんへ いって."
+      },
+      {
+        "id": "rq-04-2",
+        "prompt": "カレーは どうでしたか。",
+        "options": [
+          "あまくて おいしかったです",
+          "からくて おいしかったです",
+          "からくなかったです",
+          "あまり おいしくなかったです"
+        ],
+        "answer": "からくて おいしかったです",
+        "explanation": "すこし からかったですが、とても おいしかったです."
+      },
+      {
+        "id": "rq-04-3",
+        "prompt": "ごご、なにを しましたか。",
+        "options": [
+          "えいがを みました",
+          "さんぽしました",
+          "ほんを よみました",
+          "かいものを しました"
+        ],
+        "answer": "ほんを よみました",
+        "explanation": "ごごは うちへ かえって、あたらしい にほんごの ほんを よみました."
+      }
+    ]
+  },
+  {
+    "id": "r-05",
+    "level": "N5",
+    "lesson": 12,
+    "title": "ふゆやすみの よてい (Winter Break Plans)",
+    "kind": "passage",
+    "jp": "らいしゅうから ふゆやすみです。わたしは ほっかいどうへ りょこうする つもりです。ほっかいどうは いま とても さむいので、あたたかい コートと てぶくろを もっていきます。ゆきの なかで しゃしんを とったり、おいしい ラーメンを たべたり したいです。かぜを ひかないように、まいにち あたたかくして ねる ほうが いいですね。",
+    "furigana": "らいしゅうから ふゆやすみです。わたしは ほっかいどうへ りょこうする つもりです。ほっかいどうは いま とても さむいので、あたたかい コートと てぶくろを もっていきます。ゆきの なかで しゃしんを とったり、おいしい ラーメンを たべたり したいです。かぜを ひかないように、まいにち あたたかくして ねる ほうが いいですね。",
+    "en": "Winter break starts next week. I plan to travel to Hokkaido. Because Hokkaido is very cold now, I will bring a warm coat and gloves. I want to do things like take photos in the snow and eat delicious ramen. To avoid catching a cold, I should stay warm and sleep well every day.",
+    "glossary": [
+      {
+        "word": "つもり",
+        "reading": "つもり",
+        "meaning": "intention; plan"
+      },
+      {
+        "word": "あたたかい",
+        "reading": "あたたかい",
+        "meaning": "warm"
+      },
+      {
+        "word": "てぶくろ",
+        "reading": "てぶくろ",
+        "meaning": "gloves"
+      },
+      {
+        "word": "かぜを ひく",
+        "reading": "かぜを ひく",
+        "meaning": "to catch a cold"
+      }
+    ],
+    "questions": [
+      {
+        "id": "rq-05-1",
+        "prompt": "なぜ あたたかい コートを もっていきますか。",
+        "options": [
+          "あついから",
+          "ほっかいどうが さむいから",
+          "かぜを ひいたから",
+          "やすいから"
+        ],
+        "answer": "ほっかいどうが さむいから",
+        "explanation": "ほっかいどうは いま とても さむいので."
+      },
+      {
+        "id": "rq-05-2",
+        "prompt": "この ひとが ほっかいどうで したい ことは どれですか。",
+        "options": [
+          "うみで およぐ",
+          "しゃしんを とる・ラーメンを たべる",
+          "やまに のぼる",
+          "てがみを かく"
+        ],
+        "answer": "しゃしんを とる・ラーメンを たべる",
+        "explanation": "Uses 〜たり〜たりしたい for photos in the snow and ramen."
+      }
+    ]
+  },
+  {
+    "id": "r-06",
+    "level": "N4",
+    "lesson": 14,
+    "title": "プレゼントの そうだん (Gift Advice Dialogue)",
+    "kind": "dialogue",
+    "jp": "ミカ：来週、母の たんじょうびなんですけど、なにを あげたら いいと思いますか。\nケン：お母さんは どんな ものが すきですか。\nミカ：お茶を のむのが すきで、まいあさ かならず のみます。\nケン：それなら、きれいな ゆのみを あげてみたら どうですか。きっと よろこぶかもしれませんよ。\nミカ：いい アイデアですね！あした デパートで さがしてみます。",
+    "furigana": "ミカ：らいしゅう、ははの たんじょうびなんですけど、なにを あげたら いいとおもいますか。\nケン：おかあさんは どんな ものが すきですか。\nミカ：おちゃを のむのが すきで、まいあさ かならず のみます。\nケン：それなら、きれいな ゆのみを あげてみたら どうですか。きっと よろこぶかもしれませんよ。\nミカ：いい アイデアですね！あした デパートで さがしてみます。",
+    "en": "Mika: Next week is my mother's birthday—what do you think I should give her?\nKen: What kind of things does your mother like?\nMika: She likes drinking tea, and drinks it every morning without fail.\nKen: If that's the case, why not try giving her a pretty teacup? She might be delighted.\nMika: That's a great idea! I'll try looking for one at the department store tomorrow.",
+    "glossary": [
+      {
+        "word": "かならず",
+        "reading": "かならず",
+        "meaning": "without fail; always"
+      },
+      {
+        "word": "ゆのみ",
+        "reading": "ゆのみ",
+        "meaning": "Japanese teacup"
+      },
+      {
+        "word": "よろこぶ",
+        "reading": "よろこぶ",
+        "meaning": "to be glad / delighted"
+      },
+      {
+        "word": "さがす",
+        "reading": "さがす",
+        "meaning": "to look for"
+      }
+    ],
+    "questions": [
+      {
+        "id": "rq-06-1",
+        "prompt": "ミカさんの お母さんは なにが すきですか。",
+        "options": [
+          "コーヒー",
+          "お茶",
+          "パン",
+          "えいが"
+        ],
+        "answer": "お茶",
+        "explanation": "Mika says お茶を のむのが すきで."
+      },
+      {
+        "id": "rq-06-2",
+        "prompt": "ケンさんは なにを あげる ように すすめましたか。",
+        "options": [
+          "花",
+          "ほん",
+          "ゆのみ",
+          "ケーキ"
+        ],
+        "answer": "ゆのみ",
+        "explanation": "Ken suggests きれいな ゆのみを あげてみたら どうですか."
+      },
+      {
+        "id": "rq-06-3",
+        "prompt": "ミカさんは あした なにを しますか。",
+        "options": [
+          "りょうりを つくる",
+          "デパートへ さがしに いく",
+          "母に 電話する",
+          "インターネットで かう"
+        ],
+        "answer": "デパートへ さがしに いく",
+        "explanation": "あした デパートで さがしてみます."
+      }
+    ]
+  },
+  {
+    "id": "r-07",
+    "level": "N4",
+    "lesson": 16,
+    "title": "アパートの おしらせ (Apartment Notice)",
+    "kind": "notice",
+    "jp": "じゅうみんの みなさまへ\nらいしゅうの げつようび（5月10日）の ごぜん 9じから 11じまで、アパートの かいだんと ろうかの そうじを おこないます。\nその あいだ、すこし おとが うるさくなる かもしれません。\nまた、げんかんの まえに じてんしゃを おかないように してください。\nごきょうりょくを おねがいします。",
+    "furigana": "じゅうみんの みなさまへ\nらいしゅうの げつようび（ごがつとおか）の ごぜん くじから じゅういちじまで、アパートの かいだんと ろうかの そうじを おこないます。\nその あいだ、すこし おとが うるさくなる かもしれません。\nまた、げんかんの まえに じてんしゃを おかないように してください。\nごきょうりょくを おねがいします。",
+    "en": "To All Residents,\nNext Monday (May 10), from 9:00 AM to 11:00 AM, cleaning of the apartment stairs and hallways will take place.\nDuring that time, it may become a little noisy.\nAlso, please make sure not to park bicycles in front of the entrance.\nThank you for your cooperation.",
+    "glossary": [
+      {
+        "word": "じゅうみん",
+        "reading": "じゅうみん",
+        "meaning": "resident"
+      },
+      {
+        "word": "ろうか",
+        "reading": "ろうか",
+        "meaning": "hallway"
+      },
+      {
+        "word": "げんかん",
+        "reading": "げんかん",
+        "meaning": "building entrance"
+      },
+      {
+        "word": "きょうりょく",
+        "reading": "きょうりょく",
+        "meaning": "cooperation"
+      }
+    ],
+    "questions": [
+      {
+        "id": "rq-07-1",
+        "prompt": "そうじは いつ おこないますか。",
+        "options": [
+          "5月10日の ごぜん",
+          "5月10日の ごご",
+          "どようびの あさ",
+          "まいしゅう げつようび"
+        ],
+        "answer": "5月10日の ごぜん",
+        "explanation": "5月10日 ごぜん 9じ〜11じ."
+      },
+      {
+        "id": "rq-07-2",
+        "prompt": "どこを そうじしますか。",
+        "options": [
+          "へやの なか",
+          "かいだんと ろうか",
+          "ちゅうしゃじょう",
+          "こうえん"
+        ],
+        "answer": "かいだんと ろうか",
+        "explanation": "アパートの かいだんと ろうかの そうじ."
+      },
+      {
+        "id": "rq-07-3",
+        "prompt": "じゅうみんは なにに きを つけますか。",
+        "options": [
+          "まどを あけない",
+          "げんかんの まえに じてんしゃを おかない",
+          "ごみは ださない",
+          "へやに いない"
+        ],
+        "answer": "げんかんの まえに じてんしゃを おかない",
+        "explanation": "げんかんの まえに じてんしゃを おかないように してください."
+      }
+    ]
+  },
+  {
+    "id": "r-08",
+    "level": "N4",
+    "lesson": 18,
+    "title": "わたしの アルバイト (Part-Time Job Essay)",
+    "kind": "passage",
+    "jp": "わたしは しゅうに さんかい、えきの ちかくの パンやで アルバイトを しています。みせに はいると、いい においが します。きのう、あさ はやく ついたので、かぎを あけようと しましたが、もう ドアが あいていました。てんちょうが はやく きて、パンを やいて くれていたのです。いそがしい じかんに、おきゃくさんの おつりを まちがえて しまいましたが、てんちょうが 「だいじょうぶだよ」と いってくれて、ほっと しました。",
+    "furigana": "わたしは しゅうに さんかい、えきの ちかくの パンやで アルバイトを しています。みせに はいると、いい においが します。きのう、あさ はやく ついたので、かぎを あけようと しましたが、もう ドアが あいていました。てんちょうが はやく きて、パンを やいて くれていたのです。いそがしい じかんに、おきゃくさんの おつりを まちがえて しまいましたが、てんちょうが 「だいじょうぶだよ」と いってくれて、ほっと しました。",
+    "en": "I work part-time three times a week at a bakery near the station. Whenever I enter the shop, it smells wonderful. Yesterday I arrived early and tried to unlock the door, but it was already open. The manager had come early and baked bread for us. During the rush hour I accidentally gave a customer the wrong change, but the manager kindly said 'It's okay,' and I felt relieved.",
+    "glossary": [
+      {
+        "word": "におい",
+        "reading": "におい",
+        "meaning": "smell / aroma"
+      },
+      {
+        "word": "てんちょう",
+        "reading": "てんちょう",
+        "meaning": "store manager"
+      },
+      {
+        "word": "やく",
+        "reading": "やく",
+        "meaning": "to bake"
+      },
+      {
+        "word": "おつり",
+        "reading": "おつり",
+        "meaning": "change (money)"
+      }
+    ],
+    "questions": [
+      {
+        "id": "rq-08-1",
+        "prompt": "なぜ きのう ドアが もう あいていましたか。",
+        "options": [
+          "わすれていたから",
+          "てんちょうが はやく きていたから",
+          "どろぼうが はいったから",
+          "こわれていたから"
+        ],
+        "answer": "てんちょうが はやく きていたから",
+        "explanation": "てんちょうが はやく きて、パンを やいてくれていたのです."
+      },
+      {
+        "id": "rq-08-2",
+        "prompt": "いそがしい とき、どんな しっぱいを しましたか。",
+        "options": [
+          "パンを おとした",
+          "かぎを わすれた",
+          "おつりを まちがえた",
+          "おそく ついた"
+        ],
+        "answer": "おつりを まちがえた",
+        "explanation": "おきゃくさんの おつりを まちがえてしまいました."
+      },
+      {
+        "id": "rq-08-3",
+        "prompt": "「ほっと しました」は どんな きもちですか。",
+        "options": [
+          "おこった",
+          "あんしんした",
+          "かなしかった",
+          "おどろいた"
+        ],
+        "answer": "あんしんした",
+        "explanation": "ほっと する means to breathe a sigh of relief (あんしんする)."
+      }
+    ]
+  },
+  {
+    "id": "r-09",
+    "level": "N4",
+    "lesson": 20,
+    "title": "にほんご クラスの メール (Polite Email Notice)",
+    "kind": "notice",
+    "jp": "がくせいの みなさま\nおつかれさまです。たなかです。\nらいしゅうの すいようびの じゅぎょうについて おしらせします。\nわたしは しゅっちょうで とうきょうへ まいるため、じゅぎょうの へやが 203ごうしつに かわります。\nどなたが でられるか かくにんしたいので、げつようびまでに この メールへ れんらくを いただけますか。\nどうぞ よろしく おねがいいたします。",
+    "furigana": "がくせいの みなさま\nおつかれさまです。たなかです。\nらいしゅうの すいようびの じゅぎょうについて おしらせします。\nわたしは しゅっちょうで とうきょうへ まいるため、じゅぎょうの へやが にひゃくさんごうしつに かわります。\nどなたが でられるか かくにんしたいので、げつようびまでに この メールへ れんらくを いただけますか。\nどうぞ よろしく おねがいいたします。",
+    "en": "Dear Students,\nThank you for your hard work. This is Tanaka.\nI am writing regarding next Wednesday's class.\nBecause I will be traveling to Tokyo on a business trip, the classroom will change to Room 203.\nI would like to confirm who can attend, so could you please reply to this email by Monday?\nThank you very much.",
+    "glossary": [
+      {
+        "word": "しゅっちょう",
+        "reading": "しゅっちょう",
+        "meaning": "business trip"
+      },
+      {
+        "word": "まいる",
+        "reading": "まいる",
+        "meaning": "humble form of 行く/来る"
+      },
+      {
+        "word": "かくにん",
+        "reading": "かくにん",
+        "meaning": "confirmation"
+      },
+      {
+        "word": "〜ごうしつ",
+        "reading": "ごうしつ",
+        "meaning": "room number"
+      }
+    ],
+    "questions": [
+      {
+        "id": "rq-09-1",
+        "prompt": "なぜ へやが かわりますか。",
+        "options": [
+          "そうじが あるから",
+          "たなかせんせいが しゅっちょうだから",
+          "がくせいが おおいから",
+          "パソコンが こわれたから"
+        ],
+        "answer": "たなかせんせいが しゅっちょうだから",
+        "explanation": "しゅっちょうで とうきょうへ まいるため."
+      },
+      {
+        "id": "rq-09-2",
+        "prompt": "がくせいは いつまでに れんらくしますか。",
+        "options": [
+          "すいようびまで",
+          "げつようびまで",
+          "こんしゅうの きんようび",
+          "らいしゅうの どようび"
+        ],
+        "answer": "げつようびまで",
+        "explanation": "げつようびまでに この メールへ れんらくを いただけますか."
+      },
+      {
+        "id": "rq-09-3",
+        "prompt": "「まいる」は だれの うごきですか。",
+        "options": [
+          "がくせい",
+          "たなかせんせい",
+          "しゃちょう",
+          "ともだち"
+        ],
+        "answer": "たなかせんせい",
+        "explanation": "まいる is humble (謙譲語/丁重語) describing the writer Tanaka's own trip."
+      }
+    ]
+  },
+  {
+    "id": "r-10",
+    "level": "N4",
+    "lesson": 23,
+    "title": "にほんごを つづける ために (Capstone Essay)",
+    "kind": "passage",
+    "jp": "にほんごを はじめた とき、かんじが むずかしくて たいへんでした。まえは せんせいに まいにち かんじを かかせられましたが、いまは じぶんから まいにち 15ふん よむ ことに しています。はじめは ニュースが ぜんぜん わかりませんでしたが、だんだん キーワードが わかる ように なりました。しけんに ごうかくする ことも だいじですが、これからも にほんの ほんや ポッドキャストを たのしむ ことを つづけたいと おもっています。",
+    "furigana": "にほんごを はじめた とき、かんじが むずかしくて たいへんでした。まえは せんせいに まいにち かんじを かかせられましたが、いまは じぶんから まいにち じゅうごふん よむ ことに しています。はじめは ニュースが ぜんぜん わかりませんでしたが、だんだん キーワードが わかる ように なりました。しけんに ごうかくする ことも だいじですが、これからも にほんの ほんや ポッドキャストを たのしむ ことを つづけたいと おもっています。",
+    "en": "When I started Japanese, kanji was difficult and tough. Before, I was made by my teacher to write kanji every day, but now I make it a habit on my own to read for 15 minutes daily. At first I couldn't understand the news at all, but gradually I became able to catch key words. Passing the exam is important too, but from now on I want to keep enjoying Japanese books and podcasts.",
+    "glossary": [
+      {
+        "word": "かかせられる",
+        "reading": "かかせられる",
+        "meaning": "be made to write (causative-passive)"
+      },
+      {
+        "word": "ことにしている",
+        "reading": "ことにしている",
+        "meaning": "make it a personal rule"
+      },
+      {
+        "word": "だんだん",
+        "reading": "だんだん",
+        "meaning": "gradually"
+      },
+      {
+        "word": "ようになる",
+        "reading": "ようになる",
+        "meaning": "reach a point where / become able to"
+      }
+    ],
+    "questions": [
+      {
+        "id": "rq-10-1",
+        "prompt": "この ひとは いま、まいにち なにを することに していますか。",
+        "options": [
+          "1じかん かんじを かく",
+          "15ふん にほんごを よむ",
+          "ポッドキャストを つくる",
+          "テストを うける"
+        ],
+        "answer": "15ふん にほんごを よむ",
+        "explanation": "じぶんから まいにち 15ふん よむ ことに しています."
+      },
+      {
+        "id": "rq-10-2",
+        "prompt": "ニュースは どう かわりましたか。",
+        "options": [
+          "むずかしく なった",
+          "ぜんぜん わからない",
+          "だんだん キーワードが わかるように なった",
+          "きかなく なった"
+        ],
+        "answer": "だんだん キーワードが わかるように なった",
+        "explanation": "だんだん キーワードが わかる ように なりました."
+      },
+      {
+        "id": "rq-10-3",
+        "prompt": "「かかせられました」の いみは どれですか。",
+        "options": [
+          "かきたかった",
+          "かく ように いわれて かいた",
+          "かいて もらった",
+          "かかなかった"
+        ],
+        "answer": "かく ように いわれて かいた",
+        "explanation": "Causative-passive (〜させられる) means being made/forced to do something."
+      }
+    ]
+  }
+]

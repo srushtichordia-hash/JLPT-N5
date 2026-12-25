@@ -1,8 +1,9 @@
-import { useMemo } from 'react';
+import { useMemo, useState } from 'react';
 import {
   ArrowLeft,
   ArrowRight,
   BookOpen,
+  CalendarClock,
   CheckCircle2,
   ChevronRight,
   Headphones,
@@ -11,6 +12,11 @@ import {
   Volume2,
 } from 'lucide-react';
 import { adaptDayToBudget, getDisplayDate } from '../../domain/planner/budget';
+import {
+  getDaysUntilExamTrack,
+  recommendedBudgetForGoal,
+  shiftPlanForMissedDays,
+} from '../../domain/planner/reschedule';
 import type {
   DayProgressRecord,
   FsrsCardRecord,
@@ -32,6 +38,7 @@ export type NavTab =
   | 'grammar'
   | 'vocab'
   | 'kanji'
+  | 'reading'
   | 'revision'
   | 'analytics'
   | 'calendar'
@@ -57,6 +64,9 @@ export function DailySessionView({
   onNavigate,
   onToast,
 }: DailySessionViewProps) {
+  const [rescheduleOpen, setRescheduleOpen] = useState(false);
+  const [missedDaysInput, setMissedDaysInput] = useState(3);
+
   const progressMap = useMemo(
     () => new Map(dayProgressList.map((d) => [d.dayNumber, d])),
     [dayProgressList]
@@ -130,6 +140,19 @@ export function DailySessionView({
     );
   };
 
+  const completedCount = dayProgressList.filter((d) => d.completed).length;
+  const remainingDays = Math.max(0, 185 - completedCount);
+  const previewStartDate = shiftPlanForMissedDays(settings.startDate, missedDaysInput);
+  const daysUntilExam = getDaysUntilExamTrack(settings.examTrack);
+  const goalRec = recommendedBudgetForGoal(remainingDays, daysUntilExam);
+
+  const handleApplyReschedule = async () => {
+    if (missedDaysInput <= 0) return;
+    await updateUserSettings({ startDate: previewStartDate });
+    setRescheduleOpen(false);
+    onToast(`Plan shifted by +${missedDaysInput} day(s) → new start date ${previewStartDate}`);
+  };
+
   return (
     <div className="space-y-4">
       {/* Top Controls + Focus Timer */}
@@ -167,15 +190,70 @@ export function DailySessionView({
                 Next <ArrowRight className="w-3.5 h-3.5" />
               </button>
             </div>
-            <button
-              type="button"
-              onClick={jumpNextUnfinished}
-              className="text-xs px-3.5 py-1.5 rounded-xl font-semibold cursor-pointer"
-              style={{ backgroundColor: 'var(--primary)', color: 'var(--primary-fg)' }}
-            >
-              Next Unfinished Day
-            </button>
+            <div className="flex flex-wrap items-center gap-2">
+              <button
+                type="button"
+                onClick={() => setRescheduleOpen((o) => !o)}
+                className="subcard-surface text-xs px-3 py-1.5 cursor-pointer flex items-center gap-1.5"
+              >
+                <CalendarClock className="w-3.5 h-3.5" /> Missed Days? Auto-Reschedule
+              </button>
+              <button
+                type="button"
+                onClick={jumpNextUnfinished}
+                className="text-xs px-3.5 py-1.5 rounded-xl font-semibold cursor-pointer"
+                style={{ backgroundColor: 'var(--primary)', color: 'var(--primary-fg)' }}
+              >
+                Next Unfinished Day
+              </button>
+            </div>
           </div>
+
+          {rescheduleOpen && (
+            <div
+              className="subcard-surface p-3 space-y-2 text-xs"
+              style={{ borderColor: 'var(--primary)' }}
+            >
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <span className="font-bold">Catch-Up Rescheduler (Zero Guilt)</span>
+                <button
+                  type="button"
+                  onClick={() => setRescheduleOpen(false)}
+                  className="underline cursor-pointer"
+                  style={{ color: 'var(--muted)' }}
+                >
+                  Close
+                </button>
+              </div>
+              <div className="flex flex-wrap items-center gap-2">
+                <label className="flex items-center gap-1.5">
+                  <span style={{ color: 'var(--muted)' }}>Missed days:</span>
+                  <input
+                    type="number"
+                    min={1}
+                    max={60}
+                    value={missedDaysInput}
+                    onChange={(e) => setMissedDaysInput(Math.max(1, Math.min(60, Number(e.target.value) || 1)))}
+                    className="subcard-surface w-16 px-2 py-1 text-xs"
+                  />
+                </label>
+                <span style={{ color: 'var(--muted)' }}>
+                  Start date: <strong>{settings.startDate}</strong> → <strong>{previewStartDate}</strong>
+                </span>
+                <button
+                  type="button"
+                  onClick={() => void handleApplyReschedule()}
+                  className="px-3 py-1 rounded-lg font-semibold cursor-pointer"
+                  style={{ backgroundColor: 'var(--primary)', color: 'var(--primary-fg)' }}
+                >
+                  Shift Plan
+                </button>
+              </div>
+              <div className="text-[11px]" style={{ color: 'var(--muted)' }}>
+                Pace check ({remainingDays} days left): Recommended <strong>{goalRec.budget}m/day</strong> — {goalRec.reason}
+              </div>
+            </div>
+          )}
 
           {/* Actionable Studio Launchpad for Today */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-1">

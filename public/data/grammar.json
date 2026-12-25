@@ -1,1 +1,2459 @@
-[{"id":"g-l01","lesson":1,"level":"N5","prerequisites":[],"structure":"X は Y です","meaning":"X is Y (Polite Copula)","explanation":"Marks X as the topic using particle は (pronounced \"wa\") and equates it to noun/na-adjective Y with polite です.","formation":{"affirmative":"Noun₁ は Noun₂ です","negative":"Noun₁ は Noun₂ じゃないです / ではありません","question":"Noun₁ は Noun₂ ですか"},"usage":"Used for self-introductions, stating nationalities, occupations, and basic facts politely.","forms":{"affirmative":"がくせいです","negative":"がくせいじゃないです","past":"がくせいでした","formal":"です","casual":"だ"},"examples":[{"jp":"わたしは がくせいです。","furigana":"わたしは がくせいです。","en":"I am a student.","breakdown":["わたし(I)","は(topic)","がくせい(student)","です(is)"]},{"jp":"たなかさんは にほんじんです。","furigana":"たなかさんは にほんじんです。","en":"Tanaka-san is Japanese.","breakdown":["たなかさん(Tanaka)","は(topic)","にほんじん(Japanese)","です(is)"]}],"comparisons":[{"target":"は vs が","note":"は introduces the topic (\"as for X\"); が marks the grammatical subject or new focus."}],"commonMistakes":["Writing わ instead of は for the topic particle.","Adding です after a verb (e.g., いきますです is incorrect)."],"exercises":[{"id":"e-g1-1","type":"mcq","prompt":"Choose the correct particle: わたし（　）かいしゃいんです。","options":["は","を","に","で"],"answer":"は","explanation":"は marks the sentence topic (\"As for me...\")."},{"id":"e-g1-2","type":"fill","prompt":"Make negative (polite): わたしは せんせい（　　　　　）。","answer":"じゃないです","explanation":"Polite negative of です is じゃないです (or ではありません)."}]},{"id":"g-l02","lesson":2,"level":"N5","prerequisites":["g-l01"],"structure":"これ / それ / あれ・この / その / あの","meaning":"Demonstratives (This / That)","explanation":"Ko-so-a-do demonstratives point to objects by distance from speaker and listener.","formation":{"pronoun":"これ / それ / あれ / どれ + は","modifier":"この / その / あの / どの + Noun"},"usage":"これ/この = near speaker; それ/その = near listener; あれ/あの = far from both.","forms":{"affirmative":"これは ほんです","negative":"これは ほんじゃないです","formal":"これです","casual":"これだ"},"examples":[{"jp":"これは にほんごの ほんです。","furigana":"これは にほんごの ほんです。","en":"This is a Japanese book.","breakdown":["これ(this)","は(topic)","にほんごの(Japanese)","ほん(book)","です(is)"]},{"jp":"あの かばんは だれのですか。","furigana":"あの かばんは だれのですか。","en":"Whose bag is that over there?","breakdown":["あの(that)","かばん(bag)","は(topic)","だれの(whose)","ですか(is?)"]}],"comparisons":[{"target":"これ vs この","note":"これ stands alone as a pronoun; この must always precede a noun."}],"commonMistakes":["Using これ + Noun instead of この + Noun."],"exercises":[{"id":"e-g2-1","type":"error_fix","prompt":"Fix the error: これ ペンは わたしのです。","answer":"この ペンは わたしのです。","explanation":"Before a noun (ペン), use この instead of これ."},{"id":"e-g2-2","type":"mcq","prompt":"Which asks \"Which one?\" among 3+ items?","options":["どれ","どの","どこ","だれ"],"answer":"どれ","explanation":"どれ is the standalone pronoun meaning \"which one\"."}]},{"id":"g-l03","lesson":3,"level":"N5","prerequisites":["g-l01"],"structure":"Verb ます-form & Particles (を・で・に・へ)","meaning":"Polite Verbs & Action Particles","explanation":"Polite present/future affirmative (〜ます) and negative (〜ません) paired with core case particles.","formation":{"ruVerb":"Drop る + ます (食べる → 食べます)","uVerb":"Change -u to -i + ます (飲む → 飲みます)","irregular":"する → します / くる → きます"},"usage":"Describes habitual actions and future plans politely; を marks direct object, で marks place of action, に/へ marks destination.","forms":{"affirmative":"たべます","negative":"たべません","past":"たべました","nonPast":"たべます","formal":"たべます","casual":"たべる"},"examples":[{"jp":"まいあさ コーヒーを のみます。","furigana":"まいあさ コーヒーを のみます。","en":"I drink coffee every morning.","breakdown":["まいあさ(every morning)","コーヒー(coffee)","を(obj.)","のみます(drink)"]},{"jp":"としょかんで にほんごを べんきょうします。","furigana":"としょかんで にほんごを べんきょうします。","en":"I study Japanese at the library.","breakdown":["としょかん(library)","で(at)","にほんご(Japanese)","を(obj.)","べんきょうします(study)"]}],"comparisons":[{"target":"で vs に (location)","note":"で marks where an action occurs; に marks existence (います/あります) or destination."}],"commonMistakes":["Using に for the place where an action happens (e.g., としょかんに勉強します)."],"exercises":[{"id":"e-g3-1","type":"mcq","prompt":"Choose the particle: カフェ（　）ともだちと はなします。","options":["で","に","を","へ"],"answer":"で","explanation":"はなします (talk) is an action, so location takes で."},{"id":"e-g3-2","type":"translate","prompt":"Translate to Japanese: Won’t you drink tea?","answer":"おちゃを のみませんか。","explanation":"〜ませんか is a polite invitation (\"Won’t you...?\")."}]},{"id":"g-l04","lesson":4,"level":"N5","prerequisites":["g-l03"],"structure":"あります / います & Past Tense","meaning":"Existence & Polite Past","explanation":"あります expresses existence of inanimate things/events; います expresses existence of living beings. Past polite uses 〜ました / 〜ませんでした.","formation":{"existence":"Place に Item が あります / います","pastVerb":"Stem + ました / ませんでした","pastNoun":"Noun + でした / じゃなかったです"},"usage":"Used to state where people/things are located and describe completed past actions.","forms":{"affirmative":"ありました / いました","negative":"ありませんでした / いませんでした","past":"ました","nonPast":"ます","formal":"ました","casual":"た"},"examples":[{"jp":"つくえの うえに ほんが あります。","furigana":"つくえの うえに ほんが あります。","en":"There is a book on the desk.","breakdown":["つくえのうえ(top of desk)","に(at)","ほん(book)","が(subj.)","あります(exists)"]},{"jp":"きのう ともだちに あいました。","furigana":"きのう ともだちに あいました。","en":"I met my friend yesterday.","breakdown":["きのう(yesterday)","ともだち(friend)","に(with)","あいました(met)"]}],"comparisons":[{"target":"あります vs います","note":"Plants and robots/toys usually take あります; people and animals take います."}],"commonMistakes":["Using あります for people or pets.","Using を instead of が with あります/います."],"exercises":[{"id":"e-g4-1","type":"mcq","prompt":"きょうしつに がくせいが（　）。","options":["います","あります","です","します"],"answer":"います","explanation":"Students are living beings, so use います."},{"id":"e-g4-2","type":"fill","prompt":"Past negative of いきます: きのう どこにも（　　　　　　）。","answer":"いきませんでした","explanation":"Polite past negative is stem + ませんでした."}]},{"id":"g-l05","lesson":5,"level":"N5","prerequisites":["g-l01"],"structure":"い-Adjectives & な-Adjectives","meaning":"Present & Past Adjectives","explanation":"い-adjectives conjugate their final い (くない / かった / くなかった); な-adjectives behave like nouns with です/じゃない/でした and take な before nouns.","formation":{"iAdj":"高い → 高くないです / 高かったです / 高くなかったです","naAdj":"静か → 静かじゃないです / 静かでした / 静かな + Noun"},"usage":"Essential for describing qualities, weather, feelings, and likes/dislikes (好き/きらい).","forms":{"affirmative":"おもしろいです / げんきです","negative":"おもしろくないです / げんきじゃないです","past":"おもしろかったです / げんきでした","formal":"〜いです","casual":"〜い"},"examples":[{"jp":"きのうの えいがは おもしろかったです。","furigana":"きのうの えいがは おもしろかったです。","en":"Yesterday’s movie was interesting.","breakdown":["きのうの(yesterday’s)","えいが(movie)","は(topic)","おもしろかったです(was interesting)"]},{"jp":"きょうとは しずかな まちです。","furigana":"きょうとは しずかな まちです。","en":"Kyoto is a quiet city.","breakdown":["きょうと(Kyoto)","は(topic)","しずかな(quiet)","まち(town)","です(is)"]}],"comparisons":[{"target":"いい (good)","note":"いい conjugates from よい: よくない, よかった, よくなかった."}],"commonMistakes":["Saying いいかった instead of よかった.","Forgetting な before a noun with な-adjectives (e.g., きれい部屋)."],"exercises":[{"id":"e-g5-1","type":"error_fix","prompt":"Fix: その テストは いいくなかったです。","answer":"その テストは よくなかったです。","explanation":"いい conjugates as よくない (present neg) and よくなかった (past neg)."},{"id":"e-g5-2","type":"mcq","prompt":"Choose the correct modifier: （　）レストランですね。","options":["きれいな","きれい","きれいの","きれいく"],"answer":"きれいな","explanation":"きれい is a な-adjective (despite ending in い), so it takes な before a noun."}]},{"id":"g-l06","lesson":6,"level":"N5","prerequisites":["g-l03","g-l04"],"structure":"て-Form & Requests / Permission","meaning":"Te-form (〜てください・〜てもいい)","explanation":"The て-form connects clauses, makes polite requests (〜てください), asks/grants permission (〜てもいいです), and states prohibitions (〜てはいけません).","formation":{"ruVerb":"Drop る + て","uVerb":"う/つ/る→って, む/ぶ/ぬ→んで, く→いて, ぐ→いで, す→して (行く→行って)","irregular":"する→して / くる→きて"},"usage":"Core building block for dozens of N5 and N4 grammar patterns.","forms":{"affirmative":"〜てください / 〜てもいいです","negative":"〜てはいけません","formal":"〜てください","casual":"〜て"},"examples":[{"jp":"ここに なまえを かいてください。","furigana":"ここに なまえを かいてください。","en":"Please write your name here.","breakdown":["ここ(here)","に(at)","なまえ(name)","を(obj.)","かいてください(please write)"]},{"jp":"しゃしんを とっても いいですか。","furigana":"しゃしんを とっても いいですか。","en":"May I take a photo?","breakdown":["しゃしん(photo)","を(obj.)","とってもいいですか(may I take?)"]}],"comparisons":[{"target":"〜てはいけません vs 〜なくてもいいです","note":"てはいけません = forbidden (\"must not\"); なくてもいい = optional (\"don’t have to\")."}],"commonMistakes":["Conjugating 行く as いいて instead of いって.","Using いい to mean \"must not\"."],"exercises":[{"id":"e-g6-1","type":"fill","prompt":"Te-form of およぐ (swim): ここで（　　　）はいけません。","answer":"およいで","explanation":"Verbs ending in ぐ change to いで."},{"id":"e-g6-2","type":"star","prompt":"Order: ここに　＿＿　＿＿　★　＿＿　か。","tiles":["ても","すわっ","いい","です"],"answer":"すわっ|ても|いい|です","starIndex":2,"explanation":"すわっても いいですか = \"May I sit here?\""}]},{"id":"g-l07","lesson":7,"level":"N5","prerequisites":["g-l06"],"structure":"〜ている (Ongoing & Resultant State)","meaning":"Progressive & State Result","explanation":"て-form + います expresses (1) an action in progress right now, (2) a repeated habit/occupation, or (3) a resultant state (結婚している, 知っている).","formation":{"formation":"Verb て-form + います / いません (casual: 〜てる / 〜てない)"},"usage":"Crucial distinction: motion/change verbs (行く, 来る, 住む, 結婚する) express resultant states rather than ongoing motion.","forms":{"affirmative":"よんでいます","negative":"よんでいません","past":"よんでいました","formal":"〜ています","casual":"〜ている"},"examples":[{"jp":"いま ともだちと でんわで はなしています。","furigana":"いま ともだちと でんわで はなしています。","en":"I am talking on the phone with a friend now.","breakdown":["いま(now)","ともだちと(with friend)","でんわで(by phone)","はなしています(am talking)"]},{"jp":"あねは とうきょうに すんでいます。","furigana":"あねは とうきょうに すんでいます。","en":"My older sister lives in Tokyo.","breakdown":["あね(older sister)","は(topic)","とうきょうに(in Tokyo)","すんでいます(lives)"]}],"comparisons":[{"target":"知りません vs 知っていません","note":"Negative of 知っています (\"know\") is always 知りません, NOT 知っていません."}],"commonMistakes":["Saying いいえ、知っていません instead of いいえ、知りません."],"exercises":[{"id":"e-g7-1","type":"mcq","prompt":"How do you say \"I don’t know\"?","options":["しりません","しっていません","しらないでした","しりませんでした"],"answer":"しりません","explanation":"知っています negates to 知りません."},{"id":"e-g7-2","type":"construct","prompt":"Write a sentence saying you are studying Japanese now using 〜ている.","answer":"いま にほんごを べんきょうしています。","explanation":"いま + にほんごを + べんきょうしています."}]},{"id":"g-l08","lesson":8,"level":"N5","prerequisites":["g-l06","g-l07"],"structure":"Short Forms (Present) & 〜と思う / 〜と言う","meaning":"Plain Style & Quoted Thoughts","explanation":"Dictionary form (affirmative) and ない-form (negative) are used in casual speech and embedded clauses before 〜と思います / 〜と言っていました.","formation":{"ruVerb":"食べる / 食べない","uVerb":"飲む / 飲まない (買う→買わない)","irregular":"する/しない, くる/こない, ある/ない"},"usage":"Necessary for casual conversation and all complex N4 clauses.","forms":{"affirmative":"いく / たべる","negative":"いかない / たべない","formal":"〜と思います","casual":"〜と思う"},"examples":[{"jp":"あした あめが ふると おもいます。","furigana":"あした あめが ふると おもいます。","en":"I think it will rain tomorrow.","breakdown":["あした(tomorrow)","あめが(rain)","ふる(falls)","と(quote)","おもいます(think)"]},{"jp":"ここに 車を とめないでください。","furigana":"ここに くるまを とめないでください。","en":"Please don’t park your car here.","breakdown":["ここに(here)","くるまを(car)","とめないでください(please don’t park)"]}],"comparisons":[{"target":"〜ないでください vs 〜てはいけません","note":"ないでください is a polite request (\"please don’t\"); てはいけません is a rule (\"must not\")."}],"commonMistakes":["Conjugating 買う negative as 買あない instead of 買わない.","Using polite ます inside 〜と思います (e.g., 行きますと思います)."],"exercises":[{"id":"e-g8-1","type":"error_fix","prompt":"Fix: あした がっこうへ いきますと おもいます。","answer":"あした がっこうへ いくと おもいます。","explanation":"Use the short form (いく) before と おもいます."},{"id":"e-g8-2","type":"fill","prompt":"Plain negative of まつ (wait): （　　　）ないでください。","answer":"また","explanation":"まつ → まわない? No! つ changes to た: まつ → またない."}]},{"id":"g-l09","lesson":9,"level":"N5","prerequisites":["g-l08"],"structure":"Past Short Forms & Noun Modification","meaning":"Plain Past & Relative Clauses","explanation":"Past short forms (〜た / 〜なかった) mirror て-form sound rules. Any short-form clause can directly modify a noun.","formation":{"pastShort":"た-form (same stem as て-form: 書いて→書いた, 飲んで→飲んだ)","pastNeg":"〜なかった (飲まなかった, 高くなかった, じゃなかった)","nounMod":"[Short-form Clause] + Noun"},"usage":"Unlocks descriptive Japanese (\"the book I read yesterday\") and casual past conversation.","forms":{"affirmative":"よんだ / たべた","negative":"よまなかった / たべなかった","past":"た / なかった","casual":"よんだ"},"examples":[{"jp":"きのう かった ほんは おもしろかったです。","furigana":"きのう かった ほんは おもしろかったです。","en":"The book I bought yesterday was interesting.","breakdown":["きのうかった(bought yesterday)","ほん(book)","は(topic)","おもしろかったです(was interesting)"]},{"jp":"もう ひるごはんを たべましたか。","furigana":"もう ひるごはんを たべましたか。","en":"Have you eaten lunch yet?","breakdown":["もう(already)","ひるごはんを(lunch)","たべましたか(did you eat?)"]}],"comparisons":[{"target":"もう〜ました vs まだ〜ていません","note":"Positive answer: はい、もう〜ました. Negative: いいえ、まだ〜ていません."}],"commonMistakes":["Answering もう〜ましたか with いいえ、まだ食べませんでした instead of 食べていません."],"exercises":[{"id":"e-g9-1","type":"mcq","prompt":"Answer \"No, not yet\" to もう しゅくだいを しましたか。","options":["いいえ、まだ していません。","いいえ、まだ しませんでした。","いいえ、もう していません。","いいえ、しません。"],"answer":"いいえ、まだ していません。","explanation":"\"Not yet\" uses まだ + ていません."}]},{"id":"g-l10","lesson":10,"level":"N5","prerequisites":["g-l05","g-l09"],"structure":"Comparisons & 〜つもりだ","meaning":"Comparing Items & Intentions","explanation":"Compare 2 items with A のほうが B より Adj, 3+ items with A の中で B が一番 Adj. 〜つもりだ expresses a firm intention.","formation":{"comp2":"A のほうが B より Adj です","comp3":"Category の中で X が いちばん Adj です","intention":"Verb (short present) + つもりです"},"usage":"Used for preferences, travel plans, and stating personal intentions.","forms":{"affirmative":"いくつもりです","negative":"いかないつもりです","formal":"〜つもりです","casual":"〜つもりだ"},"examples":[{"jp":"バスより でんしゃの ほうが はやいです。","furigana":"バスより でんしゃの ほうが はやいです。","en":"Trains are faster than buses.","breakdown":["バスより(than bus)","でんしゃのほうが(train side)","はやいです(is fast)"]},{"jp":"なつやすみに くにへ かえる つもりです。","furigana":"なつやすみに くにへ かえる つもりです。","en":"I intend to return to my country during summer break.","breakdown":["なつやすみに(in summer)","くにへ(to home country)","かえる(return)","つもりです(intend)"]}],"comparisons":[{"target":"〜つもりだ vs 〜予定(よてい)だ","note":"つもり expresses personal intention; 予定 expresses a scheduled plan."}],"commonMistakes":["Mixing up のほうが and より order."],"exercises":[{"id":"e-g10-1","type":"star","prompt":"Order: きせつの なかで　＿＿　＿＿　★　＿＿　です。","tiles":["いちばん","すき","が","はる"],"answer":"はる|が|いちばん|すき","starIndex":2,"explanation":"はるが いちばん すきです."}]},{"id":"g-l11","lesson":11,"level":"N5","prerequisites":["g-l06","g-l09"],"structure":"〜たい・〜たり〜たりする・〜ことがある","meaning":"Desires, Representative Actions & Experiences","explanation":"Stem + たい expresses \"want to do\"; 〜たり〜たりする lists representative actions; た-form + ことがある expresses past life experience.","formation":{"tai":"Verb stem + たいです (conjugates like い-adj)","tari":"Verb た-form + り + Verb た-form + り + します","koto":"Verb た-form + ことが あります"},"usage":"Covers personal wishes, weekend activities, and \"Have you ever...?\" conversations.","forms":{"affirmative":"いきたいです / いったことがあります","negative":"いきたくないです / いったことがありません","past":"いきたかったです"},"examples":[{"jp":"にほんへ いきたいです。","furigana":"にほんへ いきたいです。","en":"I want to go to Japan.","breakdown":["にほんへ(to Japan)","いきたいです(want to go)"]},{"jp":"ふじさんに のぼった ことが あります。","furigana":"ふじさんに のぼった ことが あります。","en":"I have climbed Mt. Fuji.","breakdown":["ふじさんに(Mt. Fuji)","のぼった(climbed)","ことがあります(have experienced)"]}],"comparisons":[{"target":"〜たい vs ほしい","note":"〜たい is for actions (Verbs); ほしい is for things (Nouns)."}],"commonMistakes":["Using 〜たり without ending in する/します.","Using dictionary form instead of た-form before ことがある when meaning \"have ever done\"."],"exercises":[{"id":"e-g11-1","type":"fill","prompt":"Conjugate to past: にちようびは ほんを よんだり、おんがくを（　　　　）しました。","answer":"きいたり","explanation":"きく → きいた → きいたり."}]},{"id":"g-l12","lesson":12,"level":"N5","prerequisites":["g-l08","g-l09"],"structure":"〜んです・〜すぎる・〜ほうがいい・〜なければいけません","meaning":"Explanatory のだ, Excess, Advice & Obligation","explanation":"〜んです adds explanatory/empathetic tone; Stem + すぎる = \"too much\"; た-form + ほうがいい = advice; ない-stem + なければいけません = \"must\".","formation":{"ndesu":"Short form + んです (Noun/な-adj present: な + んです)","sugiru":"V-stem / Adj-stem + すぎる","nakereba":"V-ない stem + なければいけません (casual: 〜なきゃ)"},"usage":"Completes the N5 foundation and bridges directly into N4 discourse.","forms":{"affirmative":"いかなければいけません","negative":"いかなくてもいいです","formal":"〜んです","casual":"〜んだ"},"examples":[{"jp":"あたまが いたいんです。","furigana":"あたまが いたいんです。","en":"The thing is, I have a headache.","breakdown":["あたまが(head)","いたい(hurts)","んです(explanation)"]},{"jp":"くすりを のんだ ほうが いいですよ。","furigana":"くすりを のんだ ほうが いいですよ。","en":"You should take medicine.","breakdown":["くすりを(medicine)","のんだ(took)","ほうがいい(better)","ですよ(advice)"]}],"comparisons":[{"target":"〜ので vs 〜から","note":"ので is softer and more objective/polite than から."}],"commonMistakes":["Forgetting な before んです with nouns/な-adjectives (e.g., 病気んです instead of 病気なんです)."],"exercises":[{"id":"e-g12-1","type":"error_fix","prompt":"Fix: あした しけんですから、べんきょうする んです。 (Missing な if noun: きょうは ひまんです。)","answer":"きょうは ひまなんです。","explanation":"な-adjectives and nouns require な before んです."}]},{"id":"g-l13","lesson":13,"level":"N4","prerequisites":["g-l03","g-l08"],"structure":"Potential Form (可能形) & 〜てみる","meaning":"Ability & Trying Something Out","explanation":"Potential verbs express ability (\"can do\"). Objects typically take が instead of を. 〜てみる means \"try doing X to see what happens\".","formation":{"uVerb":"Change -u to -e + る (読む→読める)","ruVerb":"Drop る + られる (食べる→食べられる)","irregular":"する→できる / くる→こられる"},"usage":"Core N4 grammar; potential verbs conjugate as る-verbs.","forms":{"affirmative":"よめます / やってみます","negative":"よめません / やってみません","past":"よめました","formal":"よめます","casual":"よめる"},"examples":[{"jp":"かんじが すこし よめます。","furigana":"かんじが すこし よめます。","en":"I can read a little kanji.","breakdown":["かんじ(kanji)","が(subj.)","すこし(a little)","よめます(can read)"]},{"jp":"この ケーキを たべてみてください。","furigana":"この ケーキを たべてみてください。","en":"Please try eating this cake.","breakdown":["このケーキを(this cake)","たべてみてください(try eating)"]}],"comparisons":[{"target":"Potential vs ことができる","note":"Potential form is more conversational; ことができる is slightly more formal."}],"commonMistakes":["Using 〜てみる for involuntary actions like sneezing or raining."],"exercises":[{"id":"e-g13-1","type":"mcq","prompt":"Choose natural usage for 〜てみる:","options":["おいしいかどうか、たべてみました。","あした、あめが ふってみます。","きのう、ねむってみます。","まいにち、しんぞうが うごいてみます。"],"answer":"おいしいかどうか、たべてみました。","explanation":"〜てみる requires an intentional action."}]},{"id":"g-l14","lesson":14,"level":"N4","prerequisites":["g-l11"],"structure":"あげる / くれる / もらう & 〜かもしれません","meaning":"Giving/Receiving & Possibility","explanation":"あげる = give (outward); くれる = give (to me/in-group); もらう = receive. 〜かもしれません expresses uncertainty (\"might\").","formation":{"giving":"Giver は Receiver に Item を あげる/くれる","receiving":"Receiver は Giver に/から Item を もらう","maybe":"Short form (no だ) + かもしれません"},"usage":"Perspective-sensitive verbs are heavily tested in JLPT N4 reading & listening.","forms":{"affirmative":"くれました / もらいました","negative":"くれませんでした / もらいませんでした","formal":"〜かもしれません","casual":"〜かもしれない"},"examples":[{"jp":"ともだちが たんじょうびに はなを くれました。","furigana":"ともだちが たんじょうびに はなを くれました。","en":"My friend gave me flowers for my birthday.","breakdown":["ともだちが(friend)","たんじょうびに(on birthday)","はなを(flowers)","くれました(gave to me)"]},{"jp":"あしたは ゆきが ふるかもしれません。","furigana":"あしたは ゆきが ふるかもしれません。","en":"It might snow tomorrow.","breakdown":["あしたは(tomorrow)","ゆきが(snow)","ふる(falls)","かもしれません(might)"]}],"comparisons":[{"target":"あげる vs くれる","note":"Never use あげる when YOU are the recipient; always use くれる."}],"commonMistakes":["Using わたしに あげました instead of わたしに くれました."],"exercises":[{"id":"e-g14-1","type":"mcq","prompt":"せんせいが わたしに ほんを（　）。","options":["くださいました","あげました","もらいました","さしあげました"],"answer":"くださいました","explanation":"Teacher giving to you uses honorific くださる (from くれる)."}]},{"id":"g-l15","lesson":15,"level":"N4","prerequisites":["g-l06","g-l08"],"structure":"Volitional Form (〜よう) & 〜ておく","meaning":"Let’s / Planning & Doing in Advance","explanation":"Volitional form expresses \"Let’s...\" (casual) or \"I’m thinking of...\" (Volitional + と思っています). 〜ておく means doing something in preparation.","formation":{"uVerb":"Change -u to -o + う (行く→行こう)","ruVerb":"Drop る + よう (食べる→食べよう)","irregular":"する→しよう / くる→こよう","teoku":"Verb て-form + おく (spoken: 〜とく)"},"usage":"Common in everyday conversation and N4 listening dialogues.","forms":{"affirmative":"いこうとおもっています / かっておきます","negative":"いかないつもりです / かっておきません","casual":"いこう"},"examples":[{"jp":"らいねん にほんへ いこうと おもっています。","furigana":"らいねん にほんへ いこうと おもっています。","en":"I am thinking of going to Japan next year.","breakdown":["らいねん(next year)","にほんへ(to Japan)","いこう(volitional)","とおもっています(am thinking)"]},{"jp":"りょこうの まえに きっぷを かっておきます。","furigana":"りょこうの まえに きっぷを かっておきます。","en":"I will buy the ticket in advance before the trip.","breakdown":["りょこうのまえに(before trip)","きっぷを(ticket)","かっておきます(buy in advance)"]}],"comparisons":[{"target":"Volitional + と思う vs おもっている","note":"おもっている shows an ongoing/settled plan rather than a sudden decision."}],"commonMistakes":["Using 行くと思っています instead of 行こうと思っています for ongoing personal plans."],"exercises":[{"id":"e-g15-1","type":"fill","prompt":"Volitional of する: こんしゅうまつ、そうじを（　　　）とおもっています。","answer":"しよう","explanation":"する → しよう."}]},{"id":"g-l16","lesson":16,"level":"N4","prerequisites":["g-l14"],"structure":"〜てあげる / てくれる / てもらう & 〜時","meaning":"Doing Favors & Time Clauses","explanation":"Attach あげる/くれる/もらう to て-form to express doing/receiving favors. 〜時 (とき) expresses \"when X happens/happened\".","formation":{"favor":"Verb て-form + あげる / くれる / もらう (polite: 〜ていただけませんか)","toki":"V-dict / V-た / Adj / Nの + 時"},"usage":"Essential nuance: V-dict + 時 = before/during X; V-た + 時 = after X completed.","forms":{"affirmative":"おしえてくれました / いったとき","negative":"おしえてくれませんでした","formal":"〜ていただけませんか"},"examples":[{"jp":"ともだちが かんじを おしえてくれました。","furigana":"ともだちが かんじを おしえてくれました。","en":"My friend kindly taught me kanji.","breakdown":["ともだちが(friend)","かんじを(kanji)","おしえてくれました(taught for me)"]},{"jp":"にほんへ いくとき、カメラを かいました。","furigana":"にほんへ いくとき、カメラを かいました。","en":"I bought a camera before/when going to Japan.","breakdown":["にほんへいくとき(when going to Japan)","カメラを(camera)","かいました(bought)"]}],"comparisons":[{"target":"いくとき vs いったとき","note":"いくとき = before arriving; いったとき = after arriving in Japan."}],"commonMistakes":["Confusing tense inside 〜時 (it is relative to the main clause, not absolute past)."],"exercises":[{"id":"e-g16-1","type":"mcq","prompt":"Which means \"when I arrived in Tokyo (after arriving), I called my mom\"?","options":["とうきょうへ いったとき、ははに でんわしました。","とうきょうへ いくとき、ははに でんわしました。","とうきょうへ いってとき、でんわしました。","とうきょうへ いくと、でんわしました。"],"answer":"とうきょうへ いったとき、ははに でんわしました。","explanation":"Action after arriving uses V-た + 時."}]},{"id":"g-l17","lesson":17,"level":"N4","prerequisites":["g-l08","g-l09"],"structure":"〜そうです (Hearsay) & 〜たら (Conditional)","meaning":"Reporting Hearsay & \"If / When\"","explanation":"Short form + そうです = \"I heard that...\" (different from stem + そうです = \"looks like\"). 〜たら = Past short form + ら (\"if/when\").","formation":{"hearsay":"Short form + そうです (no だ/な drops? Keep だ for nouns/na-adj!)","tara":"Verb/Adj/Noun Past Short + ら (行く→行ったら, 高い→高かったら)"},"usage":"〜たら is the most versatile conditional in spoken Japanese.","forms":{"affirmative":"いくそうです / いったら","negative":"いかないそうです / いかなかったら","casual":"〜って / 〜たら"},"examples":[{"jp":"てんきよほうによると、あしたは さむいそうです。","furigana":"てんきよほうによると、あしたは さむいそうです。","en":"According to the weather forecast, it will be cold tomorrow.","breakdown":["てんきよほうによると(according to forecast)","あしたは(tomorrow)","さむいそうです(heard it’s cold)"]},{"jp":"じかんが あったら、えいがを みに いきましょう。","furigana":"じかんが あったら、えいがを みに いきましょう。","en":"If we have time, let’s go see a movie.","breakdown":["じかんがあったら(if have time)","えいがをみに(to see movie)","いきましょう(let’s go)"]}],"comparisons":[{"target":"〜そうです (Hearsay) vs 〜そうです (Appearance)","note":"Plain form + そうです = hearsay (\"I heard\"); Stem + そうです = looks like (\"looks delicious\")."}],"commonMistakes":["Dropping い from い-adjectives for hearsay (さむそうです = looks cold, NOT heard it’s cold)."],"exercises":[{"id":"e-g17-1","type":"mcq","prompt":"Which means \"I heard this ramen is delicious\"?","options":["この ラーメンは おいしいそうです。","この ラーメンは おいしそうです。","この ラーメンは おいしいみたいです。","この ラーメンは おいしいはずです。"],"answer":"この ラーメンは おいしいそうです。","explanation":"Full plain form (おいしい) + そうです = hearsay."}]},{"id":"g-l18","lesson":18,"level":"N4","prerequisites":["g-l06","g-l07"],"structure":"Transitivity Pairs & 〜てしまう","meaning":"Intransitive/Transitive & Regret/Completion","explanation":"Transitive verbs take を (人がドアを開ける); intransitive verbs take が + ている for resultant state (ドアが開いている). 〜てしまう shows completion or regret.","formation":{"state":"Intransitive V-ている (窓が閉まっている)","shimau":"Verb て-form + しまう (casual: 〜ちゃう / 〜じゃう)"},"usage":"Transitivity pairs are a top-frequency N4 test target.","forms":{"affirmative":"あいています / わすれてしまいました","negative":"あいていません / わすれてしまいません","past":"わすれてしまいました"},"examples":[{"jp":"でんきが ついています。","furigana":"でんきが ついています。","en":"The light is on.","breakdown":["でんきが(light)","ついています(is on)"]},{"jp":"パスポートを わすれてしまいました。","furigana":"パスポートを わすれてしまいました。","en":"I accidentally forgot my passport.","breakdown":["パスポートを(passport)","わすれてしまいました(regrettably forgot)"]}],"comparisons":[{"target":"〜ている vs 〜てある","note":"Intransitive + ている states a condition neutrally; Transitive + てある implies someone intentionally prepared it."}],"commonMistakes":["Using transitive verb + ている for a stationary state (ドアを開けている instead of 開いている)."],"exercises":[{"id":"e-g18-1","type":"mcq","prompt":"The window is open (state): まどが（　）。","options":["あいています","あけています","あきます","あけました"],"answer":"あいています","explanation":"あいています (intransitive 開く + ている) describes the current open state."}]},{"id":"g-l19","lesson":19,"level":"N4","prerequisites":["g-l16"],"structure":"Honorific Verbs (尊敬語) & 〜はずです","meaning":"Respectful Language & Expectation","explanation":"Honorific expressions elevate the listener or a respected third party (いらっしゃる, おっしゃる, なさる, お+Stem+になる). 〜はずです means \"should/expected to\".","formation":{"special":"行く/来る/いる→いらっしゃる, 食べる/飲む→召し上がる, 言う→おっしゃる, する→なさる","pattern":"お + Verb Stem + になる","hazu":"Short form (Noun の / な-adj な) + はずです"},"usage":"Essential for workplace, customer interactions, and N4 keigo listening questions.","forms":{"affirmative":"いらっしゃいます / くるはずです","negative":"いらっしゃいません / こないはずです"},"examples":[{"jp":"しゃちょうは もう おかえりに なりましたか。","furigana":"しゃちょうは もう おかえりに なりましたか。","en":"Has the president already gone home?","breakdown":["しゃちょうは(president)","もう(already)","おかえりになりましたか(honorific returned?)"]},{"jp":"たなかさんは きょう くるはずです。","furigana":"たなかさんは きょう くるはずです。","en":"Tanaka-san is supposed to come today.","breakdown":["たなかさんは(Tanaka)","きょう(today)","くるはずです(is expected to come)"]}],"comparisons":[{"target":"Honorific (尊敬語) vs Humble (謙譲語)","note":"Honorific elevates THEIR actions; Humble lowers YOUR own actions."}],"commonMistakes":["Using honorific verbs for your own actions."],"exercises":[{"id":"e-g19-1","type":"mcq","prompt":"しゃちょうは もう（　）か。","options":["いらっしゃいました","まいりました","いたしました","おりました"],"answer":"いらっしゃいました","explanation":"Use honorific いらっしゃる for the president."}]},{"id":"g-l20","lesson":20,"level":"N4","prerequisites":["g-l19"],"structure":"Humble / Extra-Modest (謙譲語・丁重語) & 〜やすい/にくい","meaning":"Modest Language & Ease/Difficulty","explanation":"Humble verbs lower your actions toward someone higher (お+Stem+する, いただく, うかがう, まいる). Stem + やすい/にくい = easy/hard to do.","formation":{"humble":"行く/来る→まいる/うかがう, 言う→申す, する→いたす, もらう→いただく","ease":"Verb Stem + やすい / にくい (conjugates as い-adj)"},"usage":"Completes the 3-way Keigo system tested in JLPT N4.","forms":{"affirmative":"うかがいます / よみやすいです","negative":"うかがいません / よみにくいです"},"examples":[{"jp":"あした 先生の おたくへ うかがいます。","furigana":"あした せんせいの おたくへ うかがいます。","en":"I will visit the teacher’s home tomorrow.","breakdown":["あした(tomorrow)","せんせいのおたくへ(to teacher’s home)","うかがいます(humble visit)"]},{"jp":"この じしょは とても つかいやすいです。","furigana":"この じしょは とても つかいやすいです。","en":"This dictionary is very easy to use.","breakdown":["このじしょは(this dictionary)","とても(very)","つかいやすいです(easy to use)"]}],"comparisons":[{"target":"〜やすい vs かんたん","note":"〜やすい attaches to verb stems (\"easy to V\"); かんたん modifies nouns/actions (\"simple\")."}],"commonMistakes":["Using いらっしゃいます for your own movement instead of まいります/うかがいます."],"exercises":[{"id":"e-g20-1","type":"fill","prompt":"Humble form of もらう: せんせいに ほんを（　　　　　）。","answer":"いただきました","explanation":"Humble form of もらう is いただく."}]},{"id":"g-l21","lesson":21,"level":"N4","prerequisites":["g-l18"],"structure":"Passive Sentences (受身形) & 〜てある","meaning":"Passive Voice & Prepared States","explanation":"Passive expresses actions done to you (often adversely: \"suffering passive\"). Transitive て-form + ある describes a state intentionally prepared by someone.","formation":{"uVerb":"Change -u to -a + れる (叱る→叱られる)","ruVerb":"Drop る + られる (褒める→褒められる)","irregular":"する→される / くる→こられる","tearu":"Object が + Transitive て-form + ある"},"usage":"High-priority N4 grammar; distinguish passive from 〜てもらう (beneficial) and potential.","forms":{"affirmative":"ほめられました / かいてあります","negative":"ほめられませんでした / かいてありません"},"examples":[{"jp":"せんせいに ほめられました。","furigana":"せんせいに ほめられました。","en":"I was praised by the teacher.","breakdown":["せんせいに(by teacher)","ほめられました(was praised)"]},{"jp":"テーブルの うえに 花が かざってあります。","furigana":"テーブルの うえに はなが かざってあります。","en":"Flowers have been arranged on the table.","breakdown":["テーブルのうえに(on table)","はなが(flowers)","かざってあります(have been arranged)"]}],"comparisons":[{"target":"Passive vs 〜てもらう","note":"Passive is neutral or negative (\"got rained on\"); 〜てもらう implies gratitude for a favor."}],"commonMistakes":["Using passive for a welcome favor where 〜てもらう is expected."],"exercises":[{"id":"e-g21-1","type":"translate","prompt":"Translate: It rained on me on the way home (suffering passive).","answer":"かえる とちゅうで あめに ふられました。","explanation":"Adversative passive: あめに ふられました."}]},{"id":"g-l22","lesson":22,"level":"N4","prerequisites":["g-l21"],"structure":"Causative Sentences (使役形) & 〜ば / 〜のに","meaning":"Making/Letting & Hypothetical / Contrast","explanation":"Causative (〜させる / 〜せる) means \"make someone do\" or \"let someone do\" (often + てください). 〜ば = conditional; 〜のに = \"even though\" (surprise/disappointment).","formation":{"uVerb":"Change -u to -a + せる (行く→行かせる)","ruVerb":"Drop る + させる (食べる→食べさせる)","ba":"Change -u to -e + ば (行く→行けば, 高い→高ければ)"},"usage":"Combines with giving/receiving (〜させてください = \"please let me do...\").","forms":{"affirmative":"いかせます / いけば","negative":"いかせません / いかなければ","formal":"〜させてください"},"examples":[{"jp":"わたしに やらせてください。","furigana":"わたしに やらせてください。","en":"Please let me do it.","breakdown":["わたしに(me)","やらせてください(please let do)"]},{"jp":"れんしゅうすれば、じょうずに なりますよ。","furigana":"れんしゅうすれば、じょうずに なりますよ。","en":"If you practice, you will become skilled.","breakdown":["れんしゅうすれば(if practice)","じょうずになりますよ(will become skilled)"]}],"comparisons":[{"target":"〜のに vs 〜けど","note":"のに carries stronger disappointment or surprise (\"even though X, Y!\")."}],"commonMistakes":["Dropping な before のに with nouns/な-adjectives (ひまのに → ひまなのに)."],"exercises":[{"id":"e-g22-1","type":"fill","prompt":"Let me go home early: きょうは はやく（　　　　）ください。","answer":"かえらせて","explanation":"かえる → かえらせる → かえらせて."}]},{"id":"g-l23","lesson":23,"level":"N4","prerequisites":["g-l22"],"structure":"Causative-Passive (〜させられる) & 〜ことにする","meaning":"Forced Actions & Decisions","explanation":"Causative-passive expresses being forced/made to do something against one’s will. 〜ことにする = decide to; 〜ことにしている = make it a habit.","formation":{"uVerb":"〜あせられる (often contracted to 〜あされる, except す-verbs: 話させられる)","ruVerb":"〜させられる","koto":"V-dict / V-ない + ことにする / ことにしている"},"usage":"Classic capstone N4 grammar heavily tested in sentence ordering and reading.","forms":{"affirmative":"またされました / いくことにしました","negative":"いかないことにしました"},"examples":[{"jp":"びょういんで 2じかんも またされました。","furigana":"びょういんで にじかんも またされました。","en":"I was made to wait for two whole hours at the hospital.","breakdown":["びょういんで(at hospital)","2じかんも(2 whole hours)","またされました(was made to wait)"]},{"jp":"まいにち 30ぷん あるく ことにしています。","furigana":"まいにち さんじゅっぷん あるく ことにしています。","en":"I make it a rule to walk 30 minutes every day.","breakdown":["まいにち(every day)","30ぷんあるく(walk 30 min)","ことにしています(make a habit)"]}],"comparisons":[{"target":"〜ことにする vs 〜ことになる","note":"ことにする = YOUR decision; ことになる = decided by external circumstances/rules."}],"commonMistakes":["Contracting す-ending verbs (はなさされる is wrong; must be はなさせられる)."],"exercises":[{"id":"e-g23-1","type":"mcq","prompt":"Which means \"It was decided (by the company) that I will go to Osaka\"?","options":["おおさかへ いく ことに なりました。","おおさかへ いく ことに しました。","おおさかへ いく はずです。","おおさかへ いこうと おもいます。"],"answer":"おおさかへ いく ことに なりました。","explanation":"External/organizational decisions use 〜ことになる."}]},{"id":"g-n4-bridge","lesson":24,"level":"N4","prerequisites":["g-l17","g-l23"],"structure":"N4 Bridge: 〜ようだ・〜ようにする・〜てばかり","meaning":"Conjecture, Effort & \"Nothing But\"","explanation":"Essential N4 patterns bridging Genki II to JLPT N4: 〜ようだ (inference from evidence), 〜ようにする/なる (make effort / reach state), 〜てばかりいる (doing only X).","formation":{"youda":"Short form (Noun の / な-adj な) + ようです","youni":"V-dict / V-ない + ようにする / ようになる","bakari":"Verb て-form + ばかりいる"},"usage":"Frequently appears in JLPT N4 reading comprehension and grammar usage sections.","forms":{"affirmative":"はなせるようになりました","negative":"わすれないようにしています"},"examples":[{"jp":"にほんごが すこし はなせる ように なりました。","furigana":"にほんごが すこし はなせる ように なりました。","en":"I became able to speak Japanese a little.","breakdown":["にほんごが(Japanese)","すこし(a little)","はなせる(can speak)","ようになりました(became able)"]},{"jp":"あまい ものばかり たべてはいけません。","furigana":"あまい ものばかり たべてはいけません。","en":"You must not eat nothing but sweets.","breakdown":["あまいものばかり(only sweets)","たべてはいけません(must not eat)"]}],"comparisons":[{"target":"〜ようになる vs 〜ようにする","note":"なる = natural/gradual change of ability/habit; する = deliberate conscious effort."}],"commonMistakes":["Using potential verb with ようにする instead of ようになる."],"exercises":[{"id":"e-g24-1","type":"star","prompt":"Order: にほんごが　＿＿　＿＿　★　＿＿　なりました。","tiles":["すこし","はなせる","ように","ようやく"],"answer":"ようやく|すこし|はなせる|ように","starIndex":2,"explanation":"ようやく すこし はなせる ように なりました."}]}]
+[
+  {
+    "id": "g-l01",
+    "lesson": 1,
+    "level": "N5",
+    "prerequisites": [],
+    "structure": "X は Y です",
+    "meaning": "X is Y (Polite Copula)",
+    "explanation": "Marks X as the topic using particle は (pronounced \"wa\") and equates it to noun/na-adjective Y with polite です.",
+    "formation": {
+      "affirmative": "Noun₁ は Noun₂ です",
+      "negative": "Noun₁ は Noun₂ じゃないです / ではありません",
+      "question": "Noun₁ は Noun₂ ですか"
+    },
+    "usage": "Used for self-introductions, stating nationalities, occupations, and basic facts politely.",
+    "forms": {
+      "affirmative": "がくせいです",
+      "negative": "がくせいじゃないです",
+      "past": "がくせいでした",
+      "formal": "です",
+      "casual": "だ"
+    },
+    "examples": [
+      {
+        "jp": "わたしは がくせいです。",
+        "furigana": "わたしは がくせいです。",
+        "en": "I am a student.",
+        "breakdown": [
+          "わたし(I)",
+          "は(topic)",
+          "がくせい(student)",
+          "です(is)"
+        ]
+      },
+      {
+        "jp": "たなかさんは にほんじんです。",
+        "furigana": "たなかさんは にほんじんです。",
+        "en": "Tanaka-san is Japanese.",
+        "breakdown": [
+          "たなかさん(Tanaka)",
+          "は(topic)",
+          "にほんじん(Japanese)",
+          "です(is)"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "は vs が",
+        "note": "は introduces the topic (\"as for X\"); が marks the grammatical subject or new focus."
+      }
+    ],
+    "commonMistakes": [
+      "Writing わ instead of は for the topic particle.",
+      "Adding です after a verb (e.g., いきますです is incorrect)."
+    ],
+    "exercises": [
+      {
+        "id": "e-g1-1",
+        "type": "mcq",
+        "prompt": "Choose the correct particle: わたし（　）かいしゃいんです。",
+        "options": [
+          "は",
+          "を",
+          "に",
+          "で"
+        ],
+        "answer": "は",
+        "explanation": "は marks the sentence topic (\"As for me...\")."
+      },
+      {
+        "id": "e-g1-2",
+        "type": "fill",
+        "prompt": "Make negative (polite): わたしは せんせい（　　　　　）。",
+        "answer": "じゃないです",
+        "explanation": "Polite negative of です is じゃないです (or ではありません)."
+      },
+      {
+        "id": "e-g1-3",
+        "type": "star",
+        "prompt": "Arrange: これは　＿＿　＿＿　★　＿＿　です。",
+        "tiles": [
+          "ほん",
+          "の",
+          "せんせい",
+          "にほんごの"
+        ],
+        "starIndex": 2,
+        "correctOrder": [
+          2,
+          1,
+          3,
+          0
+        ],
+        "answer": "せんせい|の|にほんごの|ほん",
+        "explanation": "せんせいの にほんごの ほん = 'the teacher's Japanese book.'"
+      },
+      {
+        "id": "e-g1-4",
+        "type": "translate",
+        "prompt": "Translate to Japanese (polite): Is Yamada-san a teacher?",
+        "answer": "やまださんは せんせいですか。",
+        "explanation": "Add か at the end of a polite statement to form a yes/no question."
+      },
+      {
+        "id": "e-g1-5",
+        "type": "error_fix",
+        "prompt": "Fix the particle error: わたしわ がくせいです。",
+        "answer": "わたしは がくせいです。",
+        "explanation": "The topic particle is always written は, even though it is pronounced 'wa'."
+      }
+    ]
+  },
+  {
+    "id": "g-l02",
+    "lesson": 2,
+    "level": "N5",
+    "prerequisites": [
+      "g-l01"
+    ],
+    "structure": "これ / それ / あれ・この / その / あの",
+    "meaning": "Demonstratives (This / That)",
+    "explanation": "Ko-so-a-do demonstratives point to objects by distance from speaker and listener.",
+    "formation": {
+      "pronoun": "これ / それ / あれ / どれ + は",
+      "modifier": "この / その / あの / どの + Noun"
+    },
+    "usage": "これ/この = near speaker; それ/その = near listener; あれ/あの = far from both.",
+    "forms": {
+      "affirmative": "これは ほんです",
+      "negative": "これは ほんじゃないです",
+      "formal": "これです",
+      "casual": "これだ"
+    },
+    "examples": [
+      {
+        "jp": "これは にほんごの ほんです。",
+        "furigana": "これは にほんごの ほんです。",
+        "en": "This is a Japanese book.",
+        "breakdown": [
+          "これ(this)",
+          "は(topic)",
+          "にほんごの(Japanese)",
+          "ほん(book)",
+          "です(is)"
+        ]
+      },
+      {
+        "jp": "あの かばんは だれのですか。",
+        "furigana": "あの かばんは だれのですか。",
+        "en": "Whose bag is that over there?",
+        "breakdown": [
+          "あの(that)",
+          "かばん(bag)",
+          "は(topic)",
+          "だれの(whose)",
+          "ですか(is?)"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "これ vs この",
+        "note": "これ stands alone as a pronoun; この must always precede a noun."
+      }
+    ],
+    "commonMistakes": [
+      "Using これ + Noun instead of この + Noun."
+    ],
+    "exercises": [
+      {
+        "id": "e-g2-1",
+        "type": "error_fix",
+        "prompt": "Fix the error: これ ペンは わたしのです。",
+        "answer": "この ペンは わたしのです。",
+        "explanation": "Before a noun (ペン), use この instead of これ."
+      },
+      {
+        "id": "e-g2-2",
+        "type": "mcq",
+        "prompt": "Which asks \"Which one?\" among 3+ items?",
+        "options": [
+          "どれ",
+          "どの",
+          "どこ",
+          "だれ"
+        ],
+        "answer": "どれ",
+        "explanation": "どれ is the standalone pronoun meaning \"which one\"."
+      },
+      {
+        "id": "e-g2-3",
+        "type": "fill",
+        "prompt": "Ask 'Whose umbrella is that (near the listener)?': （　　）かさは だれのですか。",
+        "answer": "その",
+        "explanation": "Use その before a noun when pointing to something near the listener."
+      },
+      {
+        "id": "e-g2-4",
+        "type": "star",
+        "prompt": "Arrange: ＿＿　＿＿　★　＿＿　かばんですか。",
+        "tiles": [
+          "は",
+          "それ",
+          "の",
+          "だれ"
+        ],
+        "starIndex": 2,
+        "correctOrder": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "answer": "それ|は|だれ|の",
+        "explanation": "それは だれの かばんですか = 'Whose bag is that?'"
+      },
+      {
+        "id": "e-g2-5",
+        "type": "translate",
+        "prompt": "Translate to Japanese: This book is mine.",
+        "answer": "この ほんは わたしのです。",
+        "explanation": "Use この before ほん, and わたしの means 'mine'."
+      }
+    ]
+  },
+  {
+    "id": "g-l03",
+    "lesson": 3,
+    "level": "N5",
+    "prerequisites": [
+      "g-l01"
+    ],
+    "structure": "Verb ます-form & Particles (を・で・に・へ)",
+    "meaning": "Polite Verbs & Action Particles",
+    "explanation": "Polite present/future affirmative (〜ます) and negative (〜ません) paired with core case particles.",
+    "formation": {
+      "ruVerb": "Drop る + ます (食べる → 食べます)",
+      "uVerb": "Change -u to -i + ます (飲む → 飲みます)",
+      "irregular": "する → します / くる → きます"
+    },
+    "usage": "Describes habitual actions and future plans politely; を marks direct object, で marks place of action, に/へ marks destination.",
+    "forms": {
+      "affirmative": "たべます",
+      "negative": "たべません",
+      "past": "たべました",
+      "nonPast": "たべます",
+      "formal": "たべます",
+      "casual": "たべる"
+    },
+    "examples": [
+      {
+        "jp": "まいあさ コーヒーを のみます。",
+        "furigana": "まいあさ コーヒーを のみます。",
+        "en": "I drink coffee every morning.",
+        "breakdown": [
+          "まいあさ(every morning)",
+          "コーヒー(coffee)",
+          "を(obj.)",
+          "のみます(drink)"
+        ]
+      },
+      {
+        "jp": "としょかんで にほんごを べんきょうします。",
+        "furigana": "としょかんで にほんごを べんきょうします。",
+        "en": "I study Japanese at the library.",
+        "breakdown": [
+          "としょかん(library)",
+          "で(at)",
+          "にほんご(Japanese)",
+          "を(obj.)",
+          "べんきょうします(study)"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "で vs に (location)",
+        "note": "で marks where an action occurs; に marks existence (います/あります) or destination."
+      }
+    ],
+    "commonMistakes": [
+      "Using に for the place where an action happens (e.g., としょかんに勉強します)."
+    ],
+    "exercises": [
+      {
+        "id": "e-g3-1",
+        "type": "mcq",
+        "prompt": "Choose the particle: カフェ（　）ともだちと はなします。",
+        "options": [
+          "で",
+          "に",
+          "を",
+          "へ"
+        ],
+        "answer": "で",
+        "explanation": "はなします (talk) is an action, so location takes で."
+      },
+      {
+        "id": "e-g3-2",
+        "type": "translate",
+        "prompt": "Translate to Japanese: Won’t you drink tea?",
+        "answer": "おちゃを のみませんか。",
+        "explanation": "〜ませんか is a polite invitation (\"Won’t you...?\")."
+      },
+      {
+        "id": "e-g3-3",
+        "type": "fill",
+        "prompt": "Fill the particle: まいにち しちじ（　）おきます。",
+        "answer": "に",
+        "explanation": "Specific clock times take the particle に."
+      },
+      {
+        "id": "e-g3-4",
+        "type": "star",
+        "prompt": "Arrange: あした　＿＿　＿＿　★　＿＿　ますか。",
+        "tiles": [
+          "を",
+          "えいが",
+          "み",
+          "えきで"
+        ],
+        "starIndex": 2,
+        "correctOrder": [
+          3,
+          1,
+          0,
+          2
+        ],
+        "answer": "えきで|えいが|を|み",
+        "explanation": "えきで marks location of action, えいがを marks the direct object of みます."
+      },
+      {
+        "id": "e-g3-5",
+        "type": "error_fix",
+        "prompt": "Fix the error: きょうしつに にほんごを べんきょうします。",
+        "answer": "きょうしつで にほんごを べんきょうします。",
+        "explanation": "Use で (not に) for the location where an action takes place."
+      }
+    ]
+  },
+  {
+    "id": "g-l04",
+    "lesson": 4,
+    "level": "N5",
+    "prerequisites": [
+      "g-l03"
+    ],
+    "structure": "あります / います & Past Tense",
+    "meaning": "Existence & Polite Past",
+    "explanation": "あります expresses existence of inanimate things/events; います expresses existence of living beings. Past polite uses 〜ました / 〜ませんでした.",
+    "formation": {
+      "existence": "Place に Item が あります / います",
+      "pastVerb": "Stem + ました / ませんでした",
+      "pastNoun": "Noun + でした / じゃなかったです"
+    },
+    "usage": "Used to state where people/things are located and describe completed past actions.",
+    "forms": {
+      "affirmative": "ありました / いました",
+      "negative": "ありませんでした / いませんでした",
+      "past": "ました",
+      "nonPast": "ます",
+      "formal": "ました",
+      "casual": "た"
+    },
+    "examples": [
+      {
+        "jp": "つくえの うえに ほんが あります。",
+        "furigana": "つくえの うえに ほんが あります。",
+        "en": "There is a book on the desk.",
+        "breakdown": [
+          "つくえのうえ(top of desk)",
+          "に(at)",
+          "ほん(book)",
+          "が(subj.)",
+          "あります(exists)"
+        ]
+      },
+      {
+        "jp": "きのう ともだちに あいました。",
+        "furigana": "きのう ともだちに あいました。",
+        "en": "I met my friend yesterday.",
+        "breakdown": [
+          "きのう(yesterday)",
+          "ともだち(friend)",
+          "に(with)",
+          "あいました(met)"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "あります vs います",
+        "note": "Plants and robots/toys usually take あります; people and animals take います."
+      }
+    ],
+    "commonMistakes": [
+      "Using あります for people or pets.",
+      "Using を instead of が with あります/います."
+    ],
+    "exercises": [
+      {
+        "id": "e-g4-1",
+        "type": "mcq",
+        "prompt": "きょうしつに がくせいが（　）。",
+        "options": [
+          "います",
+          "あります",
+          "です",
+          "します"
+        ],
+        "answer": "います",
+        "explanation": "Students are living beings, so use います."
+      },
+      {
+        "id": "e-g4-2",
+        "type": "fill",
+        "prompt": "Past negative of いきます: きのう どこにも（　　　　　　）。",
+        "answer": "いきませんでした",
+        "explanation": "Polite past negative is stem + ませんでした."
+      },
+      {
+        "id": "e-g4-3",
+        "type": "error_fix",
+        "prompt": "Fix the error: にわに いぬが あります。",
+        "answer": "にわに いぬが います。",
+        "explanation": "Animals are living beings, so use います instead of あります."
+      },
+      {
+        "id": "e-g4-4",
+        "type": "star",
+        "prompt": "Arrange: いすの　＿＿　＿＿　★　＿＿　います。",
+        "tiles": [
+          "に",
+          "ねこ",
+          "した",
+          "が"
+        ],
+        "starIndex": 2,
+        "correctOrder": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "answer": "した|に|ねこ|が",
+        "explanation": "いすの したに ねこが います = 'There is a cat under the chair.'"
+      },
+      {
+        "id": "e-g4-5",
+        "type": "translate",
+        "prompt": "Translate to Japanese (polite past): I didn't buy coffee yesterday.",
+        "answer": "きのう コーヒーを かいませんでした。",
+        "explanation": "Polite past negative uses verb stem + ませんでした."
+      }
+    ]
+  },
+  {
+    "id": "g-l05",
+    "lesson": 5,
+    "level": "N5",
+    "prerequisites": [
+      "g-l01"
+    ],
+    "structure": "い-Adjectives & な-Adjectives",
+    "meaning": "Present & Past Adjectives",
+    "explanation": "い-adjectives conjugate their final い (くない / かった / くなかった); な-adjectives behave like nouns with です/じゃない/でした and take な before nouns.",
+    "formation": {
+      "iAdj": "高い → 高くないです / 高かったです / 高くなかったです",
+      "naAdj": "静か → 静かじゃないです / 静かでした / 静かな + Noun"
+    },
+    "usage": "Essential for describing qualities, weather, feelings, and likes/dislikes (好き/きらい).",
+    "forms": {
+      "affirmative": "おもしろいです / げんきです",
+      "negative": "おもしろくないです / げんきじゃないです",
+      "past": "おもしろかったです / げんきでした",
+      "formal": "〜いです",
+      "casual": "〜い"
+    },
+    "examples": [
+      {
+        "jp": "きのうの えいがは おもしろかったです。",
+        "furigana": "きのうの えいがは おもしろかったです。",
+        "en": "Yesterday’s movie was interesting.",
+        "breakdown": [
+          "きのうの(yesterday’s)",
+          "えいが(movie)",
+          "は(topic)",
+          "おもしろかったです(was interesting)"
+        ]
+      },
+      {
+        "jp": "きょうとは しずかな まちです。",
+        "furigana": "きょうとは しずかな まちです。",
+        "en": "Kyoto is a quiet city.",
+        "breakdown": [
+          "きょうと(Kyoto)",
+          "は(topic)",
+          "しずかな(quiet)",
+          "まち(town)",
+          "です(is)"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "いい (good)",
+        "note": "いい conjugates from よい: よくない, よかった, よくなかった."
+      }
+    ],
+    "commonMistakes": [
+      "Saying いいかった instead of よかった.",
+      "Forgetting な before a noun with な-adjectives (e.g., きれい部屋)."
+    ],
+    "exercises": [
+      {
+        "id": "e-g5-1",
+        "type": "error_fix",
+        "prompt": "Fix: その テストは いいくなかったです。",
+        "answer": "その テストは よくなかったです。",
+        "explanation": "いい conjugates as よくない (present neg) and よくなかった (past neg)."
+      },
+      {
+        "id": "e-g5-2",
+        "type": "mcq",
+        "prompt": "Choose the correct modifier: （　）レストランですね。",
+        "options": [
+          "きれいな",
+          "きれい",
+          "きれいの",
+          "きれいく"
+        ],
+        "answer": "きれいな",
+        "explanation": "きれい is a な-adjective (despite ending in い), so it takes な before a noun."
+      },
+      {
+        "id": "e-g5-3",
+        "type": "fill",
+        "prompt": "Past affirmative of おもしろい: その えいがは（　　　　　　）。",
+        "answer": "おもしろかったです",
+        "explanation": "Drop final い and add かったです for past affirmative い-adjectives."
+      },
+      {
+        "id": "e-g5-4",
+        "type": "translate",
+        "prompt": "Translate to Japanese: This room was not quiet.",
+        "answer": "この へやは しずかじゃなかったです。",
+        "explanation": "しずか is a な-adjective, so past negative is じゃなかったです (or ではありませんでした)."
+      },
+      {
+        "id": "e-g5-5",
+        "type": "construct",
+        "prompt": "Write a polite sentence saying you like sushi using すき.",
+        "answer": "わたしは すしが すきです。",
+        "explanation": "Likes take the particle が: [Item] が すきです."
+      }
+    ]
+  },
+  {
+    "id": "g-l06",
+    "lesson": 6,
+    "level": "N5",
+    "prerequisites": [
+      "g-l03",
+      "g-l04"
+    ],
+    "structure": "て-Form & Requests / Permission",
+    "meaning": "Te-form (〜てください・〜てもいい)",
+    "explanation": "The て-form connects clauses, makes polite requests (〜てください), asks/grants permission (〜てもいいです), and states prohibitions (〜てはいけません).",
+    "formation": {
+      "ruVerb": "Drop る + て",
+      "uVerb": "う/つ/る→って, む/ぶ/ぬ→んで, く→いて, ぐ→いで, す→して (行く→行って)",
+      "irregular": "する→して / くる→きて"
+    },
+    "usage": "Core building block for dozens of N5 and N4 grammar patterns.",
+    "forms": {
+      "affirmative": "〜てください / 〜てもいいです",
+      "negative": "〜てはいけません",
+      "formal": "〜てください",
+      "casual": "〜て"
+    },
+    "examples": [
+      {
+        "jp": "ここに なまえを かいてください。",
+        "furigana": "ここに なまえを かいてください。",
+        "en": "Please write your name here.",
+        "breakdown": [
+          "ここ(here)",
+          "に(at)",
+          "なまえ(name)",
+          "を(obj.)",
+          "かいてください(please write)"
+        ]
+      },
+      {
+        "jp": "しゃしんを とっても いいですか。",
+        "furigana": "しゃしんを とっても いいですか。",
+        "en": "May I take a photo?",
+        "breakdown": [
+          "しゃしん(photo)",
+          "を(obj.)",
+          "とってもいいですか(may I take?)"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "〜てはいけません vs 〜なくてもいいです",
+        "note": "てはいけません = forbidden (\"must not\"); なくてもいい = optional (\"don’t have to\")."
+      }
+    ],
+    "commonMistakes": [
+      "Conjugating 行く as いいて instead of いって.",
+      "Using いい to mean \"must not\"."
+    ],
+    "exercises": [
+      {
+        "id": "e-g6-1",
+        "type": "fill",
+        "prompt": "Te-form of およぐ (swim): ここで（　　　）はいけません。",
+        "answer": "およいで",
+        "explanation": "Verbs ending in ぐ change to いで."
+      },
+      {
+        "id": "e-g6-2",
+        "type": "star",
+        "prompt": "Order: ここに　＿＿　＿＿　★　＿＿　か。",
+        "tiles": [
+          "ても",
+          "すわっ",
+          "いい",
+          "です"
+        ],
+        "answer": "すわっ|ても|いい|です",
+        "starIndex": 2,
+        "explanation": "すわっても いいですか = \"May I sit here?\"",
+        "correctOrder": [
+          1,
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "id": "e-g6-3",
+        "type": "mcq",
+        "prompt": "What is the て-form of のむ (to drink)?",
+        "options": [
+          "のんで",
+          "のって",
+          "のいで",
+          "のして"
+        ],
+        "answer": "のんで",
+        "explanation": "Verbs ending in む/ぶ/ぬ change to んで."
+      },
+      {
+        "id": "e-g6-4",
+        "type": "translate",
+        "prompt": "Translate to Japanese (polite): You must not smoke here.",
+        "answer": "ここで たばこを すってはいけません。",
+        "explanation": "Prohibition uses て-form + はいけません."
+      },
+      {
+        "id": "e-g6-5",
+        "type": "error_fix",
+        "prompt": "Fix the conjugation: あした とうきょうへ いいてください。",
+        "answer": "あした とうきょうへ いってください。",
+        "explanation": "行く is the famous て-form exception: いって (not いいて)."
+      }
+    ]
+  },
+  {
+    "id": "g-l07",
+    "lesson": 7,
+    "level": "N5",
+    "prerequisites": [
+      "g-l06"
+    ],
+    "structure": "〜ている (Ongoing & Resultant State)",
+    "meaning": "Progressive & State Result",
+    "explanation": "て-form + います expresses (1) an action in progress right now, (2) a repeated habit/occupation, or (3) a resultant state (結婚している, 知っている).",
+    "formation": {
+      "formation": "Verb て-form + います / いません (casual: 〜てる / 〜てない)"
+    },
+    "usage": "Crucial distinction: motion/change verbs (行く, 来る, 住む, 結婚する) express resultant states rather than ongoing motion.",
+    "forms": {
+      "affirmative": "よんでいます",
+      "negative": "よんでいません",
+      "past": "よんでいました",
+      "formal": "〜ています",
+      "casual": "〜ている"
+    },
+    "examples": [
+      {
+        "jp": "いま ともだちと でんわで はなしています。",
+        "furigana": "いま ともだちと でんわで はなしています。",
+        "en": "I am talking on the phone with a friend now.",
+        "breakdown": [
+          "いま(now)",
+          "ともだちと(with friend)",
+          "でんわで(by phone)",
+          "はなしています(am talking)"
+        ]
+      },
+      {
+        "jp": "あねは とうきょうに すんでいます。",
+        "furigana": "あねは とうきょうに すんでいます。",
+        "en": "My older sister lives in Tokyo.",
+        "breakdown": [
+          "あね(older sister)",
+          "は(topic)",
+          "とうきょうに(in Tokyo)",
+          "すんでいます(lives)"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "知りません vs 知っていません",
+        "note": "Negative of 知っています (\"know\") is always 知りません, NOT 知っていません."
+      }
+    ],
+    "commonMistakes": [
+      "Saying いいえ、知っていません instead of いいえ、知りません."
+    ],
+    "exercises": [
+      {
+        "id": "e-g7-1",
+        "type": "mcq",
+        "prompt": "How do you say \"I don’t know\"?",
+        "options": [
+          "しりません",
+          "しっていません",
+          "しらないでした",
+          "しりませんでした"
+        ],
+        "answer": "しりません",
+        "explanation": "知っています negates to 知りません."
+      },
+      {
+        "id": "e-g7-2",
+        "type": "construct",
+        "prompt": "Write a sentence saying you are studying Japanese now using 〜ている.",
+        "answer": "いま にほんごを べんきょうしています。",
+        "explanation": "いま + にほんごを + べんきょうしています."
+      },
+      {
+        "id": "e-g7-3",
+        "type": "fill",
+        "prompt": "Use resultant state (married): あには（　　　　　　　）。",
+        "answer": "けっこんしています",
+        "explanation": "Marriage is a resultant state expressed with ています."
+      },
+      {
+        "id": "e-g7-4",
+        "type": "star",
+        "prompt": "Arrange: わたしは　＿＿　＿＿　★　＿＿　います。",
+        "tiles": [
+          "おおさか",
+          "すんで",
+          "に",
+          "いま"
+        ],
+        "starIndex": 2,
+        "correctOrder": [
+          3,
+          0,
+          2,
+          1
+        ],
+        "answer": "いま|おおさか|に|すんで",
+        "explanation": "わたしは いま おおさかに すんでいます = 'I live in Osaka now.'"
+      },
+      {
+        "id": "e-g7-5",
+        "type": "translate",
+        "prompt": "Translate: I went to the library to borrow a book.",
+        "answer": "としょかんへ ほんを かりに いきました。",
+        "explanation": "Purpose of motion uses Verb ます-stem + に + 行く/来る/帰る."
+      }
+    ]
+  },
+  {
+    "id": "g-l08",
+    "lesson": 8,
+    "level": "N5",
+    "prerequisites": [
+      "g-l06",
+      "g-l07"
+    ],
+    "structure": "Short Forms (Present) & 〜と思う / 〜と言う",
+    "meaning": "Plain Style & Quoted Thoughts",
+    "explanation": "Dictionary form (affirmative) and ない-form (negative) are used in casual speech and embedded clauses before 〜と思います / 〜と言っていました.",
+    "formation": {
+      "ruVerb": "食べる / 食べない",
+      "uVerb": "飲む / 飲まない (買う→買わない)",
+      "irregular": "する/しない, くる/こない, ある/ない"
+    },
+    "usage": "Necessary for casual conversation and all complex N4 clauses.",
+    "forms": {
+      "affirmative": "いく / たべる",
+      "negative": "いかない / たべない",
+      "formal": "〜と思います",
+      "casual": "〜と思う"
+    },
+    "examples": [
+      {
+        "jp": "あした あめが ふると おもいます。",
+        "furigana": "あした あめが ふると おもいます。",
+        "en": "I think it will rain tomorrow.",
+        "breakdown": [
+          "あした(tomorrow)",
+          "あめが(rain)",
+          "ふる(falls)",
+          "と(quote)",
+          "おもいます(think)"
+        ]
+      },
+      {
+        "jp": "ここに 車を とめないでください。",
+        "furigana": "ここに くるまを とめないでください。",
+        "en": "Please don’t park your car here.",
+        "breakdown": [
+          "ここに(here)",
+          "くるまを(car)",
+          "とめないでください(please don’t park)"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "〜ないでください vs 〜てはいけません",
+        "note": "ないでください is a polite request (\"please don’t\"); てはいけません is a rule (\"must not\")."
+      }
+    ],
+    "commonMistakes": [
+      "Conjugating 買う negative as 買あない instead of 買わない.",
+      "Using polite ます inside 〜と思います (e.g., 行きますと思います)."
+    ],
+    "exercises": [
+      {
+        "id": "e-g8-1",
+        "type": "error_fix",
+        "prompt": "Fix: あした がっこうへ いきますと おもいます。",
+        "answer": "あした がっこうへ いくと おもいます。",
+        "explanation": "Use the short form (いく) before と おもいます."
+      },
+      {
+        "id": "e-g8-2",
+        "type": "fill",
+        "prompt": "Plain negative of まつ (wait): （　　　）ないでください。",
+        "answer": "また",
+        "explanation": "まつ is an う-verb ending in つ, so negative changes つ → た + ない (またない)."
+      },
+      {
+        "id": "e-g8-3",
+        "type": "mcq",
+        "prompt": "Choose the plain negative of かう (to buy):",
+        "options": [
+          "かわない",
+          "かあない",
+          "かいない",
+          "かない"
+        ],
+        "answer": "かわない",
+        "explanation": "う-ending verbs change う → わ + ない (never あない)."
+      },
+      {
+        "id": "e-g8-4",
+        "type": "star",
+        "prompt": "Arrange: けんさんは　＿＿　＿＿　★　＿＿　いいました。",
+        "tiles": [
+          "いかない",
+          "パーティーに",
+          "と",
+          "あした"
+        ],
+        "starIndex": 2,
+        "correctOrder": [
+          3,
+          1,
+          0,
+          2
+        ],
+        "answer": "あした|パーティーに|いかない|と",
+        "explanation": "Quoted clause uses short form (いかない) before と いいました."
+      },
+      {
+        "id": "e-g8-5",
+        "type": "translate",
+        "prompt": "Translate: Please don't take photos here.",
+        "answer": "ここで しゃしんを とらないでください。",
+        "explanation": "Negative polite request uses ない-form + でください."
+      }
+    ]
+  },
+  {
+    "id": "g-l09",
+    "lesson": 9,
+    "level": "N5",
+    "prerequisites": [
+      "g-l08"
+    ],
+    "structure": "Past Short Forms & Noun Modification",
+    "meaning": "Plain Past & Relative Clauses",
+    "explanation": "Past short forms (〜た / 〜なかった) mirror て-form sound rules. Any short-form clause can directly modify a noun.",
+    "formation": {
+      "pastShort": "た-form (same stem as て-form: 書いて→書いた, 飲んで→飲んだ)",
+      "pastNeg": "〜なかった (飲まなかった, 高くなかった, じゃなかった)",
+      "nounMod": "[Short-form Clause] + Noun"
+    },
+    "usage": "Unlocks descriptive Japanese (\"the book I read yesterday\") and casual past conversation.",
+    "forms": {
+      "affirmative": "よんだ / たべた",
+      "negative": "よまなかった / たべなかった",
+      "past": "た / なかった",
+      "casual": "よんだ"
+    },
+    "examples": [
+      {
+        "jp": "きのう かった ほんは おもしろかったです。",
+        "furigana": "きのう かった ほんは おもしろかったです。",
+        "en": "The book I bought yesterday was interesting.",
+        "breakdown": [
+          "きのうかった(bought yesterday)",
+          "ほん(book)",
+          "は(topic)",
+          "おもしろかったです(was interesting)"
+        ]
+      },
+      {
+        "jp": "もう ひるごはんを たべましたか。",
+        "furigana": "もう ひるごはんを たべましたか。",
+        "en": "Have you eaten lunch yet?",
+        "breakdown": [
+          "もう(already)",
+          "ひるごはんを(lunch)",
+          "たべましたか(did you eat?)"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "もう〜ました vs まだ〜ていません",
+        "note": "Positive answer: はい、もう〜ました. Negative: いいえ、まだ〜ていません."
+      }
+    ],
+    "commonMistakes": [
+      "Answering もう〜ましたか with いいえ、まだ食べませんでした instead of 食べていません."
+    ],
+    "exercises": [
+      {
+        "id": "e-g9-1",
+        "type": "mcq",
+        "prompt": "Answer \"No, not yet\" to もう しゅくだいを しましたか。",
+        "options": [
+          "いいえ、まだ していません。",
+          "いいえ、まだ しませんでした。",
+          "いいえ、もう していません。",
+          "いいえ、しません。"
+        ],
+        "answer": "いいえ、まだ していません。",
+        "explanation": "\"Not yet\" uses まだ + ていません."
+      },
+      {
+        "id": "e-g9-2",
+        "type": "fill",
+        "prompt": "Plain past of よむ (to read): きのう この ほんを（　　　）。",
+        "answer": "よんだ",
+        "explanation": "よむ → よんで → よんだ (matching て/た rule)."
+      },
+      {
+        "id": "e-g9-3",
+        "type": "star",
+        "prompt": "Arrange: これは　＿＿　＿＿　★　＿＿　です。",
+        "tiles": [
+          "かった",
+          "まちで",
+          "かばん",
+          "あの"
+        ],
+        "starIndex": 2,
+        "correctOrder": [
+          3,
+          1,
+          0,
+          2
+        ],
+        "answer": "あの|まちで|かった|かばん",
+        "explanation": "[あの まちで かった] modifies かばん: 'the bag I bought in that town.'"
+      },
+      {
+        "id": "e-g9-4",
+        "type": "error_fix",
+        "prompt": "Fix the error: きのう みました えいがは おもしろかったです。",
+        "answer": "きのう みた えいがは おもしろかったです。",
+        "explanation": "Use the plain past form (みた), not polite みました, before a noun."
+      }
+    ]
+  },
+  {
+    "id": "g-l10",
+    "lesson": 10,
+    "level": "N5",
+    "prerequisites": [
+      "g-l05",
+      "g-l09"
+    ],
+    "structure": "Comparisons & 〜つもりだ",
+    "meaning": "Comparing Items & Intentions",
+    "explanation": "Compare 2 items with A のほうが B より Adj, 3+ items with A の中で B が一番 Adj. 〜つもりだ expresses a firm intention.",
+    "formation": {
+      "comp2": "A のほうが B より Adj です",
+      "comp3": "Category の中で X が いちばん Adj です",
+      "intention": "Verb (short present) + つもりです"
+    },
+    "usage": "Used for preferences, travel plans, and stating personal intentions.",
+    "forms": {
+      "affirmative": "いくつもりです",
+      "negative": "いかないつもりです",
+      "formal": "〜つもりです",
+      "casual": "〜つもりだ"
+    },
+    "examples": [
+      {
+        "jp": "バスより でんしゃの ほうが はやいです。",
+        "furigana": "バスより でんしゃの ほうが はやいです。",
+        "en": "Trains are faster than buses.",
+        "breakdown": [
+          "バスより(than bus)",
+          "でんしゃのほうが(train side)",
+          "はやいです(is fast)"
+        ]
+      },
+      {
+        "jp": "なつやすみに くにへ かえる つもりです。",
+        "furigana": "なつやすみに くにへ かえる つもりです。",
+        "en": "I intend to return to my country during summer break.",
+        "breakdown": [
+          "なつやすみに(in summer)",
+          "くにへ(to home country)",
+          "かえる(return)",
+          "つもりです(intend)"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "〜つもりだ vs 〜予定(よてい)だ",
+        "note": "つもり expresses personal intention; 予定 expresses a scheduled plan."
+      }
+    ],
+    "commonMistakes": [
+      "Mixing up のほうが and より order."
+    ],
+    "exercises": [
+      {
+        "id": "e-g10-1",
+        "type": "star",
+        "prompt": "Order: きせつの なかで　＿＿　＿＿　★　＿＿　です。",
+        "tiles": [
+          "いちばん",
+          "すき",
+          "が",
+          "はる"
+        ],
+        "answer": "はる|が|いちばん|すき",
+        "starIndex": 2,
+        "explanation": "はるが いちばん すきです.",
+        "correctOrder": [
+          3,
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "e-g10-2",
+        "type": "mcq",
+        "prompt": "Complete: りんごの ほうが みかん（　）すきです。",
+        "options": [
+          "より",
+          "ほど",
+          "から",
+          "まで"
+        ],
+        "answer": "より",
+        "explanation": "Compare two items with A のほうが B より Adj."
+      },
+      {
+        "id": "e-g10-3",
+        "type": "fill",
+        "prompt": "Say 'I intend NOT to go tomorrow': あしたは（　　　　）つもりです。",
+        "answer": "いかない",
+        "explanation": "Negative intention uses V-ない + つもりです."
+      },
+      {
+        "id": "e-g10-4",
+        "type": "translate",
+        "prompt": "Translate: My room became clean/pretty.",
+        "answer": "へやが きれいに なりました。",
+        "explanation": "な-adjectives and nouns take に before なる (become)."
+      }
+    ]
+  },
+  {
+    "id": "g-l11",
+    "lesson": 11,
+    "level": "N5",
+    "prerequisites": [
+      "g-l06",
+      "g-l09"
+    ],
+    "structure": "〜たい・〜たり〜たりする・〜ことがある",
+    "meaning": "Desires, Representative Actions & Experiences",
+    "explanation": "Stem + たい expresses \"want to do\"; 〜たり〜たりする lists representative actions; た-form + ことがある expresses past life experience.",
+    "formation": {
+      "tai": "Verb stem + たいです (conjugates like い-adj)",
+      "tari": "Verb た-form + り + Verb た-form + り + します",
+      "koto": "Verb た-form + ことが あります"
+    },
+    "usage": "Covers personal wishes, weekend activities, and \"Have you ever...?\" conversations.",
+    "forms": {
+      "affirmative": "いきたいです / いったことがあります",
+      "negative": "いきたくないです / いったことがありません",
+      "past": "いきたかったです"
+    },
+    "examples": [
+      {
+        "jp": "にほんへ いきたいです。",
+        "furigana": "にほんへ いきたいです。",
+        "en": "I want to go to Japan.",
+        "breakdown": [
+          "にほんへ(to Japan)",
+          "いきたいです(want to go)"
+        ]
+      },
+      {
+        "jp": "ふじさんに のぼった ことが あります。",
+        "furigana": "ふじさんに のぼった ことが あります。",
+        "en": "I have climbed Mt. Fuji.",
+        "breakdown": [
+          "ふじさんに(Mt. Fuji)",
+          "のぼった(climbed)",
+          "ことがあります(have experienced)"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "〜たい vs ほしい",
+        "note": "〜たい is for actions (Verbs); ほしい is for things (Nouns)."
+      }
+    ],
+    "commonMistakes": [
+      "Using 〜たり without ending in する/します.",
+      "Using dictionary form instead of た-form before ことがある when meaning \"have ever done\"."
+    ],
+    "exercises": [
+      {
+        "id": "e-g11-1",
+        "type": "fill",
+        "prompt": "Conjugate to past: にちようびは ほんを よんだり、おんがくを（　　　　）しました。",
+        "answer": "きいたり",
+        "explanation": "きく → きいた → きいたり."
+      },
+      {
+        "id": "e-g11-2",
+        "type": "mcq",
+        "prompt": "Choose the correct form: あさから なにも たべていないので、ラーメンが（　）です。",
+        "options": [
+          "たべたい",
+          "ほしい",
+          "たべている",
+          "たべた"
+        ],
+        "answer": "たべたい",
+        "explanation": "Desire to do an action (Verb) uses stem + たい."
+      },
+      {
+        "id": "e-g11-3",
+        "type": "star",
+        "prompt": "Arrange: わたしは　＿＿　＿＿　★　＿＿　あります。",
+        "tiles": [
+          "ことが",
+          "にほんに",
+          "いった",
+          "いちど"
+        ],
+        "starIndex": 2,
+        "correctOrder": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "answer": "にほんに|いちど|いった|ことが",
+        "explanation": "た-form (いった) + ことが あります = 'have been to Japan once.'"
+      },
+      {
+        "id": "e-g11-4",
+        "type": "error_fix",
+        "prompt": "Fix the error: しゅうまつは ほんを よんだり、えいがを みる たりしました。",
+        "answer": "しゅうまつは ほんを よんだり、えいがを みたりしました。",
+        "explanation": "〜たり attaches to the た-form (みた + り), not the dictionary form."
+      }
+    ]
+  },
+  {
+    "id": "g-l12",
+    "lesson": 12,
+    "level": "N5",
+    "prerequisites": [
+      "g-l08",
+      "g-l09"
+    ],
+    "structure": "〜んです・〜すぎる・〜ほうがいい・〜なければいけません",
+    "meaning": "Explanatory のだ, Excess, Advice & Obligation",
+    "explanation": "〜んです adds explanatory/empathetic tone; Stem + すぎる = \"too much\"; た-form + ほうがいい = advice; ない-stem + なければいけません = \"must\".",
+    "formation": {
+      "ndesu": "Short form + んです (Noun/な-adj present: な + んです)",
+      "sugiru": "V-stem / Adj-stem + すぎる",
+      "nakereba": "V-ない stem + なければいけません (casual: 〜なきゃ)"
+    },
+    "usage": "Completes the N5 foundation and bridges directly into N4 discourse.",
+    "forms": {
+      "affirmative": "いかなければいけません",
+      "negative": "いかなくてもいいです",
+      "formal": "〜んです",
+      "casual": "〜んだ"
+    },
+    "examples": [
+      {
+        "jp": "あたまが いたいんです。",
+        "furigana": "あたまが いたいんです。",
+        "en": "The thing is, I have a headache.",
+        "breakdown": [
+          "あたまが(head)",
+          "いたい(hurts)",
+          "んです(explanation)"
+        ]
+      },
+      {
+        "jp": "くすりを のんだ ほうが いいですよ。",
+        "furigana": "くすりを のんだ ほうが いいですよ。",
+        "en": "You should take medicine.",
+        "breakdown": [
+          "くすりを(medicine)",
+          "のんだ(took)",
+          "ほうがいい(better)",
+          "ですよ(advice)"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "〜ので vs 〜から",
+        "note": "ので is softer and more objective/polite than から."
+      }
+    ],
+    "commonMistakes": [
+      "Forgetting な before んです with nouns/な-adjectives (e.g., 病気んです instead of 病気なんです)."
+    ],
+    "exercises": [
+      {
+        "id": "e-g12-1",
+        "type": "error_fix",
+        "prompt": "Fix the error: きょうは ひまんです。",
+        "answer": "きょうは ひまなんです。",
+        "explanation": "な-adjectives and nouns require な before んです."
+      },
+      {
+        "id": "e-g12-2",
+        "type": "mcq",
+        "prompt": "Give polite advice ('You shouldn't eat too much'): あまり（　）ほうが いいですよ。",
+        "options": [
+          "たべない",
+          "たべた",
+          "たべる",
+          "たべて"
+        ],
+        "answer": "たべない",
+        "explanation": "Negative advice uses ない-form + ほうがいい."
+      },
+      {
+        "id": "e-g12-3",
+        "type": "fill",
+        "prompt": "Obligation ('must study'): まいにち べんきょう（　　　　　　　　　）。",
+        "answer": "しなければいけません",
+        "explanation": "する → しない → しなければいけません."
+      },
+      {
+        "id": "e-g12-4",
+        "type": "translate",
+        "prompt": "Translate: Because this bag is too heavy, I didn't buy it.",
+        "answer": "この かばんは おもすぎるので、かいませんでした。",
+        "explanation": "Stem + すぎる = too heavy; ので gives a softer objective reason."
+      }
+    ]
+  },
+  {
+    "id": "g-l13",
+    "lesson": 13,
+    "level": "N4",
+    "prerequisites": [
+      "g-l03",
+      "g-l08"
+    ],
+    "structure": "Potential Form (可能形) & 〜てみる",
+    "meaning": "Ability & Trying Something Out",
+    "explanation": "Potential verbs express ability (\"can do\"). Objects typically take が instead of を. 〜てみる means \"try doing X to see what happens\".",
+    "formation": {
+      "uVerb": "Change -u to -e + る (読む→読める)",
+      "ruVerb": "Drop る + られる (食べる→食べられる)",
+      "irregular": "する→できる / くる→こられる"
+    },
+    "usage": "Core N4 grammar; potential verbs conjugate as る-verbs.",
+    "forms": {
+      "affirmative": "よめます / やってみます",
+      "negative": "よめません / やってみません",
+      "past": "よめました",
+      "formal": "よめます",
+      "casual": "よめる"
+    },
+    "examples": [
+      {
+        "jp": "かんじが すこし よめます。",
+        "furigana": "かんじが すこし よめます。",
+        "en": "I can read a little kanji.",
+        "breakdown": [
+          "かんじ(kanji)",
+          "が(subj.)",
+          "すこし(a little)",
+          "よめます(can read)"
+        ]
+      },
+      {
+        "jp": "この ケーキを たべてみてください。",
+        "furigana": "この ケーキを たべてみてください。",
+        "en": "Please try eating this cake.",
+        "breakdown": [
+          "このケーキを(this cake)",
+          "たべてみてください(try eating)"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "Potential vs ことができる",
+        "note": "Potential form is more conversational; ことができる is slightly more formal."
+      }
+    ],
+    "commonMistakes": [
+      "Using 〜てみる for involuntary actions like sneezing or raining."
+    ],
+    "exercises": [
+      {
+        "id": "e-g13-1",
+        "type": "mcq",
+        "prompt": "Choose natural usage for 〜てみる:",
+        "options": [
+          "おいしいかどうか、たべてみました。",
+          "あした、あめが ふってみます。",
+          "きのう、ねむってみます。",
+          "まいにち、しんぞうが うごいてみます。"
+        ],
+        "answer": "おいしいかどうか、たべてみました。",
+        "explanation": "〜てみる requires an intentional action."
+      },
+      {
+        "id": "e-g13-2",
+        "type": "fill",
+        "prompt": "Potential form of かく (to write): ひらがなは（　　　）ます。",
+        "answer": "かけ",
+        "explanation": "う-verb かく → かける → かけます."
+      },
+      {
+        "id": "e-g13-3",
+        "type": "star",
+        "prompt": "Arrange: いっしゅうかんに　＿＿　＿＿　★　＿＿　あります。",
+        "tiles": [
+          "が",
+          "にかい",
+          "じゅぎょう",
+          "にほんごの"
+        ],
+        "starIndex": 2,
+        "correctOrder": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "answer": "にかい|にほんごの|じゅぎょう|が",
+        "explanation": "いっしゅうかんに にかい にほんごの じゅぎょうが あります = 'There is Japanese class twice a week.'"
+      },
+      {
+        "id": "e-g13-4",
+        "type": "translate",
+        "prompt": "Translate: This restaurant is delicious, and cheap too, so I often come.",
+        "answer": "この レストランは おいしいし、やすいし、よく きます。",
+        "explanation": "〜し lists multiple parallel reasons supporting the conclusion."
+      }
+    ]
+  },
+  {
+    "id": "g-l14",
+    "lesson": 14,
+    "level": "N4",
+    "prerequisites": [
+      "g-l11"
+    ],
+    "structure": "あげる / くれる / もらう & 〜かもしれません",
+    "meaning": "Giving/Receiving & Possibility",
+    "explanation": "あげる = give (outward); くれる = give (to me/in-group); もらう = receive. 〜かもしれません expresses uncertainty (\"might\").",
+    "formation": {
+      "giving": "Giver は Receiver に Item を あげる/くれる",
+      "receiving": "Receiver は Giver に/から Item を もらう",
+      "maybe": "Short form (no だ) + かもしれません"
+    },
+    "usage": "Perspective-sensitive verbs are heavily tested in JLPT N4 reading & listening.",
+    "forms": {
+      "affirmative": "くれました / もらいました",
+      "negative": "くれませんでした / もらいませんでした",
+      "formal": "〜かもしれません",
+      "casual": "〜かもしれない"
+    },
+    "examples": [
+      {
+        "jp": "ともだちが たんじょうびに はなを くれました。",
+        "furigana": "ともだちが たんじょうびに はなを くれました。",
+        "en": "My friend gave me flowers for my birthday.",
+        "breakdown": [
+          "ともだちが(friend)",
+          "たんじょうびに(on birthday)",
+          "はなを(flowers)",
+          "くれました(gave to me)"
+        ]
+      },
+      {
+        "jp": "あしたは ゆきが ふるかもしれません。",
+        "furigana": "あしたは ゆきが ふるかもしれません。",
+        "en": "It might snow tomorrow.",
+        "breakdown": [
+          "あしたは(tomorrow)",
+          "ゆきが(snow)",
+          "ふる(falls)",
+          "かもしれません(might)"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "あげる vs くれる",
+        "note": "Never use あげる when YOU are the recipient; always use くれる."
+      }
+    ],
+    "commonMistakes": [
+      "Using わたしに あげました instead of わたしに くれました."
+    ],
+    "exercises": [
+      {
+        "id": "e-g14-1",
+        "type": "mcq",
+        "prompt": "せんせいが わたしに ほんを（　）。",
+        "options": [
+          "くださいました",
+          "あげました",
+          "もらいました",
+          "さしあげました"
+        ],
+        "answer": "くださいました",
+        "explanation": "Teacher giving to you uses honorific くださる (from くれる)."
+      },
+      {
+        "id": "e-g14-2",
+        "type": "fill",
+        "prompt": "Fill with possibility ('might not come'): あめなので、たなかさんは（　　　　　　　　）。",
+        "answer": "こないかもしれません",
+        "explanation": "Short negative (こない) + かもしれません = might not come."
+      },
+      {
+        "id": "e-g14-3",
+        "type": "error_fix",
+        "prompt": "Fix the giving/receiving verb: きのう ともだちが わたしに チョコレートを あげました。",
+        "answer": "きのう ともだちが わたしに チョコレートを くれました。",
+        "explanation": "When someone gives TO YOU, always use くれました (never あげました)."
+      },
+      {
+        "id": "e-g14-4",
+        "type": "star",
+        "prompt": "Arrange: わたしは　＿＿　＿＿　★　＿＿　もらいました。",
+        "tiles": [
+          "に",
+          "あね",
+          "じしょ",
+          "を"
+        ],
+        "starIndex": 2,
+        "correctOrder": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "answer": "あね|に|じしょ|を",
+        "explanation": "わたしは あねに じしょを もらいました = 'I received a dictionary from my older sister.'"
+      }
+    ]
+  },
+  {
+    "id": "g-l15",
+    "lesson": 15,
+    "level": "N4",
+    "prerequisites": [
+      "g-l06",
+      "g-l08"
+    ],
+    "structure": "Volitional Form (〜よう) & 〜ておく",
+    "meaning": "Let’s / Planning & Doing in Advance",
+    "explanation": "Volitional form expresses \"Let’s...\" (casual) or \"I’m thinking of...\" (Volitional + と思っています). 〜ておく means doing something in preparation.",
+    "formation": {
+      "uVerb": "Change -u to -o + う (行く→行こう)",
+      "ruVerb": "Drop る + よう (食べる→食べよう)",
+      "irregular": "する→しよう / くる→こよう",
+      "teoku": "Verb て-form + おく (spoken: 〜とく)"
+    },
+    "usage": "Common in everyday conversation and N4 listening dialogues.",
+    "forms": {
+      "affirmative": "いこうとおもっています / かっておきます",
+      "negative": "いかないつもりです / かっておきません",
+      "casual": "いこう"
+    },
+    "examples": [
+      {
+        "jp": "らいねん にほんへ いこうと おもっています。",
+        "furigana": "らいねん にほんへ いこうと おもっています。",
+        "en": "I am thinking of going to Japan next year.",
+        "breakdown": [
+          "らいねん(next year)",
+          "にほんへ(to Japan)",
+          "いこう(volitional)",
+          "とおもっています(am thinking)"
+        ]
+      },
+      {
+        "jp": "りょこうの まえに きっぷを かっておきます。",
+        "furigana": "りょこうの まえに きっぷを かっておきます。",
+        "en": "I will buy the ticket in advance before the trip.",
+        "breakdown": [
+          "りょこうのまえに(before trip)",
+          "きっぷを(ticket)",
+          "かっておきます(buy in advance)"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "Volitional + と思う vs おもっている",
+        "note": "おもっている shows an ongoing/settled plan rather than a sudden decision."
+      }
+    ],
+    "commonMistakes": [
+      "Using 行くと思っています instead of 行こうと思っています for ongoing personal plans."
+    ],
+    "exercises": [
+      {
+        "id": "e-g15-1",
+        "type": "fill",
+        "prompt": "Volitional of する: こんしゅうまつ、そうじを（　　　）とおもっています。",
+        "answer": "しよう",
+        "explanation": "する → しよう."
+      },
+      {
+        "id": "e-g15-2",
+        "type": "mcq",
+        "prompt": "Choose the volitional form of たべる (to eat):",
+        "options": [
+          "たべよう",
+          "たべおう",
+          "たべろ",
+          "たべるよう"
+        ],
+        "answer": "たべよう",
+        "explanation": "る-verbs drop る and add よう."
+      },
+      {
+        "id": "e-g15-3",
+        "type": "translate",
+        "prompt": "Translate: I will clean the room in advance before guests come.",
+        "answer": "おきゃくさんが くる まえに、へやを そうじしておきます。",
+        "explanation": "て-form + おく signals doing an action in preparation."
+      },
+      {
+        "id": "e-g15-4",
+        "type": "error_fix",
+        "prompt": "Fix the error: らいげつ くるまを かう おもっています。",
+        "answer": "らいげつ くるまを かおうと おもっています。",
+        "explanation": "Ongoing personal intention uses Volitional form + と おもっています."
+      }
+    ]
+  },
+  {
+    "id": "g-l16",
+    "lesson": 16,
+    "level": "N4",
+    "prerequisites": [
+      "g-l14"
+    ],
+    "structure": "〜てあげる / てくれる / てもらう & 〜時",
+    "meaning": "Doing Favors & Time Clauses",
+    "explanation": "Attach あげる/くれる/もらう to て-form to express doing/receiving favors. 〜時 (とき) expresses \"when X happens/happened\".",
+    "formation": {
+      "favor": "Verb て-form + あげる / くれる / もらう (polite: 〜ていただけませんか)",
+      "toki": "V-dict / V-た / Adj / Nの + 時"
+    },
+    "usage": "Essential nuance: V-dict + 時 = before/during X; V-た + 時 = after X completed.",
+    "forms": {
+      "affirmative": "おしえてくれました / いったとき",
+      "negative": "おしえてくれませんでした",
+      "formal": "〜ていただけませんか"
+    },
+    "examples": [
+      {
+        "jp": "ともだちが かんじを おしえてくれました。",
+        "furigana": "ともだちが かんじを おしえてくれました。",
+        "en": "My friend kindly taught me kanji.",
+        "breakdown": [
+          "ともだちが(friend)",
+          "かんじを(kanji)",
+          "おしえてくれました(taught for me)"
+        ]
+      },
+      {
+        "jp": "にほんへ いくとき、カメラを かいました。",
+        "furigana": "にほんへ いくとき、カメラを かいました。",
+        "en": "I bought a camera before/when going to Japan.",
+        "breakdown": [
+          "にほんへいくとき(when going to Japan)",
+          "カメラを(camera)",
+          "かいました(bought)"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "いくとき vs いったとき",
+        "note": "いくとき = before arriving; いったとき = after arriving in Japan."
+      }
+    ],
+    "commonMistakes": [
+      "Confusing tense inside 〜時 (it is relative to the main clause, not absolute past)."
+    ],
+    "exercises": [
+      {
+        "id": "e-g16-1",
+        "type": "mcq",
+        "prompt": "Which means \"when I arrived in Tokyo (after arriving), I called my mom\"?",
+        "options": [
+          "とうきょうへ いったとき、ははに でんわしました。",
+          "とうきょうへ いくとき、ははに でんわしました。",
+          "とうきょうへ いってとき、でんわしました。",
+          "とうきょうへ いくと、でんわしました。"
+        ],
+        "answer": "とうきょうへ いったとき、ははに でんわしました。",
+        "explanation": "Action after arriving uses V-た + 時."
+      },
+      {
+        "id": "e-g16-2",
+        "type": "fill",
+        "prompt": "Polite favor request: まどを（　　　　　　　　　）か。",
+        "answer": "しめていただけません",
+        "explanation": "〜ていただけませんか is a very polite way to ask someone to do a favor."
+      },
+      {
+        "id": "e-g16-3",
+        "type": "star",
+        "prompt": "Arrange: ともだちが　＿＿　＿＿　★　＿＿　くれました。",
+        "tiles": [
+          "を",
+          "てつだって",
+          "わたしの",
+          "ひっこし"
+        ],
+        "starIndex": 2,
+        "correctOrder": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "answer": "わたしの|ひっこし|を|てつだって",
+        "explanation": "ともだちが わたしの ひっこしを てつだってくれました = 'My friend helped me with my move.'"
+      },
+      {
+        "id": "e-g16-4",
+        "type": "translate",
+        "prompt": "Translate: I hope the weather is nice tomorrow.",
+        "answer": "あしたは いい てんきに なると いいですね。",
+        "explanation": "Short form + と いいですね expresses a warm hope or wish."
+      }
+    ]
+  },
+  {
+    "id": "g-l17",
+    "lesson": 17,
+    "level": "N4",
+    "prerequisites": [
+      "g-l08",
+      "g-l09"
+    ],
+    "structure": "〜そうです (Hearsay) & 〜たら (Conditional)",
+    "meaning": "Reporting Hearsay & \"If / When\"",
+    "explanation": "Short form + そうです = \"I heard that...\" (different from stem + そうです = \"looks like\"). 〜たら = Past short form + ら (\"if/when\").",
+    "formation": {
+      "hearsay": "Short form + そうです (no だ/な drops? Keep だ for nouns/na-adj!)",
+      "tara": "Verb/Adj/Noun Past Short + ら (行く→行ったら, 高い→高かったら)"
+    },
+    "usage": "〜たら is the most versatile conditional in spoken Japanese.",
+    "forms": {
+      "affirmative": "いくそうです / いったら",
+      "negative": "いかないそうです / いかなかったら",
+      "casual": "〜って / 〜たら"
+    },
+    "examples": [
+      {
+        "jp": "てんきよほうによると、あしたは さむいそうです。",
+        "furigana": "てんきよほうによると、あしたは さむいそうです。",
+        "en": "According to the weather forecast, it will be cold tomorrow.",
+        "breakdown": [
+          "てんきよほうによると(according to forecast)",
+          "あしたは(tomorrow)",
+          "さむいそうです(heard it’s cold)"
+        ]
+      },
+      {
+        "jp": "じかんが あったら、えいがを みに いきましょう。",
+        "furigana": "じかんが あったら、えいがを みに いきましょう。",
+        "en": "If we have time, let’s go see a movie.",
+        "breakdown": [
+          "じかんがあったら(if have time)",
+          "えいがをみに(to see movie)",
+          "いきましょう(let’s go)"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "〜そうです (Hearsay) vs 〜そうです (Appearance)",
+        "note": "Plain form + そうです = hearsay (\"I heard\"); Stem + そうです = looks like (\"looks delicious\")."
+      }
+    ],
+    "commonMistakes": [
+      "Dropping い from い-adjectives for hearsay (さむそうです = looks cold, NOT heard it’s cold)."
+    ],
+    "exercises": [
+      {
+        "id": "e-g17-1",
+        "type": "mcq",
+        "prompt": "Which means \"I heard this ramen is delicious\"?",
+        "options": [
+          "この ラーメンは おいしいそうです。",
+          "この ラーメンは おいしそうです。",
+          "この ラーメンは おいしいみたいです。",
+          "この ラーメンは おいしいはずです。"
+        ],
+        "answer": "この ラーメンは おいしいそうです。",
+        "explanation": "Full plain form (おいしい) + そうです = hearsay."
+      },
+      {
+        "id": "e-g17-2",
+        "type": "fill",
+        "prompt": "Conditional 〜たら for あめ (noun): あした（　　　　）、いえに います。",
+        "answer": "あめだったら",
+        "explanation": "Noun + だったら forms the 〜たら conditional."
+      },
+      {
+        "id": "e-g17-3",
+        "type": "error_fix",
+        "prompt": "Fix hearsay form: ニュースによると、あしたは あつい だったそうです。",
+        "answer": "ニュースによると、あしたは あついそうです。",
+        "explanation": "Hearsay attaches directly to the appropriate tense plain form (あつい + そうです)."
+      },
+      {
+        "id": "e-g17-4",
+        "type": "translate",
+        "prompt": "Translate: You don't have to come tomorrow.",
+        "answer": "あしたは こなくても いいです。",
+        "explanation": "くる → こない → こなくてもいいです ('don't have to')."
+      }
+    ]
+  },
+  {
+    "id": "g-l18",
+    "lesson": 18,
+    "level": "N4",
+    "prerequisites": [
+      "g-l06",
+      "g-l07"
+    ],
+    "structure": "Transitivity Pairs & 〜てしまう",
+    "meaning": "Intransitive/Transitive & Regret/Completion",
+    "explanation": "Transitive verbs take を (人がドアを開ける); intransitive verbs take が + ている for resultant state (ドアが開いている). 〜てしまう shows completion or regret.",
+    "formation": {
+      "state": "Intransitive V-ている (窓が閉まっている)",
+      "shimau": "Verb て-form + しまう (casual: 〜ちゃう / 〜じゃう)"
+    },
+    "usage": "Transitivity pairs are a top-frequency N4 test target.",
+    "forms": {
+      "affirmative": "あいています / わすれてしまいました",
+      "negative": "あいていません / わすれてしまいません",
+      "past": "わすれてしまいました"
+    },
+    "examples": [
+      {
+        "jp": "でんきが ついています。",
+        "furigana": "でんきが ついています。",
+        "en": "The light is on.",
+        "breakdown": [
+          "でんきが(light)",
+          "ついています(is on)"
+        ]
+      },
+      {
+        "jp": "パスポートを わすれてしまいました。",
+        "furigana": "パスポートを わすれてしまいました。",
+        "en": "I accidentally forgot my passport.",
+        "breakdown": [
+          "パスポートを(passport)",
+          "わすれてしまいました(regrettably forgot)"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "〜ている vs 〜てある",
+        "note": "Intransitive + ている states a condition neutrally; Transitive + てある implies someone intentionally prepared it."
+      }
+    ],
+    "commonMistakes": [
+      "Using transitive verb + ている for a stationary state (ドアを開けている instead of 開いている)."
+    ],
+    "exercises": [
+      {
+        "id": "e-g18-1",
+        "type": "mcq",
+        "prompt": "The window is open (state): まどが（　）。",
+        "options": [
+          "あいています",
+          "あけています",
+          "あきます",
+          "あけました"
+        ],
+        "answer": "あいています",
+        "explanation": "あいています (intransitive 開く + ている) describes the current open state."
+      },
+      {
+        "id": "e-g18-2",
+        "type": "fill",
+        "prompt": "Express regret ('I should have studied more'): もっと（　　　　　　　　）です。",
+        "answer": "べんきょうすればよかった",
+        "explanation": "〜ばよかったです expresses wishing you had done something differently."
+      },
+      {
+        "id": "e-g18-3",
+        "type": "star",
+        "prompt": "Arrange: わたしは　＿＿　＿＿　★　＿＿　います。",
+        "tiles": [
+          "ききながら",
+          "おんがく",
+          "べんきょうして",
+          "を"
+        ],
+        "starIndex": 2,
+        "correctOrder": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "answer": "おんがく|を|ききながら|べんきょうして",
+        "explanation": "V-stem + ながら indicates two simultaneous actions (main action comes last)."
+      },
+      {
+        "id": "e-g18-4",
+        "type": "error_fix",
+        "prompt": "Fix the error: でんしゃに かさを わすれて います。(meaning: accidentally left it)",
+        "answer": "でんしゃに かさを わすれて しまいました。",
+        "explanation": "Use 〜てしまいました to convey regrettable completion."
+      }
+    ]
+  },
+  {
+    "id": "g-l19",
+    "lesson": 19,
+    "level": "N4",
+    "prerequisites": [
+      "g-l16"
+    ],
+    "structure": "Honorific Verbs (尊敬語) & 〜はずです",
+    "meaning": "Respectful Language & Expectation",
+    "explanation": "Honorific expressions elevate the listener or a respected third party (いらっしゃる, おっしゃる, なさる, お+Stem+になる). 〜はずです means \"should/expected to\".",
+    "formation": {
+      "special": "行く/来る/いる→いらっしゃる, 食べる/飲む→召し上がる, 言う→おっしゃる, する→なさる",
+      "pattern": "お + Verb Stem + になる",
+      "hazu": "Short form (Noun の / な-adj な) + はずです"
+    },
+    "usage": "Essential for workplace, customer interactions, and N4 keigo listening questions.",
+    "forms": {
+      "affirmative": "いらっしゃいます / くるはずです",
+      "negative": "いらっしゃいません / こないはずです"
+    },
+    "examples": [
+      {
+        "jp": "しゃちょうは もう おかえりに なりましたか。",
+        "furigana": "しゃちょうは もう おかえりに なりましたか。",
+        "en": "Has the president already gone home?",
+        "breakdown": [
+          "しゃちょうは(president)",
+          "もう(already)",
+          "おかえりになりましたか(honorific returned?)"
+        ]
+      },
+      {
+        "jp": "たなかさんは きょう くるはずです。",
+        "furigana": "たなかさんは きょう くるはずです。",
+        "en": "Tanaka-san is supposed to come today.",
+        "breakdown": [
+          "たなかさんは(Tanaka)",
+          "きょう(today)",
+          "くるはずです(is expected to come)"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "Honorific (尊敬語) vs Humble (謙譲語)",
+        "note": "Honorific elevates THEIR actions; Humble lowers YOUR own actions."
+      }
+    ],
+    "commonMistakes": [
+      "Using honorific verbs for your own actions."
+    ],
+    "exercises": [
+      {
+        "id": "e-g19-1",
+        "type": "mcq",
+        "prompt": "しゃちょうは もう（　）か。",
+        "options": [
+          "いらっしゃいました",
+          "まいりました",
+          "いたしました",
+          "おりました"
+        ],
+        "answer": "いらっしゃいました",
+        "explanation": "Use honorific いらっしゃる for the president."
+      },
+      {
+        "id": "e-g19-2",
+        "type": "mcq",
+        "prompt": "What is the honorific (尊敬語) equivalent of 食べる / 飲む?",
+        "options": [
+          "めしあがる",
+          "いただく",
+          "おっしゃる",
+          "いらっしゃる"
+        ],
+        "answer": "めしあがる",
+        "explanation": "めしあがる elevates someone else's eating or drinking; いただく is humble."
+      },
+      {
+        "id": "e-g19-3",
+        "type": "fill",
+        "prompt": "Expectation (〜はずです): もう でたので、3じには（　　　）はずです。",
+        "answer": "つく",
+        "explanation": "Dictionary form つく + はずです = 'is expected to arrive by 3.'"
+      },
+      {
+        "id": "e-g19-4",
+        "type": "translate",
+        "prompt": "Translate: Thank you for teaching me Japanese.",
+        "answer": "にほんごを おしえてくれて ありがとう。",
+        "explanation": "V-て + くれて ありがとう thanks someone for doing an action for you."
+      }
+    ]
+  },
+  {
+    "id": "g-l20",
+    "lesson": 20,
+    "level": "N4",
+    "prerequisites": [
+      "g-l19"
+    ],
+    "structure": "Humble / Extra-Modest (謙譲語・丁重語) & 〜やすい/にくい",
+    "meaning": "Modest Language & Ease/Difficulty",
+    "explanation": "Humble verbs lower your actions toward someone higher (お+Stem+する, いただく, うかがう, まいる). Stem + やすい/にくい = easy/hard to do.",
+    "formation": {
+      "humble": "行く/来る→まいる/うかがう, 言う→申す, する→いたす, もらう→いただく",
+      "ease": "Verb Stem + やすい / にくい (conjugates as い-adj)"
+    },
+    "usage": "Completes the 3-way Keigo system tested in JLPT N4.",
+    "forms": {
+      "affirmative": "うかがいます / よみやすいです",
+      "negative": "うかがいません / よみにくいです"
+    },
+    "examples": [
+      {
+        "jp": "あした 先生の おたくへ うかがいます。",
+        "furigana": "あした せんせいの おたくへ うかがいます。",
+        "en": "I will visit the teacher’s home tomorrow.",
+        "breakdown": [
+          "あした(tomorrow)",
+          "せんせいのおたくへ(to teacher’s home)",
+          "うかがいます(humble visit)"
+        ]
+      },
+      {
+        "jp": "この じしょは とても つかいやすいです。",
+        "furigana": "この じしょは とても つかいやすいです。",
+        "en": "This dictionary is very easy to use.",
+        "breakdown": [
+          "このじしょは(this dictionary)",
+          "とても(very)",
+          "つかいやすいです(easy to use)"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "〜やすい vs かんたん",
+        "note": "〜やすい attaches to verb stems (\"easy to V\"); かんたん modifies nouns/actions (\"simple\")."
+      }
+    ],
+    "commonMistakes": [
+      "Using いらっしゃいます for your own movement instead of まいります/うかがいます."
+    ],
+    "exercises": [
+      {
+        "id": "e-g20-1",
+        "type": "fill",
+        "prompt": "Humble form of もらう: せんせいに ほんを（　　　　　）。",
+        "answer": "いただきました",
+        "explanation": "Humble form of もらう is いただく."
+      },
+      {
+        "id": "e-g20-2",
+        "type": "mcq",
+        "prompt": "Choose the humble form of 行く used toward a teacher's home:",
+        "options": [
+          "うかがいます",
+          "いらっしゃいます",
+          "おっしゃいます",
+          "なさいます"
+        ],
+        "answer": "うかがいます",
+        "explanation": "うかがう humbly lowers your own action of visiting/asking."
+      },
+      {
+        "id": "e-g20-3",
+        "type": "star",
+        "prompt": "Arrange: この　＿＿　＿＿　★　＿＿　やすくて　べんりです。",
+        "tiles": [
+          "とても",
+          "は",
+          "じしょ",
+          "つかい"
+        ],
+        "starIndex": 2,
+        "correctOrder": [
+          2,
+          1,
+          0,
+          3
+        ],
+        "answer": "じしょ|は|とても|つかい",
+        "explanation": "この じしょは とても つかいやすくて べんりです = 'This dictionary is very easy to use and convenient.'"
+      },
+      {
+        "id": "e-g20-4",
+        "type": "translate",
+        "prompt": "Translate: I went to school without eating breakfast.",
+        "answer": "あさごはんを たべないで がっこうへ いきました。",
+        "explanation": "ないで attaches to the ない-stem to express doing X without doing Y."
+      }
+    ]
+  },
+  {
+    "id": "g-l21",
+    "lesson": 21,
+    "level": "N4",
+    "prerequisites": [
+      "g-l18"
+    ],
+    "structure": "Passive Sentences (受身形) & 〜てある",
+    "meaning": "Passive Voice & Prepared States",
+    "explanation": "Passive expresses actions done to you (often adversely: \"suffering passive\"). Transitive て-form + ある describes a state intentionally prepared by someone.",
+    "formation": {
+      "uVerb": "Change -u to -a + れる (叱る→叱られる)",
+      "ruVerb": "Drop る + られる (褒める→褒められる)",
+      "irregular": "する→される / くる→こられる",
+      "tearu": "Object が + Transitive て-form + ある"
+    },
+    "usage": "High-priority N4 grammar; distinguish passive from 〜てもらう (beneficial) and potential.",
+    "forms": {
+      "affirmative": "ほめられました / かいてあります",
+      "negative": "ほめられませんでした / かいてありません"
+    },
+    "examples": [
+      {
+        "jp": "せんせいに ほめられました。",
+        "furigana": "せんせいに ほめられました。",
+        "en": "I was praised by the teacher.",
+        "breakdown": [
+          "せんせいに(by teacher)",
+          "ほめられました(was praised)"
+        ]
+      },
+      {
+        "jp": "テーブルの うえに 花が かざってあります。",
+        "furigana": "テーブルの うえに はなが かざってあります。",
+        "en": "Flowers have been arranged on the table.",
+        "breakdown": [
+          "テーブルのうえに(on table)",
+          "はなが(flowers)",
+          "かざってあります(have been arranged)"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "Passive vs 〜てもらう",
+        "note": "Passive is neutral or negative (\"got rained on\"); 〜てもらう implies gratitude for a favor."
+      }
+    ],
+    "commonMistakes": [
+      "Using passive for a welcome favor where 〜てもらう is expected."
+    ],
+    "exercises": [
+      {
+        "id": "e-g21-1",
+        "type": "translate",
+        "prompt": "Translate: It rained on me on the way home (suffering passive).",
+        "answer": "かえる とちゅうで あめに ふられました。",
+        "explanation": "Adversative passive: あめに ふられました."
+      },
+      {
+        "id": "e-g21-2",
+        "type": "mcq",
+        "prompt": "Choose the passive form of しかる (to scold):",
+        "options": [
+          "しかられる",
+          "しからせる",
+          "しかれる",
+          "しかりられる"
+        ],
+        "answer": "しかられる",
+        "explanation": "う-verb しかる changes る → ら + れる = しかられる."
+      },
+      {
+        "id": "e-g21-3",
+        "type": "fill",
+        "prompt": "Prepared state (written on memo): メモに じかんが（　　　）あります。",
+        "answer": "かいて",
+        "explanation": "Transitive verb て-form + ある indicates someone wrote it there intentionally."
+      },
+      {
+        "id": "e-g21-4",
+        "type": "error_fix",
+        "prompt": "Fix the error: あしを ふまれましたので、とても うれしかったです。(natural context: got praised)",
+        "answer": "せんせいに ほめられたので、とても うれしかったです。",
+        "explanation": "ふむ (step on) is unpleasant; ほめる (praise) matches うれしかったです."
+      }
+    ]
+  },
+  {
+    "id": "g-l22",
+    "lesson": 22,
+    "level": "N4",
+    "prerequisites": [
+      "g-l21"
+    ],
+    "structure": "Causative Sentences (使役形) & 〜ば / 〜のに",
+    "meaning": "Making/Letting & Hypothetical / Contrast",
+    "explanation": "Causative (〜させる / 〜せる) means \"make someone do\" or \"let someone do\" (often + てください). 〜ば = conditional; 〜のに = \"even though\" (surprise/disappointment).",
+    "formation": {
+      "uVerb": "Change -u to -a + せる (行く→行かせる)",
+      "ruVerb": "Drop る + させる (食べる→食べさせる)",
+      "ba": "Change -u to -e + ば (行く→行けば, 高い→高ければ)"
+    },
+    "usage": "Combines with giving/receiving (〜させてください = \"please let me do...\").",
+    "forms": {
+      "affirmative": "いかせます / いけば",
+      "negative": "いかせません / いかなければ",
+      "formal": "〜させてください"
+    },
+    "examples": [
+      {
+        "jp": "わたしに やらせてください。",
+        "furigana": "わたしに やらせてください。",
+        "en": "Please let me do it.",
+        "breakdown": [
+          "わたしに(me)",
+          "やらせてください(please let do)"
+        ]
+      },
+      {
+        "jp": "れんしゅうすれば、じょうずに なりますよ。",
+        "furigana": "れんしゅうすれば、じょうずに なりますよ。",
+        "en": "If you practice, you will become skilled.",
+        "breakdown": [
+          "れんしゅうすれば(if practice)",
+          "じょうずになりますよ(will become skilled)"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "〜のに vs 〜けど",
+        "note": "のに carries stronger disappointment or surprise (\"even though X, Y!\")."
+      }
+    ],
+    "commonMistakes": [
+      "Dropping な before のに with nouns/な-adjectives (ひまのに → ひまなのに)."
+    ],
+    "exercises": [
+      {
+        "id": "e-g22-1",
+        "type": "fill",
+        "prompt": "Let me go home early: きょうは はやく（　　　　）ください。",
+        "answer": "かえらせて",
+        "explanation": "かえる → かえらせる → かえらせて."
+      },
+      {
+        "id": "e-g22-2",
+        "type": "mcq",
+        "prompt": "Choose the causative form of たべる (make/let eat):",
+        "options": [
+          "たべさせる",
+          "たべられる",
+          "たべせる",
+          "たべよう"
+        ],
+        "answer": "たべさせる",
+        "explanation": "る-verbs drop る and add させる for causative."
+      },
+      {
+        "id": "e-g22-3",
+        "type": "error_fix",
+        "prompt": "Fix the error: ひまのに、どこにも いきませんでした。",
+        "answer": "ひまなのに、どこにも いきませんでした。",
+        "explanation": "な-adjectives and nouns require な before のに."
+      },
+      {
+        "id": "e-g22-4",
+        "type": "translate",
+        "prompt": "Translate: Even though I studied hard, I failed the test.",
+        "answer": "いっしょうけんめい べんきょうしたのに、しけんに しっぱいしました。",
+        "explanation": "〜のに expresses disappointment when the result contradicts expectation."
+      }
+    ]
+  },
+  {
+    "id": "g-l23",
+    "lesson": 23,
+    "level": "N4",
+    "prerequisites": [
+      "g-l22"
+    ],
+    "structure": "Causative-Passive (〜させられる) & 〜ことにする",
+    "meaning": "Forced Actions & Decisions",
+    "explanation": "Causative-passive expresses being forced/made to do something against one’s will. 〜ことにする = decide to; 〜ことにしている = make it a habit.",
+    "formation": {
+      "uVerb": "〜あせられる (often contracted to 〜あされる, except す-verbs: 話させられる)",
+      "ruVerb": "〜させられる",
+      "koto": "V-dict / V-ない + ことにする / ことにしている"
+    },
+    "usage": "Classic capstone N4 grammar heavily tested in sentence ordering and reading.",
+    "forms": {
+      "affirmative": "またされました / いくことにしました",
+      "negative": "いかないことにしました"
+    },
+    "examples": [
+      {
+        "jp": "びょういんで 2じかんも またされました。",
+        "furigana": "びょういんで にじかんも またされました。",
+        "en": "I was made to wait for two whole hours at the hospital.",
+        "breakdown": [
+          "びょういんで(at hospital)",
+          "2じかんも(2 whole hours)",
+          "またされました(was made to wait)"
+        ]
+      },
+      {
+        "jp": "まいにち 30ぷん あるく ことにしています。",
+        "furigana": "まいにち さんじゅっぷん あるく ことにしています。",
+        "en": "I make it a rule to walk 30 minutes every day.",
+        "breakdown": [
+          "まいにち(every day)",
+          "30ぷんあるく(walk 30 min)",
+          "ことにしています(make a habit)"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "〜ことにする vs 〜ことになる",
+        "note": "ことにする = YOUR decision; ことになる = decided by external circumstances/rules."
+      }
+    ],
+    "commonMistakes": [
+      "Contracting す-ending verbs (はなさされる is wrong; must be はなさせられる)."
+    ],
+    "exercises": [
+      {
+        "id": "e-g23-1",
+        "type": "mcq",
+        "prompt": "Which means \"It was decided (by the company) that I will go to Osaka\"?",
+        "options": [
+          "おおさかへ いく ことに なりました。",
+          "おおさかへ いく ことに しました。",
+          "おおさかへ いく はずです。",
+          "おおさかへ いこうと おもいます。"
+        ],
+        "answer": "おおさかへ いく ことに なりました。",
+        "explanation": "External/organizational decisions use 〜ことになる."
+      },
+      {
+        "id": "e-g23-2",
+        "type": "mcq",
+        "prompt": "Which causative-passive form is CORRECT for はなす (to speak)?",
+        "options": [
+          "はなさせられる",
+          "はなさされる",
+          "はなされる",
+          "はなしさせる"
+        ],
+        "answer": "はなさせられる",
+        "explanation": "Verbs ending in す do NOT contract; always use はなさせられる."
+      },
+      {
+        "id": "e-g23-3",
+        "type": "fill",
+        "prompt": "Personal decision ('I decided not to drink coffee'): コーヒーを（　　　　）ことにしました。",
+        "answer": "のまない",
+        "explanation": "Negative decision uses V-ない + ことにしました."
+      },
+      {
+        "id": "e-g23-4",
+        "type": "translate",
+        "prompt": "Translate: I make it a habit to read Japanese for 15 minutes every day.",
+        "answer": "まいにち じゅうごふん にほんごを よむ ことにしています。",
+        "explanation": "〜ことにしている expresses an ongoing personal rule/habit."
+      }
+    ]
+  },
+  {
+    "id": "g-n4-bridge",
+    "lesson": 24,
+    "level": "N4",
+    "prerequisites": [
+      "g-l17",
+      "g-l23"
+    ],
+    "structure": "N4 Bridge: 〜ようだ・〜ようにする・〜てばかり",
+    "meaning": "Conjecture, Effort & \"Nothing But\"",
+    "explanation": "Essential N4 patterns bridging Genki II to JLPT N4: 〜ようだ (inference from evidence), 〜ようにする/なる (make effort / reach state), 〜てばかりいる (doing only X).",
+    "formation": {
+      "youda": "Short form (Noun の / な-adj な) + ようです",
+      "youni": "V-dict / V-ない + ようにする / ようになる",
+      "bakari": "Verb て-form + ばかりいる"
+    },
+    "usage": "Frequently appears in JLPT N4 reading comprehension and grammar usage sections.",
+    "forms": {
+      "affirmative": "はなせるようになりました",
+      "negative": "わすれないようにしています"
+    },
+    "examples": [
+      {
+        "jp": "にほんごが すこし はなせる ように なりました。",
+        "furigana": "にほんごが すこし はなせる ように なりました。",
+        "en": "I became able to speak Japanese a little.",
+        "breakdown": [
+          "にほんごが(Japanese)",
+          "すこし(a little)",
+          "はなせる(can speak)",
+          "ようになりました(became able)"
+        ]
+      },
+      {
+        "jp": "あまい ものばかり たべてはいけません。",
+        "furigana": "あまい ものばかり たべてはいけません。",
+        "en": "You must not eat nothing but sweets.",
+        "breakdown": [
+          "あまいものばかり(only sweets)",
+          "たべてはいけません(must not eat)"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "〜ようになる vs 〜ようにする",
+        "note": "なる = natural/gradual change of ability/habit; する = deliberate conscious effort."
+      }
+    ],
+    "commonMistakes": [
+      "Using potential verb with ようにする instead of ようになる."
+    ],
+    "exercises": [
+      {
+        "id": "e-g24-1",
+        "type": "star",
+        "prompt": "Order: にほんごが　＿＿　＿＿　★　＿＿　なりました。",
+        "tiles": [
+          "すこし",
+          "はなせる",
+          "ように",
+          "ようやく"
+        ],
+        "answer": "ようやく|すこし|はなせる|ように",
+        "starIndex": 2,
+        "explanation": "ようやく すこし はなせる ように なりました.",
+        "correctOrder": [
+          3,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "e-g24-2",
+        "type": "mcq",
+        "prompt": "Choose the natural verb: まどから みると、そとは さむい（　）。",
+        "options": [
+          "ようです",
+          "ようにします",
+          "ばかりいます",
+          "はずです"
+        ],
+        "answer": "ようです",
+        "explanation": "Inference from visual evidence uses plain form + ようです."
+      },
+      {
+        "id": "e-g24-3",
+        "type": "fill",
+        "prompt": "Conscious effort ('try not to forget'): わすれない（　　　　　）います。",
+        "answer": "ようにして",
+        "explanation": "Deliberate effort uses V-dict/V-ない + ようにしています."
+      },
+      {
+        "id": "e-g24-4",
+        "type": "error_fix",
+        "prompt": "Fix the error: およげる ように します。",
+        "answer": "およげる ように なります。",
+        "explanation": "Potential verbs describe a change of ability, which pairs with ようになる (not する)."
+      }
+    ]
+  }
+]

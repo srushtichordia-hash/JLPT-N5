@@ -1,1 +1,3127 @@
-[{"id":"v-0001","lesson":1,"level":"N5","word":"学生","kanji":"学生","reading":"がくせい","meaning":"student","pos":"Noun","collocations":["大学生 (university student)"],"example":{"jp":"わたしは だいがくの がくせいです。","furigana":"わたしは だいがくの がくせいです。","en":"I am a university student."},"related":[],"confusedWith":[{"word":"先生 (せんせい)","note":"teacher"}]},{"id":"v-0002","lesson":1,"level":"N5","word":"日本語","kanji":"日本語","reading":"にほんご","meaning":"Japanese language","pos":"Noun","collocations":["日本語を 勉強する"],"example":{"jp":"まいにち にほんごを べんきょうします。","furigana":"まいにち にほんごを べんきょうします。","en":"I study Japanese every day."},"related":[],"confusedWith":[{"word":"日本人 (にほんじん)","note":"Japanese person"}]},{"id":"v-0003","lesson":2,"level":"N5","word":"辞書","kanji":"辞書","reading":"じしょ","meaning":"dictionary","pos":"Noun","collocations":["日本語の 辞書"],"example":{"jp":"この じしょは とても べんりです。","furigana":"この じしょは とても べんりです。","en":"This dictionary is very convenient."},"related":[],"confusedWith":[]},{"id":"v-0004","lesson":2,"level":"N5","word":"高い","kanji":"高い","reading":"たかい","meaning":"expensive; high/tall","pos":"い-Adjective","collocations":["値段が 高い"],"example":{"jp":"その かばんは すこし たかいです。","furigana":"その かばんは すこし たかいです。","en":"That bag is a little expensive."},"related":[],"confusedWith":[{"word":"安い (やすい)","note":"inexpensive (antonym)"}]},{"id":"v-0005","lesson":3,"level":"N5","word":"約束","kanji":"約束","reading":"やくそく","meaning":"promise; appointment","pos":"Noun / する-verb","collocations":["約束を 守る (keep a promise)"],"example":{"jp":"きょう ともだちと やくそくが あります。","furigana":"きょう ともだちと やくそくが あります。","en":"I have plans with a friend today."},"related":[],"confusedWith":[]},{"id":"v-0006","lesson":3,"level":"N5","word":"飲む","kanji":"飲む","reading":"のむ","meaning":"to drink","pos":"う-Verb","collocations":["コーヒーを 飲む","薬を 飲む (take medicine)"],"example":{"jp":"あさ いつも おちゃを のみます。","furigana":"あさ いつも おちゃを のみます。","en":"I always drink tea in the morning."},"related":[],"confusedWith":[]},{"id":"v-0007","lesson":4,"level":"N5","word":"図書館","kanji":"図書館","reading":"としょかん","meaning":"library","pos":"Noun","collocations":["図書館で 借りる"],"example":{"jp":"としょかんで ほんを よみます。","furigana":"としょかんで ほんを よみます。","en":"I read books at the library."},"related":[],"confusedWith":[{"word":"本屋 (ほんや)","note":"bookstore (sells books)"}]},{"id":"v-0008","lesson":4,"level":"N5","word":"会う","kanji":"会う","reading":"あう","meaning":"to meet (takes に)","pos":"う-Verb","collocations":["友だちに 会う"],"example":{"jp":"きのう えきで ともだちに あいました。","furigana":"きのう えきで ともだちに あいました。","en":"I met my friend at the station yesterday."},"related":[],"confusedWith":[]},{"id":"v-0009","lesson":5,"level":"N5","word":"静か","kanji":"静か","reading":"しずか","meaning":"quiet; peaceful","pos":"な-Adjective","collocations":["静かな 部屋"],"example":{"jp":"この まちは とても しずかです。","furigana":"この まちは とても しずかです。","en":"This town is very quiet."},"related":[],"confusedWith":[{"word":"にぎやか","note":"lively (antonym)"}]},{"id":"v-0010","lesson":5,"level":"N5","word":"旅行","kanji":"旅行","reading":"りょこう","meaning":"travel; trip","pos":"Noun / する-verb","collocations":["旅行に 行く"],"example":{"jp":"なつに おきなわへ りょこうします。","furigana":"なつに おきなわへ りょこうします。","en":"I will travel to Okinawa in summer."},"related":[],"confusedWith":[]},{"id":"v-0011","lesson":6,"level":"N5","word":"電気","kanji":"電気","reading":"でんき","meaning":"electricity; light","pos":"Noun","collocations":["電気を つける / 消す"],"example":{"jp":"へやの でんきを けしてください。","furigana":"へやの でんきを けしてください。","en":"Please turn off the room light."},"related":[],"confusedWith":[]},{"id":"v-0012","lesson":6,"level":"N5","word":"急ぐ","kanji":"急ぐ","reading":"いそぐ","meaning":"to hurry","pos":"う-Verb","collocations":["駅へ 急ぐ"],"example":{"jp":"じかんが ないから、いそぎましょう。","furigana":"じかんが ないから、いそぎましょう。","en":"Since we don’t have time, let’s hurry."},"related":[],"confusedWith":[]},{"id":"v-0013","lesson":7,"level":"N5","word":"家族","kanji":"家族","reading":"かぞく","meaning":"family","pos":"Noun","collocations":["家族と 住む"],"example":{"jp":"かぞくは みんな げんきです。","furigana":"かぞくは みんな げんきです。","en":"Everyone in my family is well."},"related":[],"confusedWith":[]},{"id":"v-0014","lesson":7,"level":"N5","word":"親切","kanji":"親切","reading":"しんせつ","meaning":"kind; helpful","pos":"な-Adjective","collocations":["親切な 人"],"example":{"jp":"にほんの ひとは とても しんせつです。","furigana":"にほんの ひとは とても しんせつです。","en":"People in Japan are very kind."},"related":[],"confusedWith":[]},{"id":"v-0015","lesson":8,"level":"N5","word":"天気","kanji":"天気","reading":"てんき","meaning":"weather","pos":"Noun","collocations":["いい 天気"],"example":{"jp":"きょうは とても いい てんきですね。","furigana":"きょうは とても いい てんきですね。","en":"The weather is really nice today, isn’t it?"},"related":[],"confusedWith":[{"word":"元気 (げんき)","note":"healthy/energetic"}]},{"id":"v-0016","lesson":8,"level":"N5","word":"運転する","kanji":"運転する","reading":"うんてんする","meaning":"to drive","pos":"する-Verb","collocations":["車を 運転する"],"example":{"jp":"ちちは くるまを うんてんします。","furigana":"ちちは くるまを うんてんします。","en":"My father drives a car."},"related":[],"confusedWith":[]},{"id":"v-0017","lesson":9,"level":"N5","word":"運動","kanji":"運動","reading":"うんどう","meaning":"exercise","pos":"Noun / する-verb","collocations":["運動を する"],"example":{"jp":"けんこうの ために うんどうしています。","furigana":"けんこうの ために うんどうしています。","en":"I exercise for my health."},"related":[],"confusedWith":[]},{"id":"v-0018","lesson":9,"level":"N5","word":"覚える","kanji":"覚える","reading":"おぼえる","meaning":"to memorize; remember","pos":"る-Verb","collocations":["漢字を 覚える"],"example":{"jp":"まいにち あたらしい かんじを おぼえます。","furigana":"まいにち あたらしい かんじを おぼえます。","en":"I memorize new kanji every day."},"related":[],"confusedWith":[{"word":"忘れる (わすれる)","note":"to forget"}]},{"id":"v-0019","lesson":10,"level":"N5","word":"季節","kanji":"季節","reading":"きせつ","meaning":"season","pos":"Noun","collocations":["好きな 季節"],"example":{"jp":"どの きせつが いちばん すきですか。","furigana":"どの きせつが いちばん すきですか。","en":"Which season do you like best?"},"related":[],"confusedWith":[]},{"id":"v-0020","lesson":10,"level":"N5","word":"電車","kanji":"電車","reading":"でんしゃ","meaning":"train","pos":"Noun","collocations":["電車に 乗る"],"example":{"jp":"あさ いつも でんしゃで いきます。","furigana":"あさ いつも でんしゃで いきます。","en":"I always go by train in the morning."},"related":[],"confusedWith":[]},{"id":"v-0021","lesson":11,"level":"N5","word":"経験","kanji":"経験","reading":"けいけん","meaning":"experience","pos":"Noun / する-verb","collocations":["いい 経験"],"example":{"jp":"にほんの せいかつは いい けいけんでした。","furigana":"にほんの せいかつは いい けいけんでした。","en":"Life in Japan was a good experience."},"related":[],"confusedWith":[{"word":"実験 (じっけん)","note":"experiment"}]},{"id":"v-0022","lesson":11,"level":"N5","word":"紹介する","kanji":"紹介する","reading":"しょうかいする","meaning":"to introduce","pos":"する-Verb","collocations":["友だちを 紹介する"],"example":{"jp":"ともだちに あねを しょうかいしました。","furigana":"ともだちに あねを しょうかいしました。","en":"I introduced my older sister to my friend."},"related":[],"confusedWith":[]},{"id":"v-0023","lesson":12,"level":"N5","word":"風邪","kanji":"風邪","reading":"かぜ","meaning":"a cold (illness)","pos":"Noun","collocations":["風邪を ひく"],"example":{"jp":"きのう かぜを ひいてしまいました。","furigana":"きのう かぜを ひいてしまいました。","en":"I caught a cold yesterday."},"related":[],"confusedWith":[{"word":"風 (かぜ)","note":"wind (same reading!)"}]},{"id":"v-0024","lesson":12,"level":"N5","word":"準備","kanji":"準備","reading":"じゅんび","meaning":"preparation","pos":"Noun / する-verb","collocations":["旅行の 準備"],"example":{"jp":"りょこうの じゅんびは もう おわりましたか。","furigana":"りょこうの じゅんびは もう おわりましたか。","en":"Have you finished preparing for the trip?"},"related":[],"confusedWith":[]},{"id":"v-0025","lesson":13,"level":"N4","word":"アルバイト","kanji":null,"reading":"アルバイト","meaning":"part-time job","pos":"Noun / する-verb","collocations":["アルバイトを 探す"],"example":{"jp":"しゅうに さんかい アルバイトを しています。","furigana":"しゅうに さんかい アルバイトを しています。","en":"I work a part-time job three times a week."},"related":[],"confusedWith":[]},{"id":"v-0026","lesson":13,"level":"N4","word":"興味","kanji":"興味","reading":"きょうみ","meaning":"interest (in something)","pos":"Noun","collocations":["〜に 興味が ある"],"example":{"jp":"にほんの れきしに きょうみが あります。","furigana":"にほんの れきしに きょうみが あります。","en":"I am interested in Japanese history."},"related":[],"confusedWith":[]},{"id":"v-0027","lesson":14,"level":"N4","word":"相談する","kanji":"相談する","reading":"そうだんする","meaning":"to consult; discuss","pos":"する-Verb","collocations":["先生に 相談する"],"example":{"jp":"せんせいに そうだんしてみたら どうですか。","furigana":"せんせいに そうだんしてみたら どうですか。","en":"Why don’t you try consulting your teacher?"},"related":[],"confusedWith":[]},{"id":"v-0028","lesson":14,"level":"N4","word":"送る","kanji":"送る","reading":"おくる","meaning":"to send","pos":"う-Verb","collocations":["メールを 送る"],"example":{"jp":"ともだちに しゃしんを おくりました。","furigana":"ともだちに しゃしんを おくりました。","en":"I sent a photo to my friend."},"related":[],"confusedWith":[{"word":"贈る (おくる)","note":"to present a gift"}]},{"id":"v-0029","lesson":15,"level":"N4","word":"調べる","kanji":"調べる","reading":"しらべる","meaning":"to look up; investigate","pos":"る-Verb","collocations":["意味を 調べる"],"example":{"jp":"わからない ことばを じしょで しらべます。","furigana":"わからない ことばを じしょで しらべます。","en":"I look up unknown words in a dictionary."},"related":[],"confusedWith":[]},{"id":"v-0030","lesson":15,"level":"N4","word":"習慣","kanji":"習慣","reading":"しゅうかん","meaning":"custom; habit","pos":"Noun","collocations":["日本の 習慣"],"example":{"jp":"くにによって いろいろな しゅうかんが あります。","furigana":"くにによって いろいろな しゅうかんが あります。","en":"There are various customs depending on the country."},"related":[],"confusedWith":[]},{"id":"v-0031","lesson":16,"level":"N4","word":"説明する","kanji":"説明する","reading":"せつめいする","meaning":"to explain","pos":"する-Verb","collocations":["わかりやすく 説明する"],"example":{"jp":"せんせいが ぶんぽうを せつめいしてくれました。","furigana":"せんせいが ぶんぽうを せつめいしてくれました。","en":"The teacher explained the grammar for us."},"related":[],"confusedWith":[]},{"id":"v-0032","lesson":16,"level":"N4","word":"届ける","kanji":"届ける","reading":"とどける","meaning":"to deliver; report","pos":"る-Verb","collocations":["忘れ物を 届ける"],"example":{"jp":"けいさつに わすれものを とどけました。","furigana":"けいさつに わすれものを とどけました。","en":"I turned in the lost item to the police."},"related":[],"confusedWith":[{"word":"届く (とどく)","note":"to arrive (intransitive)"}]},{"id":"v-0033","lesson":17,"level":"N4","word":"ニュース","kanji":null,"reading":"ニュース","meaning":"news","pos":"Noun","collocations":["ニュースを 聞く"],"example":{"jp":"けさの ニュースを ききましたか。","furigana":"けさの ニュースを ききましたか。","en":"Did you hear this morning’s news?"},"related":[],"confusedWith":[]},{"id":"v-0034","lesson":17,"level":"N4","word":"遅れる","kanji":"遅れる","reading":"おくれる","meaning":"to be late","pos":"る-Verb","collocations":["電車が 遅れる"],"example":{"jp":"ゆきで でんしゃが じゅっぷん おくれました。","furigana":"ゆきで でんしゃが じゅっぷん おくれました。","en":"The train was 10 minutes late due to snow."},"related":[],"confusedWith":[]},{"id":"v-0035","lesson":18,"level":"N4","word":"片づける","kanji":"片づける","reading":"かたづける","meaning":"to tidy up (transitive)","pos":"る-Verb","collocations":["部屋を 片づける"],"example":{"jp":"つかった あとで へやを かたづけました。","furigana":"つかった あとで へやを かたづけました。","en":"I tidied up the room after using it."},"related":[],"confusedWith":[{"word":"片づく (かたづく)","note":"to be tidied up (intransitive)"}]},{"id":"v-0036","lesson":18,"level":"N4","word":"失敗する","kanji":"失敗する","reading":"しっぱいする","meaning":"to fail; make a mistake","pos":"する-Verb","collocations":["試験に 失敗する"],"example":{"jp":"じゅんびを しなかったので しっぱいしてしまいました。","furigana":"じゅんびを しなかったので しっぱいしてしまいました。","en":"Because I didn’t prepare, I ended up failing."},"related":[],"confusedWith":[{"word":"成功する (せいこうする)","note":"to succeed"}]},{"id":"v-0037","lesson":19,"level":"N4","word":"部長","kanji":"部長","reading":"ぶちょう","meaning":"department manager","pos":"Noun","collocations":["部長に 報告する"],"example":{"jp":"ぶちょうは もう おかえりに なりました。","furigana":"ぶちょうは もう おかえりに なりました。","en":"The department manager has already gone home."},"related":[],"confusedWith":[]},{"id":"v-0038","lesson":19,"level":"N4","word":"お礼","kanji":"お礼","reading":"おれい","meaning":"expression of gratitude","pos":"Noun","collocations":["お礼を 言う"],"example":{"jp":"てつだってくれて おれいを いいました。","furigana":"てつだってくれて おれいを いいました。","en":"I thanked them for helping me."},"related":[],"confusedWith":[]},{"id":"v-0039","lesson":20,"level":"N4","word":"交通","kanji":"交通","reading":"こうつう","meaning":"traffic; transportation","pos":"Noun","collocations":["交通が 便利"],"example":{"jp":"この へんは こうつうが とても べんりです。","furigana":"この へんは こうつうが とても べんりです。","en":"Transportation is very convenient around here."},"related":[],"confusedWith":[]},{"id":"v-0040","lesson":20,"level":"N4","word":"交換する","kanji":"交換する","reading":"こうかんする","meaning":"to exchange","pos":"する-Verb","collocations":["連絡先を 交換する"],"example":{"jp":"あたらしい サイズと こうかんしてもらいました。","furigana":"あたらしい サイズと こうかんしてもらいました。","en":"I had them exchange it for a new size."},"related":[],"confusedWith":[]},{"id":"v-0041","lesson":21,"level":"N4","word":"泥棒","kanji":"泥棒","reading":"どろぼう","meaning":"thief; burglar","pos":"Noun","collocations":["泥棒に 入られる"],"example":{"jp":"るすの あいだに どろぼうに はいられました。","furigana":"るすの あいだに どろぼうに はいられました。","en":"A burglar broke in while I was away."},"related":[],"confusedWith":[]},{"id":"v-0042","lesson":21,"level":"N4","word":"安全","kanji":"安全","reading":"あんぜん","meaning":"safe; safety","pos":"な-Adjective / Noun","collocations":["安全な 場所"],"example":{"jp":"ここは よるでも あんぜんな ところです。","furigana":"ここは よるでも あんぜんな ところです。","en":"This is a safe place even at night."},"related":[],"confusedWith":[{"word":"危険 (きけん)","note":"dangerous"}]},{"id":"v-0043","lesson":22,"level":"N4","word":"教育","kanji":"教育","reading":"きょういく","meaning":"education","pos":"Noun / する-verb","collocations":["教育を 受ける"],"example":{"jp":"にほんの きょういくに ついて しらべています。","furigana":"にほんの きょういくに ついて しらべています。","en":"I am researching Japanese education."},"related":[],"confusedWith":[]},{"id":"v-0044","lesson":22,"level":"N4","word":"自由","kanji":"自由","reading":"じゆう","meaning":"freedom; free","pos":"な-Adjective / Noun","collocations":["自由に 使う"],"example":{"jp":"じゆうな じかんに どくしょを します。","furigana":"じゆうな じかんに どくしょを します。","en":"I read during my free time."},"related":[],"confusedWith":[]},{"id":"v-0045","lesson":23,"level":"N4","word":"卒業","kanji":"卒業","reading":"そつぎょう","meaning":"graduation","pos":"Noun / する-verb","collocations":["大学を 卒業する"],"example":{"jp":"らいねんの はる だいがくを そつぎょうします。","furigana":"らいねんの はる だいがくを そつぎょうします。","en":"I will graduate from university next spring."},"related":[],"confusedWith":[]},{"id":"v-0046","lesson":23,"level":"N4","word":"続ける","kanji":"続ける","reading":"つづける","meaning":"to continue (transitive)","pos":"る-Verb","collocations":["勉強を 続ける"],"example":{"jp":"これからも にほんごの べんきょうを つづけます。","furigana":"これからも にほんごの べんきょうを つづけます。","en":"I will continue studying Japanese from now on too."},"related":[],"confusedWith":[{"word":"続く (つづく)","note":"to continue (intransitive)"}]}]
+[
+  {
+    "id": "v-0001",
+    "lesson": 1,
+    "level": "N5",
+    "word": "学生",
+    "kanji": "学生",
+    "reading": "がくせい",
+    "meaning": "student",
+    "pos": "Noun",
+    "collocations": [
+      "大学生 (university student)"
+    ],
+    "example": {
+      "jp": "わたしは だいがくの がくせいです。",
+      "furigana": "わたしは だいがくの がくせいです。",
+      "en": "I am a university student."
+    },
+    "related": [],
+    "confusedWith": [
+      {
+        "word": "先生 (せんせい)",
+        "note": "teacher"
+      }
+    ]
+  },
+  {
+    "id": "v-0002",
+    "lesson": 1,
+    "level": "N5",
+    "word": "日本語",
+    "kanji": "日本語",
+    "reading": "にほんご",
+    "meaning": "Japanese language",
+    "pos": "Noun",
+    "collocations": [
+      "日本語を 勉強する"
+    ],
+    "example": {
+      "jp": "まいにち にほんごを べんきょうします。",
+      "furigana": "まいにち にほんごを べんきょうします。",
+      "en": "I study Japanese every day."
+    },
+    "related": [],
+    "confusedWith": [
+      {
+        "word": "日本人 (にほんじん)",
+        "note": "Japanese person"
+      }
+    ]
+  },
+  {
+    "id": "v-0003",
+    "lesson": 2,
+    "level": "N5",
+    "word": "辞書",
+    "kanji": "辞書",
+    "reading": "じしょ",
+    "meaning": "dictionary",
+    "pos": "Noun",
+    "collocations": [
+      "日本語の 辞書"
+    ],
+    "example": {
+      "jp": "この じしょは とても べんりです。",
+      "furigana": "この じしょは とても べんりです。",
+      "en": "This dictionary is very convenient."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0004",
+    "lesson": 2,
+    "level": "N5",
+    "word": "高い",
+    "kanji": "高い",
+    "reading": "たかい",
+    "meaning": "expensive; high/tall",
+    "pos": "い-Adjective",
+    "collocations": [
+      "値段が 高い"
+    ],
+    "example": {
+      "jp": "その かばんは すこし たかいです。",
+      "furigana": "その かばんは すこし たかいです。",
+      "en": "That bag is a little expensive."
+    },
+    "related": [],
+    "confusedWith": [
+      {
+        "word": "安い (やすい)",
+        "note": "inexpensive (antonym)"
+      }
+    ]
+  },
+  {
+    "id": "v-0005",
+    "lesson": 3,
+    "level": "N5",
+    "word": "約束",
+    "kanji": "約束",
+    "reading": "やくそく",
+    "meaning": "promise; appointment",
+    "pos": "Noun / する-verb",
+    "collocations": [
+      "約束を 守る (keep a promise)"
+    ],
+    "example": {
+      "jp": "きょう ともだちと やくそくが あります。",
+      "furigana": "きょう ともだちと やくそくが あります。",
+      "en": "I have plans with a friend today."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0006",
+    "lesson": 3,
+    "level": "N5",
+    "word": "飲む",
+    "kanji": "飲む",
+    "reading": "のむ",
+    "meaning": "to drink",
+    "pos": "う-Verb",
+    "collocations": [
+      "コーヒーを 飲む",
+      "薬を 飲む (take medicine)"
+    ],
+    "example": {
+      "jp": "あさ いつも おちゃを のみます。",
+      "furigana": "あさ いつも おちゃを のみます。",
+      "en": "I always drink tea in the morning."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0007",
+    "lesson": 4,
+    "level": "N5",
+    "word": "図書館",
+    "kanji": "図書館",
+    "reading": "としょかん",
+    "meaning": "library",
+    "pos": "Noun",
+    "collocations": [
+      "図書館で 借りる"
+    ],
+    "example": {
+      "jp": "としょかんで ほんを よみます。",
+      "furigana": "としょかんで ほんを よみます。",
+      "en": "I read books at the library."
+    },
+    "related": [],
+    "confusedWith": [
+      {
+        "word": "本屋 (ほんや)",
+        "note": "bookstore (sells books)"
+      }
+    ]
+  },
+  {
+    "id": "v-0008",
+    "lesson": 4,
+    "level": "N5",
+    "word": "会う",
+    "kanji": "会う",
+    "reading": "あう",
+    "meaning": "to meet (takes に)",
+    "pos": "う-Verb",
+    "collocations": [
+      "友だちに 会う"
+    ],
+    "example": {
+      "jp": "きのう えきで ともだちに あいました。",
+      "furigana": "きのう えきで ともだちに あいました。",
+      "en": "I met my friend at the station yesterday."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0009",
+    "lesson": 5,
+    "level": "N5",
+    "word": "静か",
+    "kanji": "静か",
+    "reading": "しずか",
+    "meaning": "quiet; peaceful",
+    "pos": "な-Adjective",
+    "collocations": [
+      "静かな 部屋"
+    ],
+    "example": {
+      "jp": "この まちは とても しずかです。",
+      "furigana": "この まちは とても しずかです。",
+      "en": "This town is very quiet."
+    },
+    "related": [],
+    "confusedWith": [
+      {
+        "word": "にぎやか",
+        "note": "lively (antonym)"
+      }
+    ]
+  },
+  {
+    "id": "v-0010",
+    "lesson": 5,
+    "level": "N5",
+    "word": "旅行",
+    "kanji": "旅行",
+    "reading": "りょこう",
+    "meaning": "travel; trip",
+    "pos": "Noun / する-verb",
+    "collocations": [
+      "旅行に 行く"
+    ],
+    "example": {
+      "jp": "なつに おきなわへ りょこうします。",
+      "furigana": "なつに おきなわへ りょこうします。",
+      "en": "I will travel to Okinawa in summer."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0011",
+    "lesson": 6,
+    "level": "N5",
+    "word": "電気",
+    "kanji": "電気",
+    "reading": "でんき",
+    "meaning": "electricity; light",
+    "pos": "Noun",
+    "collocations": [
+      "電気を つける / 消す"
+    ],
+    "example": {
+      "jp": "へやの でんきを けしてください。",
+      "furigana": "へやの でんきを けしてください。",
+      "en": "Please turn off the room light."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0012",
+    "lesson": 6,
+    "level": "N5",
+    "word": "急ぐ",
+    "kanji": "急ぐ",
+    "reading": "いそぐ",
+    "meaning": "to hurry",
+    "pos": "う-Verb",
+    "collocations": [
+      "駅へ 急ぐ"
+    ],
+    "example": {
+      "jp": "じかんが ないから、いそぎましょう。",
+      "furigana": "じかんが ないから、いそぎましょう。",
+      "en": "Since we don’t have time, let’s hurry."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0013",
+    "lesson": 7,
+    "level": "N5",
+    "word": "家族",
+    "kanji": "家族",
+    "reading": "かぞく",
+    "meaning": "family",
+    "pos": "Noun",
+    "collocations": [
+      "家族と 住む"
+    ],
+    "example": {
+      "jp": "かぞくは みんな げんきです。",
+      "furigana": "かぞくは みんな げんきです。",
+      "en": "Everyone in my family is well."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0014",
+    "lesson": 7,
+    "level": "N5",
+    "word": "親切",
+    "kanji": "親切",
+    "reading": "しんせつ",
+    "meaning": "kind; helpful",
+    "pos": "な-Adjective",
+    "collocations": [
+      "親切な 人"
+    ],
+    "example": {
+      "jp": "にほんの ひとは とても しんせつです。",
+      "furigana": "にほんの ひとは とても しんせつです。",
+      "en": "People in Japan are very kind."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0015",
+    "lesson": 8,
+    "level": "N5",
+    "word": "天気",
+    "kanji": "天気",
+    "reading": "てんき",
+    "meaning": "weather",
+    "pos": "Noun",
+    "collocations": [
+      "いい 天気"
+    ],
+    "example": {
+      "jp": "きょうは とても いい てんきですね。",
+      "furigana": "きょうは とても いい てんきですね。",
+      "en": "The weather is really nice today, isn’t it?"
+    },
+    "related": [],
+    "confusedWith": [
+      {
+        "word": "元気 (げんき)",
+        "note": "healthy/energetic"
+      }
+    ]
+  },
+  {
+    "id": "v-0016",
+    "lesson": 8,
+    "level": "N5",
+    "word": "運転する",
+    "kanji": "運転する",
+    "reading": "うんてんする",
+    "meaning": "to drive",
+    "pos": "する-Verb",
+    "collocations": [
+      "車を 運転する"
+    ],
+    "example": {
+      "jp": "ちちは くるまを うんてんします。",
+      "furigana": "ちちは くるまを うんてんします。",
+      "en": "My father drives a car."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0017",
+    "lesson": 9,
+    "level": "N5",
+    "word": "運動",
+    "kanji": "運動",
+    "reading": "うんどう",
+    "meaning": "exercise",
+    "pos": "Noun / する-verb",
+    "collocations": [
+      "運動を する"
+    ],
+    "example": {
+      "jp": "けんこうの ために うんどうしています。",
+      "furigana": "けんこうの ために うんどうしています。",
+      "en": "I exercise for my health."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0018",
+    "lesson": 9,
+    "level": "N5",
+    "word": "覚える",
+    "kanji": "覚える",
+    "reading": "おぼえる",
+    "meaning": "to memorize; remember",
+    "pos": "る-Verb",
+    "collocations": [
+      "漢字を 覚える"
+    ],
+    "example": {
+      "jp": "まいにち あたらしい かんじを おぼえます。",
+      "furigana": "まいにち あたらしい かんじを おぼえます。",
+      "en": "I memorize new kanji every day."
+    },
+    "related": [],
+    "confusedWith": [
+      {
+        "word": "忘れる (わすれる)",
+        "note": "to forget"
+      }
+    ]
+  },
+  {
+    "id": "v-0019",
+    "lesson": 10,
+    "level": "N5",
+    "word": "季節",
+    "kanji": "季節",
+    "reading": "きせつ",
+    "meaning": "season",
+    "pos": "Noun",
+    "collocations": [
+      "好きな 季節"
+    ],
+    "example": {
+      "jp": "どの きせつが いちばん すきですか。",
+      "furigana": "どの きせつが いちばん すきですか。",
+      "en": "Which season do you like best?"
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0020",
+    "lesson": 10,
+    "level": "N5",
+    "word": "電車",
+    "kanji": "電車",
+    "reading": "でんしゃ",
+    "meaning": "train",
+    "pos": "Noun",
+    "collocations": [
+      "電車に 乗る"
+    ],
+    "example": {
+      "jp": "あさ いつも でんしゃで いきます。",
+      "furigana": "あさ いつも でんしゃで いきます。",
+      "en": "I always go by train in the morning."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0021",
+    "lesson": 11,
+    "level": "N5",
+    "word": "経験",
+    "kanji": "経験",
+    "reading": "けいけん",
+    "meaning": "experience",
+    "pos": "Noun / する-verb",
+    "collocations": [
+      "いい 経験"
+    ],
+    "example": {
+      "jp": "にほんの せいかつは いい けいけんでした。",
+      "furigana": "にほんの せいかつは いい けいけんでした。",
+      "en": "Life in Japan was a good experience."
+    },
+    "related": [],
+    "confusedWith": [
+      {
+        "word": "実験 (じっけん)",
+        "note": "experiment"
+      }
+    ]
+  },
+  {
+    "id": "v-0022",
+    "lesson": 11,
+    "level": "N5",
+    "word": "紹介する",
+    "kanji": "紹介する",
+    "reading": "しょうかいする",
+    "meaning": "to introduce",
+    "pos": "する-Verb",
+    "collocations": [
+      "友だちを 紹介する"
+    ],
+    "example": {
+      "jp": "ともだちに あねを しょうかいしました。",
+      "furigana": "ともだちに あねを しょうかいしました。",
+      "en": "I introduced my older sister to my friend."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0023",
+    "lesson": 12,
+    "level": "N5",
+    "word": "風邪",
+    "kanji": "風邪",
+    "reading": "かぜ",
+    "meaning": "a cold (illness)",
+    "pos": "Noun",
+    "collocations": [
+      "風邪を ひく"
+    ],
+    "example": {
+      "jp": "きのう かぜを ひいてしまいました。",
+      "furigana": "きのう かぜを ひいてしまいました。",
+      "en": "I caught a cold yesterday."
+    },
+    "related": [],
+    "confusedWith": [
+      {
+        "word": "風 (かぜ)",
+        "note": "wind (same reading!)"
+      }
+    ]
+  },
+  {
+    "id": "v-0024",
+    "lesson": 12,
+    "level": "N5",
+    "word": "準備",
+    "kanji": "準備",
+    "reading": "じゅんび",
+    "meaning": "preparation",
+    "pos": "Noun / する-verb",
+    "collocations": [
+      "旅行の 準備"
+    ],
+    "example": {
+      "jp": "りょこうの じゅんびは もう おわりましたか。",
+      "furigana": "りょこうの じゅんびは もう おわりましたか。",
+      "en": "Have you finished preparing for the trip?"
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0025",
+    "lesson": 13,
+    "level": "N4",
+    "word": "アルバイト",
+    "kanji": null,
+    "reading": "アルバイト",
+    "meaning": "part-time job",
+    "pos": "Noun / する-verb",
+    "collocations": [
+      "アルバイトを 探す"
+    ],
+    "example": {
+      "jp": "しゅうに さんかい アルバイトを しています。",
+      "furigana": "しゅうに さんかい アルバイトを しています。",
+      "en": "I work a part-time job three times a week."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0026",
+    "lesson": 13,
+    "level": "N4",
+    "word": "興味",
+    "kanji": "興味",
+    "reading": "きょうみ",
+    "meaning": "interest (in something)",
+    "pos": "Noun",
+    "collocations": [
+      "〜に 興味が ある"
+    ],
+    "example": {
+      "jp": "にほんの れきしに きょうみが あります。",
+      "furigana": "にほんの れきしに きょうみが あります。",
+      "en": "I am interested in Japanese history."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0027",
+    "lesson": 14,
+    "level": "N4",
+    "word": "相談する",
+    "kanji": "相談する",
+    "reading": "そうだんする",
+    "meaning": "to consult; discuss",
+    "pos": "する-Verb",
+    "collocations": [
+      "先生に 相談する"
+    ],
+    "example": {
+      "jp": "せんせいに そうだんしてみたら どうですか。",
+      "furigana": "せんせいに そうだんしてみたら どうですか。",
+      "en": "Why don’t you try consulting your teacher?"
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0028",
+    "lesson": 14,
+    "level": "N4",
+    "word": "送る",
+    "kanji": "送る",
+    "reading": "おくる",
+    "meaning": "to send",
+    "pos": "う-Verb",
+    "collocations": [
+      "メールを 送る"
+    ],
+    "example": {
+      "jp": "ともだちに しゃしんを おくりました。",
+      "furigana": "ともだちに しゃしんを おくりました。",
+      "en": "I sent a photo to my friend."
+    },
+    "related": [],
+    "confusedWith": [
+      {
+        "word": "贈る (おくる)",
+        "note": "to present a gift"
+      }
+    ]
+  },
+  {
+    "id": "v-0029",
+    "lesson": 15,
+    "level": "N4",
+    "word": "調べる",
+    "kanji": "調べる",
+    "reading": "しらべる",
+    "meaning": "to look up; investigate",
+    "pos": "る-Verb",
+    "collocations": [
+      "意味を 調べる"
+    ],
+    "example": {
+      "jp": "わからない ことばを じしょで しらべます。",
+      "furigana": "わからない ことばを じしょで しらべます。",
+      "en": "I look up unknown words in a dictionary."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0030",
+    "lesson": 15,
+    "level": "N4",
+    "word": "習慣",
+    "kanji": "習慣",
+    "reading": "しゅうかん",
+    "meaning": "custom; habit",
+    "pos": "Noun",
+    "collocations": [
+      "日本の 習慣"
+    ],
+    "example": {
+      "jp": "くにによって いろいろな しゅうかんが あります。",
+      "furigana": "くにによって いろいろな しゅうかんが あります。",
+      "en": "There are various customs depending on the country."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0031",
+    "lesson": 16,
+    "level": "N4",
+    "word": "説明する",
+    "kanji": "説明する",
+    "reading": "せつめいする",
+    "meaning": "to explain",
+    "pos": "する-Verb",
+    "collocations": [
+      "わかりやすく 説明する"
+    ],
+    "example": {
+      "jp": "せんせいが ぶんぽうを せつめいしてくれました。",
+      "furigana": "せんせいが ぶんぽうを せつめいしてくれました。",
+      "en": "The teacher explained the grammar for us."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0032",
+    "lesson": 16,
+    "level": "N4",
+    "word": "届ける",
+    "kanji": "届ける",
+    "reading": "とどける",
+    "meaning": "to deliver; report",
+    "pos": "る-Verb",
+    "collocations": [
+      "忘れ物を 届ける"
+    ],
+    "example": {
+      "jp": "けいさつに わすれものを とどけました。",
+      "furigana": "けいさつに わすれものを とどけました。",
+      "en": "I turned in the lost item to the police."
+    },
+    "related": [],
+    "confusedWith": [
+      {
+        "word": "届く (とどく)",
+        "note": "to arrive (intransitive)"
+      }
+    ]
+  },
+  {
+    "id": "v-0033",
+    "lesson": 17,
+    "level": "N4",
+    "word": "ニュース",
+    "kanji": null,
+    "reading": "ニュース",
+    "meaning": "news",
+    "pos": "Noun",
+    "collocations": [
+      "ニュースを 聞く"
+    ],
+    "example": {
+      "jp": "けさの ニュースを ききましたか。",
+      "furigana": "けさの ニュースを ききましたか。",
+      "en": "Did you hear this morning’s news?"
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0034",
+    "lesson": 17,
+    "level": "N4",
+    "word": "遅れる",
+    "kanji": "遅れる",
+    "reading": "おくれる",
+    "meaning": "to be late",
+    "pos": "る-Verb",
+    "collocations": [
+      "電車が 遅れる"
+    ],
+    "example": {
+      "jp": "ゆきで でんしゃが じゅっぷん おくれました。",
+      "furigana": "ゆきで でんしゃが じゅっぷん おくれました。",
+      "en": "The train was 10 minutes late due to snow."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0035",
+    "lesson": 18,
+    "level": "N4",
+    "word": "片づける",
+    "kanji": "片づける",
+    "reading": "かたづける",
+    "meaning": "to tidy up (transitive)",
+    "pos": "る-Verb",
+    "collocations": [
+      "部屋を 片づける"
+    ],
+    "example": {
+      "jp": "つかった あとで へやを かたづけました。",
+      "furigana": "つかった あとで へやを かたづけました。",
+      "en": "I tidied up the room after using it."
+    },
+    "related": [],
+    "confusedWith": [
+      {
+        "word": "片づく (かたづく)",
+        "note": "to be tidied up (intransitive)"
+      }
+    ]
+  },
+  {
+    "id": "v-0036",
+    "lesson": 18,
+    "level": "N4",
+    "word": "失敗する",
+    "kanji": "失敗する",
+    "reading": "しっぱいする",
+    "meaning": "to fail; make a mistake",
+    "pos": "する-Verb",
+    "collocations": [
+      "試験に 失敗する"
+    ],
+    "example": {
+      "jp": "じゅんびを しなかったので しっぱいしてしまいました。",
+      "furigana": "じゅんびを しなかったので しっぱいしてしまいました。",
+      "en": "Because I didn’t prepare, I ended up failing."
+    },
+    "related": [],
+    "confusedWith": [
+      {
+        "word": "成功する (せいこうする)",
+        "note": "to succeed"
+      }
+    ]
+  },
+  {
+    "id": "v-0037",
+    "lesson": 19,
+    "level": "N4",
+    "word": "部長",
+    "kanji": "部長",
+    "reading": "ぶちょう",
+    "meaning": "department manager",
+    "pos": "Noun",
+    "collocations": [
+      "部長に 報告する"
+    ],
+    "example": {
+      "jp": "ぶちょうは もう おかえりに なりました。",
+      "furigana": "ぶちょうは もう おかえりに なりました。",
+      "en": "The department manager has already gone home."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0038",
+    "lesson": 19,
+    "level": "N4",
+    "word": "お礼",
+    "kanji": "お礼",
+    "reading": "おれい",
+    "meaning": "expression of gratitude",
+    "pos": "Noun",
+    "collocations": [
+      "お礼を 言う"
+    ],
+    "example": {
+      "jp": "てつだってくれて おれいを いいました。",
+      "furigana": "てつだってくれて おれいを いいました。",
+      "en": "I thanked them for helping me."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0039",
+    "lesson": 20,
+    "level": "N4",
+    "word": "交通",
+    "kanji": "交通",
+    "reading": "こうつう",
+    "meaning": "traffic; transportation",
+    "pos": "Noun",
+    "collocations": [
+      "交通が 便利"
+    ],
+    "example": {
+      "jp": "この へんは こうつうが とても べんりです。",
+      "furigana": "この へんは こうつうが とても べんりです。",
+      "en": "Transportation is very convenient around here."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0040",
+    "lesson": 20,
+    "level": "N4",
+    "word": "交換する",
+    "kanji": "交換する",
+    "reading": "こうかんする",
+    "meaning": "to exchange",
+    "pos": "する-Verb",
+    "collocations": [
+      "連絡先を 交換する"
+    ],
+    "example": {
+      "jp": "あたらしい サイズと こうかんしてもらいました。",
+      "furigana": "あたらしい サイズと こうかんしてもらいました。",
+      "en": "I had them exchange it for a new size."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0041",
+    "lesson": 21,
+    "level": "N4",
+    "word": "泥棒",
+    "kanji": "泥棒",
+    "reading": "どろぼう",
+    "meaning": "thief; burglar",
+    "pos": "Noun",
+    "collocations": [
+      "泥棒に 入られる"
+    ],
+    "example": {
+      "jp": "るすの あいだに どろぼうに はいられました。",
+      "furigana": "るすの あいだに どろぼうに はいられました。",
+      "en": "A burglar broke in while I was away."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0042",
+    "lesson": 21,
+    "level": "N4",
+    "word": "安全",
+    "kanji": "安全",
+    "reading": "あんぜん",
+    "meaning": "safe; safety",
+    "pos": "な-Adjective / Noun",
+    "collocations": [
+      "安全な 場所"
+    ],
+    "example": {
+      "jp": "ここは よるでも あんぜんな ところです。",
+      "furigana": "ここは よるでも あんぜんな ところです。",
+      "en": "This is a safe place even at night."
+    },
+    "related": [],
+    "confusedWith": [
+      {
+        "word": "危険 (きけん)",
+        "note": "dangerous"
+      }
+    ]
+  },
+  {
+    "id": "v-0043",
+    "lesson": 22,
+    "level": "N4",
+    "word": "教育",
+    "kanji": "教育",
+    "reading": "きょういく",
+    "meaning": "education",
+    "pos": "Noun / する-verb",
+    "collocations": [
+      "教育を 受ける"
+    ],
+    "example": {
+      "jp": "にほんの きょういくに ついて しらべています。",
+      "furigana": "にほんの きょういくに ついて しらべています。",
+      "en": "I am researching Japanese education."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0044",
+    "lesson": 22,
+    "level": "N4",
+    "word": "自由",
+    "kanji": "自由",
+    "reading": "じゆう",
+    "meaning": "freedom; free",
+    "pos": "な-Adjective / Noun",
+    "collocations": [
+      "自由に 使う"
+    ],
+    "example": {
+      "jp": "じゆうな じかんに どくしょを します。",
+      "furigana": "じゆうな じかんに どくしょを します。",
+      "en": "I read during my free time."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0045",
+    "lesson": 23,
+    "level": "N4",
+    "word": "卒業",
+    "kanji": "卒業",
+    "reading": "そつぎょう",
+    "meaning": "graduation",
+    "pos": "Noun / する-verb",
+    "collocations": [
+      "大学を 卒業する"
+    ],
+    "example": {
+      "jp": "らいねんの はる だいがくを そつぎょうします。",
+      "furigana": "らいねんの はる だいがくを そつぎょうします。",
+      "en": "I will graduate from university next spring."
+    },
+    "related": [],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0046",
+    "lesson": 23,
+    "level": "N4",
+    "word": "続ける",
+    "kanji": "続ける",
+    "reading": "つづける",
+    "meaning": "to continue (transitive)",
+    "pos": "る-Verb",
+    "collocations": [
+      "勉強を 続ける"
+    ],
+    "example": {
+      "jp": "これからも にほんごの べんきょうを つづけます。",
+      "furigana": "これからも にほんごの べんきょうを つづけます。",
+      "en": "I will continue studying Japanese from now on too."
+    },
+    "related": [],
+    "confusedWith": [
+      {
+        "word": "続く (つづく)",
+        "note": "to continue (intransitive)"
+      }
+    ]
+  },
+  {
+    "id": "v-0047",
+    "lesson": 1,
+    "level": "N5",
+    "word": "先生",
+    "kanji": "先生",
+    "reading": "せんせい",
+    "meaning": "teacher",
+    "pos": "Noun",
+    "collocations": [
+      "日本語の 先生"
+    ],
+    "example": {
+      "jp": "やまださんは だいがくの せんせいです。",
+      "furigana": "やまださんは だいがくの せんせいです。",
+      "en": "Yamada-san is a university teacher."
+    },
+    "related": [
+      "学生"
+    ],
+    "confusedWith": [
+      {
+        "word": "教師",
+        "note": "formal/own occupation term"
+      }
+    ]
+  },
+  {
+    "id": "v-0048",
+    "lesson": 1,
+    "level": "N5",
+    "word": "電話",
+    "kanji": "電話",
+    "reading": "でんわ",
+    "meaning": "telephone; phone call",
+    "pos": "Noun / する-verb",
+    "collocations": [
+      "電話を かける",
+      "電話番号"
+    ],
+    "example": {
+      "jp": "ははに でんわを かけました。",
+      "furigana": "ははに でんわを かけました。",
+      "en": "I called my mother."
+    },
+    "related": [
+      "携帯"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0049",
+    "lesson": 1,
+    "level": "N5",
+    "word": "大学",
+    "kanji": "大学",
+    "reading": "だいがく",
+    "meaning": "university",
+    "pos": "Noun",
+    "collocations": [
+      "大学に 入る",
+      "大学生"
+    ],
+    "example": {
+      "jp": "あには とうきょうの だいがくに かよっています。",
+      "furigana": "あには とうきょうの だいがくに かよっています。",
+      "en": "My older brother attends a university in Tokyo."
+    },
+    "related": [
+      "学校",
+      "高校"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0050",
+    "lesson": 1,
+    "level": "N5",
+    "word": "仕事",
+    "kanji": "仕事",
+    "reading": "しごと",
+    "meaning": "work; job",
+    "pos": "Noun / する-verb",
+    "collocations": [
+      "仕事を する",
+      "仕事が 忙しい"
+    ],
+    "example": {
+      "jp": "まいにち しごとが いそがしいです。",
+      "furigana": "まいにち しごとが いそがしいです。",
+      "en": "Work is busy every day."
+    },
+    "related": [
+      "会社"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0051",
+    "lesson": 2,
+    "level": "N5",
+    "word": "時計",
+    "kanji": "時計",
+    "reading": "とけい",
+    "meaning": "watch; clock",
+    "pos": "Noun",
+    "collocations": [
+      "うで時計",
+      "時計を 見る"
+    ],
+    "example": {
+      "jp": "その とけいは いくらですか。",
+      "furigana": "その とけいは いくらですか。",
+      "en": "How much is that watch?"
+    },
+    "related": [
+      "時間"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0052",
+    "lesson": 2,
+    "level": "N5",
+    "word": "安い",
+    "kanji": "安い",
+    "reading": "やすい",
+    "meaning": "inexpensive; cheap",
+    "pos": "い-Adjective",
+    "collocations": [
+      "値段が 安い"
+    ],
+    "example": {
+      "jp": "この みせの パンは やすくて おいしいです。",
+      "furigana": "この みせの パンは やすくて おいしいです。",
+      "en": "The bread at this shop is cheap and delicious."
+    },
+    "related": [
+      "高い"
+    ],
+    "confusedWith": [
+      {
+        "word": "やすい (suffix)",
+        "note": "means 'easy to do' after verb stem"
+      }
+    ]
+  },
+  {
+    "id": "v-0053",
+    "lesson": 2,
+    "level": "N5",
+    "word": "野菜",
+    "kanji": "野菜",
+    "reading": "やさい",
+    "meaning": "vegetable",
+    "pos": "Noun",
+    "collocations": [
+      "野菜を 切る",
+      "新鮮な 野菜"
+    ],
+    "example": {
+      "jp": "スーパーで やさいと にくを かいました。",
+      "furigana": "スーパーで やさいと にくを かいました。",
+      "en": "I bought vegetables and meat at the supermarket."
+    },
+    "related": [
+      "果物"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0054",
+    "lesson": 2,
+    "level": "N5",
+    "word": "銀行",
+    "kanji": "銀行",
+    "reading": "ぎんこう",
+    "meaning": "bank",
+    "pos": "Noun",
+    "collocations": [
+      "銀行へ 行く",
+      "銀行員"
+    ],
+    "example": {
+      "jp": "ぎんこうは えきの まえに あります。",
+      "furigana": "ぎんこうは えきの まえに あります。",
+      "en": "The bank is in front of the station."
+    },
+    "related": [
+      "郵便局"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0055",
+    "lesson": 3,
+    "level": "N5",
+    "word": "毎日",
+    "kanji": "毎日",
+    "reading": "まいにち",
+    "meaning": "every day",
+    "pos": "Noun / Adverb",
+    "collocations": [
+      "毎日 勉強する"
+    ],
+    "example": {
+      "jp": "まいにち さんじゅっぷん あるきます。",
+      "furigana": "まいにち さんじゅっぷん あるきます。",
+      "en": "I walk for 30 minutes every day."
+    },
+    "related": [
+      "毎朝",
+      "毎週"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0056",
+    "lesson": 3,
+    "level": "N5",
+    "word": "映画",
+    "kanji": "映画",
+    "reading": "えいが",
+    "meaning": "movie",
+    "pos": "Noun",
+    "collocations": [
+      "映画を 見る",
+      "映画館"
+    ],
+    "example": {
+      "jp": "しゅうまつに ともだちと えいがを みます。",
+      "furigana": "しゅうまつに ともだちと えいがを みます。",
+      "en": "I'm going to watch a movie with a friend on the weekend."
+    },
+    "related": [
+      "音楽"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0057",
+    "lesson": 3,
+    "level": "N5",
+    "word": "朝ご飯",
+    "kanji": "朝ご飯",
+    "reading": "あさごはん",
+    "meaning": "breakfast",
+    "pos": "Noun",
+    "collocations": [
+      "朝ご飯を 食べる"
+    ],
+    "example": {
+      "jp": "きょうは あさごはんを たべませんでした。",
+      "furigana": "きょうは あさごはんを たべませんでした。",
+      "en": "I didn't eat breakfast today."
+    },
+    "related": [
+      "昼ご飯",
+      "晩ご飯"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0058",
+    "lesson": 3,
+    "level": "N5",
+    "word": "起きる",
+    "kanji": "起きる",
+    "reading": "おきる",
+    "meaning": "to wake up; get up",
+    "pos": "る-Verb",
+    "collocations": [
+      "朝 早く 起きる"
+    ],
+    "example": {
+      "jp": "あしたは ろくじに おきなければいけません。",
+      "furigana": "あしたは ろくじに おきなければいけません。",
+      "en": "I have to wake up at 6 tomorrow."
+    },
+    "related": [
+      "寝る"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0059",
+    "lesson": 4,
+    "level": "N5",
+    "word": "写真",
+    "kanji": "写真",
+    "reading": "しゃしん",
+    "meaning": "photograph",
+    "pos": "Noun",
+    "collocations": [
+      "写真を 撮る"
+    ],
+    "example": {
+      "jp": "りょこうで たくさん しゃしんを とりました。",
+      "furigana": "りょこうで たくさん しゃしんを とりました。",
+      "en": "I took many photos on the trip."
+    },
+    "related": [
+      "カメラ"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0060",
+    "lesson": 4,
+    "level": "N5",
+    "word": "買い物",
+    "kanji": "買い物",
+    "reading": "かいもの",
+    "meaning": "shopping",
+    "pos": "Noun / する-verb",
+    "collocations": [
+      "買い物に 行く"
+    ],
+    "example": {
+      "jp": "どようびに デパートへ かいものに いきました。",
+      "furigana": "どようびに デパートへ かいものに いきました。",
+      "en": "I went shopping at the department store on Saturday."
+    },
+    "related": [
+      "買う"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0061",
+    "lesson": 4,
+    "level": "N5",
+    "word": "待つ",
+    "kanji": "待つ",
+    "reading": "まつ",
+    "meaning": "to wait",
+    "pos": "う-Verb",
+    "collocations": [
+      "バスを 待つ",
+      "少し 待つ"
+    ],
+    "example": {
+      "jp": "えきの まえで じゅっぷん まちました。",
+      "furigana": "えきの まえで じゅっぷん まちました。",
+      "en": "I waited 10 minutes in front of the station."
+    },
+    "related": [
+      "遅れる"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0062",
+    "lesson": 4,
+    "level": "N5",
+    "word": "手紙",
+    "kanji": "手紙",
+    "reading": "てがみ",
+    "meaning": "letter",
+    "pos": "Noun",
+    "collocations": [
+      "手紙を 書く",
+      "手紙を 送る"
+    ],
+    "example": {
+      "jp": "そぼに てがみを かきました。",
+      "furigana": "そぼに てがみを かきました。",
+      "en": "I wrote a letter to my grandmother."
+    },
+    "related": [
+      "メール"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0063",
+    "lesson": 5,
+    "level": "N5",
+    "word": "寒い",
+    "kanji": "寒い",
+    "reading": "さむい",
+    "meaning": "cold (weather)",
+    "pos": "い-Adjective",
+    "collocations": [
+      "寒い 冬",
+      "風が 寒い"
+    ],
+    "example": {
+      "jp": "ほっかいどうの ふゆは とても さむいです。",
+      "furigana": "ほっかいどうの ふゆは とても さむいです。",
+      "en": "Winter in Hokkaido is very cold."
+    },
+    "related": [
+      "暑い",
+      "涼しい"
+    ],
+    "confusedWith": [
+      {
+        "word": "冷たい",
+        "note": "cold to the touch (drinks/hands)"
+      }
+    ]
+  },
+  {
+    "id": "v-0064",
+    "lesson": 5,
+    "level": "N5",
+    "word": "海",
+    "kanji": "海",
+    "reading": "うみ",
+    "meaning": "sea; ocean",
+    "pos": "Noun",
+    "collocations": [
+      "海で 泳ぐ",
+      "海に 行く"
+    ],
+    "example": {
+      "jp": "なつに かぞくと うみへ いきました。",
+      "furigana": "なつに かぞくと うみへ いきました。",
+      "en": "I went to the ocean with my family in summer."
+    },
+    "related": [
+      "山"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0065",
+    "lesson": 5,
+    "level": "N5",
+    "word": "忙しい",
+    "kanji": "忙しい",
+    "reading": "いそがしい",
+    "meaning": "busy",
+    "pos": "い-Adjective",
+    "collocations": [
+      "毎日 忙しい"
+    ],
+    "example": {
+      "jp": "こんしゅうは しごとが とても いそがしいです。",
+      "furigana": "こんしゅうは しごとが とても いそがしいです。",
+      "en": "Work is very busy this week."
+    },
+    "related": [
+      "暇"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0066",
+    "lesson": 5,
+    "level": "N5",
+    "word": "楽しい",
+    "kanji": "楽しい",
+    "reading": "たのしい",
+    "meaning": "fun; enjoyable",
+    "pos": "い-Adjective",
+    "collocations": [
+      "楽しい 時間"
+    ],
+    "example": {
+      "jp": "パーティは とても たのしかったです。",
+      "furigana": "パーティは とても たのしかったです。",
+      "en": "The party was a lot of fun."
+    },
+    "related": [
+      "うれしい"
+    ],
+    "confusedWith": [
+      {
+        "word": "うれしい",
+        "note": "happy about a specific event/result"
+      }
+    ]
+  },
+  {
+    "id": "v-0067",
+    "lesson": 6,
+    "level": "N5",
+    "word": "窓",
+    "kanji": "窓",
+    "reading": "まど",
+    "meaning": "window",
+    "pos": "Noun",
+    "collocations": [
+      "窓を 開ける",
+      "窓を 閉める"
+    ],
+    "example": {
+      "jp": "あついから、まどを あけてもいいですか。",
+      "furigana": "あついから、まどを あけてもいいですか。",
+      "en": "Since it's hot, may I open the window?"
+    },
+    "related": [
+      "ドア"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0068",
+    "lesson": 6,
+    "level": "N5",
+    "word": "返す",
+    "kanji": "返す",
+    "reading": "かえす",
+    "meaning": "to return (an object)",
+    "pos": "う-Verb",
+    "collocations": [
+      "本を 返す",
+      "お金を 返す"
+    ],
+    "example": {
+      "jp": "きょう ともだちに かりた ほんを かえしました。",
+      "furigana": "きょう ともだちに かりた ほんを かえしました。",
+      "en": "I returned the book I borrowed from my friend today."
+    },
+    "related": [
+      "借りる"
+    ],
+    "confusedWith": [
+      {
+        "word": "帰る",
+        "note": "to go home (place)"
+      }
+    ]
+  },
+  {
+    "id": "v-0069",
+    "lesson": 6,
+    "level": "N5",
+    "word": "休む",
+    "kanji": "休む",
+    "reading": "やすむ",
+    "meaning": "to rest; take a day off",
+    "pos": "う-Verb",
+    "collocations": [
+      "学校を 休む",
+      "少し 休む"
+    ],
+    "example": {
+      "jp": "つかれたので、すこし やすみましょう。",
+      "furigana": "つかれたので、すこし やすみましょう。",
+      "en": "Since we're tired, let's rest a bit."
+    },
+    "related": [
+      "休み"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0070",
+    "lesson": 6,
+    "level": "N5",
+    "word": "忘れる",
+    "kanji": "忘れる",
+    "reading": "わすれる",
+    "meaning": "to forget",
+    "pos": "る-Verb",
+    "collocations": [
+      "名前を 忘れる",
+      "かさを 忘れる"
+    ],
+    "example": {
+      "jp": "でんしゃに かさを わすれてしまいました。",
+      "furigana": "でんしゃに かさを わすれてしまいました。",
+      "en": "I accidentally left my umbrella on the train."
+    },
+    "related": [
+      "覚える"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0071",
+    "lesson": 7,
+    "level": "N5",
+    "word": "眼鏡",
+    "kanji": "眼鏡",
+    "reading": "めがね",
+    "meaning": "glasses",
+    "pos": "Noun",
+    "collocations": [
+      "眼鏡を かける"
+    ],
+    "example": {
+      "jp": "ちちは あたらしい めがねを かけています。",
+      "furigana": "ちちは あたらしい めがねを かけています。",
+      "en": "My father is wearing new glasses."
+    },
+    "related": [
+      "帽子"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0072",
+    "lesson": 7,
+    "level": "N5",
+    "word": "住む",
+    "kanji": "住む",
+    "reading": "すむ",
+    "meaning": "to live; reside",
+    "pos": "う-Verb",
+    "collocations": [
+      "東京に 住む"
+    ],
+    "example": {
+      "jp": "わたしは ふくおかに すんでいます。",
+      "furigana": "わたしは ふくおかに すんでいます。",
+      "en": "I live in Fukuoka."
+    },
+    "related": [
+      "家"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0073",
+    "lesson": 7,
+    "level": "N5",
+    "word": "結婚する",
+    "kanji": "結婚する",
+    "reading": "けっこんする",
+    "meaning": "to get married",
+    "pos": "する-Verb",
+    "collocations": [
+      "来月 結婚する"
+    ],
+    "example": {
+      "jp": "あねは きょねん けっこんしました。",
+      "furigana": "あねは きょねん けっこんしました。",
+      "en": "My older sister got married last year."
+    },
+    "related": [
+      "家族"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0074",
+    "lesson": 7,
+    "level": "N5",
+    "word": "便利",
+    "kanji": "便利",
+    "reading": "べんり",
+    "meaning": "convenient",
+    "pos": "な-Adjective",
+    "collocations": [
+      "便利な アプリ"
+    ],
+    "example": {
+      "jp": "この えきは ちかくて べんりです。",
+      "furigana": "この えきは ちかくて べんりです。",
+      "en": "This station is close and convenient."
+    },
+    "related": [
+      "不便"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0075",
+    "lesson": 8,
+    "level": "N5",
+    "word": "上手",
+    "kanji": "上手",
+    "reading": "じょうず",
+    "meaning": "skillful; good at",
+    "pos": "な-Adjective",
+    "collocations": [
+      "料理が 上手"
+    ],
+    "example": {
+      "jp": "リナさんは にほんごが とても じょうずです。",
+      "furigana": "リナさんは にほんごが とても じょうずです。",
+      "en": "Rina is very good at Japanese."
+    },
+    "related": [
+      "下手"
+    ],
+    "confusedWith": [
+      {
+        "word": "得意",
+        "note": "confident/strong at (can use for self)"
+      }
+    ]
+  },
+  {
+    "id": "v-0076",
+    "lesson": 8,
+    "level": "N5",
+    "word": "料理",
+    "kanji": "料理",
+    "reading": "りょうり",
+    "meaning": "cooking; dish",
+    "pos": "Noun / する-verb",
+    "collocations": [
+      "料理を 作る"
+    ],
+    "example": {
+      "jp": "母の りょうりは いつも おいしいです。",
+      "furigana": "ははの りょうりは いつも おいしいです。",
+      "en": "My mother's cooking is always delicious."
+    },
+    "related": [
+      "食べ物"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0077",
+    "lesson": 8,
+    "level": "N5",
+    "word": "危ない",
+    "kanji": "危ない",
+    "reading": "あぶない",
+    "meaning": "dangerous",
+    "pos": "い-Adjective",
+    "collocations": [
+      "危ない 道"
+    ],
+    "example": {
+      "jp": "よるの こうえんは すこし あぶないです。",
+      "furigana": "よるの こうえんは すこし あぶないです。",
+      "en": "The park at night is a little dangerous."
+    },
+    "related": [
+      "安全"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0078",
+    "lesson": 8,
+    "level": "N5",
+    "word": "黒板",
+    "kanji": "黒板",
+    "reading": "こくばん",
+    "meaning": "blackboard",
+    "pos": "Noun",
+    "collocations": [
+      "黒板に 書く"
+    ],
+    "example": {
+      "jp": "こくばんの じが ちいさくて みにくいです。",
+      "furigana": "こくばんの じが ちいさくて みにくいです。",
+      "en": "The writing on the blackboard is small and hard to see."
+    },
+    "related": [
+      "教室"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0079",
+    "lesson": 9,
+    "level": "N5",
+    "word": "薬",
+    "kanji": "薬",
+    "reading": "くすり",
+    "meaning": "medicine",
+    "pos": "Noun",
+    "collocations": [
+      "薬を 飲む"
+    ],
+    "example": {
+      "jp": "しょくじの あとで くすりを のんでください。",
+      "furigana": "しょくじの あとで くすりを のんでください。",
+      "en": "Please take the medicine after meals."
+    },
+    "related": [
+      "病院"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0080",
+    "lesson": 9,
+    "level": "N5",
+    "word": "病気",
+    "kanji": "病気",
+    "reading": "びょうき",
+    "meaning": "illness; sickness",
+    "pos": "Noun",
+    "collocations": [
+      "病気に なる"
+    ],
+    "example": {
+      "jp": "ちちが びょうきで にゅういんしました。",
+      "furigana": "ちちが びょうきで にゅういんしました。",
+      "en": "My father was hospitalized due to illness."
+    },
+    "related": [
+      "風邪",
+      "元気"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0081",
+    "lesson": 9,
+    "level": "N5",
+    "word": "散歩",
+    "kanji": "散歩",
+    "reading": "さんぽ",
+    "meaning": "walk; stroll",
+    "pos": "Noun / する-verb",
+    "collocations": [
+      "公園を 散歩する"
+    ],
+    "example": {
+      "jp": "まいあさ こうえんを さんぽします。",
+      "furigana": "まいあさ こうえんを さんぽします。",
+      "en": "I take a walk in the park every morning."
+    },
+    "related": [
+      "歩く"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0082",
+    "lesson": 9,
+    "level": "N5",
+    "word": "借りる",
+    "kanji": "借りる",
+    "reading": "かりる",
+    "meaning": "to borrow",
+    "pos": "る-Verb",
+    "collocations": [
+      "お金を 借りる",
+      "本を 借りる"
+    ],
+    "example": {
+      "jp": "としょかんで にほんごの ほんを かりました。",
+      "furigana": "としょかんで にほんごの ほんを かりました。",
+      "en": "I borrowed a Japanese book at the library."
+    },
+    "related": [
+      "貸す",
+      "返す"
+    ],
+    "confusedWith": [
+      {
+        "word": "貸す",
+        "note": "to lend (opposite)"
+      }
+    ]
+  },
+  {
+    "id": "v-0083",
+    "lesson": 10,
+    "level": "N5",
+    "word": "地下鉄",
+    "kanji": "地下鉄",
+    "reading": "ちかてつ",
+    "meaning": "subway",
+    "pos": "Noun",
+    "collocations": [
+      "地下鉄に 乗る"
+    ],
+    "example": {
+      "jp": "ちかてつの ほうが バスより はやいです。",
+      "furigana": "ちかてつの ほうが バスより はやいです。",
+      "en": "The subway is faster than the bus."
+    },
+    "related": [
+      "電車"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0084",
+    "lesson": 10,
+    "level": "N5",
+    "word": "空港",
+    "kanji": "空港",
+    "reading": "くうこう",
+    "meaning": "airport",
+    "pos": "Noun",
+    "collocations": [
+      "空港へ 行く"
+    ],
+    "example": {
+      "jp": "あした ともだちを くうこうへ むかえに いきます。",
+      "furigana": "あした ともだちを くうこうへ むかえに いきます。",
+      "en": "Tomorrow I will go pick up a friend at the airport."
+    },
+    "related": [
+      "飛行機"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0085",
+    "lesson": 10,
+    "level": "N5",
+    "word": "予約",
+    "kanji": "予約",
+    "reading": "よやく",
+    "meaning": "reservation",
+    "pos": "Noun / する-verb",
+    "collocations": [
+      "ホテルを 予約する"
+    ],
+    "example": {
+      "jp": "りょこうの ホテルを よやくしました。",
+      "furigana": "りょこうの ホテルを よやくしました。",
+      "en": "I reserved a hotel for the trip."
+    },
+    "related": [
+      "予定"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0086",
+    "lesson": 10,
+    "level": "N5",
+    "word": "簡単",
+    "kanji": "簡単",
+    "reading": "かんたん",
+    "meaning": "simple; easy",
+    "pos": "な-Adjective",
+    "collocations": [
+      "簡単な 問題"
+    ],
+    "example": {
+      "jp": "この しゅくだいは とても かんたんでした。",
+      "furigana": "この しゅくだいは とても かんたんでした。",
+      "en": "This homework was very easy."
+    },
+    "related": [
+      "難しい"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0087",
+    "lesson": 11,
+    "level": "N5",
+    "word": "会議",
+    "kanji": "会議",
+    "reading": "かいぎ",
+    "meaning": "meeting",
+    "pos": "Noun",
+    "collocations": [
+      "会議に 出る"
+    ],
+    "example": {
+      "jp": "ごご にじから かいぎが あります。",
+      "furigana": "ごご にじから かいぎが あります。",
+      "en": "There is a meeting from 2 PM."
+    },
+    "related": [
+      "会社"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0088",
+    "lesson": 11,
+    "level": "N5",
+    "word": "趣味",
+    "kanji": "趣味",
+    "reading": "しゅみ",
+    "meaning": "hobby",
+    "pos": "Noun",
+    "collocations": [
+      "趣味が 合う"
+    ],
+    "example": {
+      "jp": "わたしの しゅみは しゃしんを とる ことです。",
+      "furigana": "わたしの しゅみは しゃしんを とる ことです。",
+      "en": "My hobby is taking photos."
+    },
+    "related": [
+      "興味"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0089",
+    "lesson": 11,
+    "level": "N5",
+    "word": "将来",
+    "kanji": "将来",
+    "reading": "しょうらい",
+    "meaning": "future",
+    "pos": "Noun",
+    "collocations": [
+      "将来の 夢"
+    ],
+    "example": {
+      "jp": "しょうらい にほんで はたらきたいです。",
+      "furigana": "しょうらい にほんで はたらきたいです。",
+      "en": "I want to work in Japan in the future."
+    },
+    "related": [
+      "夢"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0090",
+    "lesson": 11,
+    "level": "N5",
+    "word": "文化",
+    "kanji": "文化",
+    "reading": "ぶんか",
+    "meaning": "culture",
+    "pos": "Noun",
+    "collocations": [
+      "日本の 文化"
+    ],
+    "example": {
+      "jp": "にほんの ぶんかに きょうみが あります。",
+      "furigana": "にほんの ぶんかに きょうみが あります。",
+      "en": "I am interested in Japanese culture."
+    },
+    "related": [
+      "歴史"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0091",
+    "lesson": 12,
+    "level": "N5",
+    "word": "切符",
+    "kanji": "切符",
+    "reading": "きっぷ",
+    "meaning": "ticket (train/event)",
+    "pos": "Noun",
+    "collocations": [
+      "切符を 買う"
+    ],
+    "example": {
+      "jp": "えきで でんしゃの きっぷを かいました。",
+      "furigana": "えきで でんしゃの きっぷを かいました。",
+      "en": "I bought a train ticket at the station."
+    },
+    "related": [
+      "駅"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0092",
+    "lesson": 12,
+    "level": "N5",
+    "word": "天気予報",
+    "kanji": "天気予報",
+    "reading": "てんきよほう",
+    "meaning": "weather forecast",
+    "pos": "Noun",
+    "collocations": [
+      "天気予報を 見る"
+    ],
+    "example": {
+      "jp": "てんきよほうによると、あしたは はれです。",
+      "furigana": "てんきよほうによると、あしたは はれです。",
+      "en": "According to the weather forecast, tomorrow will be sunny."
+    },
+    "related": [
+      "天気"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0093",
+    "lesson": 12,
+    "level": "N5",
+    "word": "必要",
+    "kanji": "必要",
+    "reading": "ひつよう",
+    "meaning": "necessary",
+    "pos": "な-Adjective / Noun",
+    "collocations": [
+      "準備が 必要"
+    ],
+    "example": {
+      "jp": "パスポートが ひつようです。",
+      "furigana": "パスポートが ひつようです。",
+      "en": "A passport is necessary."
+    },
+    "related": [
+      "大切"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0094",
+    "lesson": 12,
+    "level": "N5",
+    "word": "熱",
+    "kanji": "熱",
+    "reading": "ねつ",
+    "meaning": "fever; heat",
+    "pos": "Noun",
+    "collocations": [
+      "熱が ある"
+    ],
+    "example": {
+      "jp": "きょうは ねつが あるので、がっこうを やすみます。",
+      "furigana": "きょうは ねつが あるので、がっこうを やすみます。",
+      "en": "I have a fever today, so I'm skipping school."
+    },
+    "related": [
+      "風邪"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0095",
+    "lesson": 13,
+    "level": "N4",
+    "word": "探す",
+    "kanji": "探す",
+    "reading": "さがす",
+    "meaning": "to look for; search",
+    "pos": "う-Verb",
+    "collocations": [
+      "仕事・部屋を 探す"
+    ],
+    "example": {
+      "jp": "しゅうまつに アルバイトを さがす つもりです。",
+      "furigana": "しゅうまつに アルバイトを さがす つもりです。",
+      "en": "I plan to look for a part-time job on the weekend."
+    },
+    "related": [
+      "見つける"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0096",
+    "lesson": 13,
+    "level": "N4",
+    "word": "翻訳",
+    "kanji": "翻訳",
+    "reading": "ほんやく",
+    "meaning": "translation",
+    "pos": "Noun / する-verb",
+    "collocations": [
+      "英語に 翻訳する"
+    ],
+    "example": {
+      "jp": "えいごを にほんごに ほんやくする しごとです。",
+      "furigana": "えいごを にほんごに ほんやくする しごとです。",
+      "en": "It's a job translating English into Japanese."
+    },
+    "related": [
+      "辞書"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0097",
+    "lesson": 13,
+    "level": "N4",
+    "word": "丁寧",
+    "kanji": "丁寧",
+    "reading": "ていねい",
+    "meaning": "polite; careful",
+    "pos": "な-Adjective",
+    "collocations": [
+      "丁寧な 言葉"
+    ],
+    "example": {
+      "jp": "あの てんいんさんは いつも ていねいです。",
+      "furigana": "あの てんいんさんは いつも ていねいです。",
+      "en": "That shop clerk is always polite."
+    },
+    "related": [
+      "親切"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0098",
+    "lesson": 13,
+    "level": "N4",
+    "word": "確か",
+    "kanji": "確か",
+    "reading": "たしか",
+    "meaning": "if I remember correctly; certain",
+    "pos": "Adverb / な-Adj",
+    "collocations": [
+      "確か 三時だった"
+    ],
+    "example": {
+      "jp": "たしか あしたは しけんが あったはずです。",
+      "furigana": "たしか あしたは しけんが あったはずです。",
+      "en": "If I recall correctly, there's supposed to be a test tomorrow."
+    },
+    "related": [
+      "多分"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0099",
+    "lesson": 14,
+    "level": "N4",
+    "word": "指輪",
+    "kanji": "指輪",
+    "reading": "ゆびわ",
+    "meaning": "ring",
+    "pos": "Noun",
+    "collocations": [
+      "指輪を 贈る"
+    ],
+    "example": {
+      "jp": "ははに きれいな ゆびわを もらいました。",
+      "furigana": "ははに きれいな ゆびわを もらいました。",
+      "en": "I received a pretty ring from my mother."
+    },
+    "related": [
+      "プレゼント"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0100",
+    "lesson": 14,
+    "level": "N4",
+    "word": "機会",
+    "kanji": "機会",
+    "reading": "きかい",
+    "meaning": "chance; opportunity",
+    "pos": "Noun",
+    "collocations": [
+      "いい 機会"
+    ],
+    "example": {
+      "jp": "こんども にほんへ いく きかいが ほしいです。",
+      "furigana": "こんども にほんへ いく きかいが ほしいです。",
+      "en": "I want a chance to go to Japan again."
+    },
+    "related": [
+      "経験"
+    ],
+    "confusedWith": [
+      {
+        "word": "機械",
+        "note": "machine (same reading!)"
+      }
+    ]
+  },
+  {
+    "id": "v-0101",
+    "lesson": 14,
+    "level": "N4",
+    "word": "急",
+    "kanji": "急",
+    "reading": "きゅう",
+    "meaning": "sudden; urgent",
+    "pos": "な-Adjective",
+    "collocations": [
+      "急な 用事"
+    ],
+    "example": {
+      "jp": "きゅうな ようじが できて いけなくなりました。",
+      "furigana": "きゅうな ようじが できて いけなくなりました。",
+      "en": "An urgent errand came up and I couldn't go."
+    },
+    "related": [
+      "急ぐ"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0102",
+    "lesson": 14,
+    "level": "N4",
+    "word": "ちょうど",
+    "kanji": null,
+    "reading": "ちょうど",
+    "meaning": "just; exactly",
+    "pos": "Adverb",
+    "collocations": [
+      "ちょうど いい"
+    ],
+    "example": {
+      "jp": "この サイズが ちょうど いいです。",
+      "furigana": "この サイズが ちょうど いいです。",
+      "en": "This size is just right."
+    },
+    "related": [
+      "ぴったり"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0103",
+    "lesson": 15,
+    "level": "N4",
+    "word": "案内する",
+    "kanji": "案内する",
+    "reading": "あんないする",
+    "meaning": "to guide; show around",
+    "pos": "する-Verb",
+    "collocations": [
+      "町を 案内する"
+    ],
+    "example": {
+      "jp": "ともだちに きょうとを あんないしてもらいました。",
+      "furigana": "ともだちに きょうとを あんないしてもらいました。",
+      "en": "I had my friend show me around Kyoto."
+    },
+    "related": [
+      "地図"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0104",
+    "lesson": 15,
+    "level": "N4",
+    "word": "計画",
+    "kanji": "計画",
+    "reading": "けいかく",
+    "meaning": "plan; schedule",
+    "pos": "Noun / する-verb",
+    "collocations": [
+      "旅行の 計画"
+    ],
+    "example": {
+      "jp": "なつやすみの けいかくを たてています。",
+      "furigana": "なつやすみの けいかくを たてています。",
+      "en": "I am making a plan for summer vacation."
+    },
+    "related": [
+      "予定"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0105",
+    "lesson": 15,
+    "level": "N4",
+    "word": "試合",
+    "kanji": "試合",
+    "reading": "しあい",
+    "meaning": "match; game",
+    "pos": "Noun",
+    "collocations": [
+      "試合に 勝つ/負ける"
+    ],
+    "example": {
+      "jp": "あした サッカーの しあいが あります。",
+      "furigana": "あした サッカーの しあいが あります。",
+      "en": "There is a soccer match tomorrow."
+    },
+    "related": [
+      "運動"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0106",
+    "lesson": 15,
+    "level": "N4",
+    "word": "地震",
+    "kanji": "地震",
+    "reading": "じしん",
+    "meaning": "earthquake",
+    "pos": "Noun",
+    "collocations": [
+      "地震が 起きる"
+    ],
+    "example": {
+      "jp": "きのうの よる、ちいさい じしんが ありました。",
+      "furigana": "きのうの よる、ちいさい じしんが ありました。",
+      "en": "There was a small earthquake last night."
+    },
+    "related": [
+      "台風"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0107",
+    "lesson": 16,
+    "level": "N4",
+    "word": "警察",
+    "kanji": "警察",
+    "reading": "けいさつ",
+    "meaning": "police",
+    "pos": "Noun",
+    "collocations": [
+      "警察に 届ける"
+    ],
+    "example": {
+      "jp": "さいふを なくしたので、けいさつへ いきました。",
+      "furigana": "さいふを なくしたので、けいさつへ いきました。",
+      "en": "I lost my wallet, so I went to the police."
+    },
+    "related": [
+      "安全"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0108",
+    "lesson": 16,
+    "level": "N4",
+    "word": "間違える",
+    "kanji": "間違える",
+    "reading": "まちがえる",
+    "meaning": "to make a mistake",
+    "pos": "る-Verb",
+    "collocations": [
+      "道を 間違える"
+    ],
+    "example": {
+      "jp": "でんしゃの じかんを まちがえてしまいました。",
+      "furigana": "でんしゃの じかんを まちがえてしまいました。",
+      "en": "I accidentally got the train time wrong."
+    },
+    "related": [
+      "失敗する"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0109",
+    "lesson": 16,
+    "level": "N4",
+    "word": "直す",
+    "kanji": "直す",
+    "reading": "なおす",
+    "meaning": "to fix; repair",
+    "pos": "う-Verb",
+    "collocations": [
+      "パソコンを 直す"
+    ],
+    "example": {
+      "jp": "あにが こわれた いすを なおしてくれました。",
+      "furigana": "あにが こわれた いすを なおしてくれました。",
+      "en": "My older brother fixed the broken chair for me."
+    },
+    "related": [
+      "壊れる"
+    ],
+    "confusedWith": [
+      {
+        "word": "治る",
+        "note": "to recover from illness"
+      }
+    ]
+  },
+  {
+    "id": "v-0110",
+    "lesson": 16,
+    "level": "N4",
+    "word": "貸す",
+    "kanji": "貸す",
+    "reading": "かす",
+    "meaning": "to lend",
+    "pos": "う-Verb",
+    "collocations": [
+      "かさを 貸す"
+    ],
+    "example": {
+      "jp": "わすれたので、ペンを かしていただけませんか。",
+      "furigana": "わすれたので、ペンを かしていただけませんか。",
+      "en": "I forgot mine, so could you lend me a pen?"
+    },
+    "related": [
+      "借りる"
+    ],
+    "confusedWith": [
+      {
+        "word": "借りる",
+        "note": "to borrow (opposite)"
+      }
+    ]
+  },
+  {
+    "id": "v-0111",
+    "lesson": 17,
+    "level": "N4",
+    "word": "理由",
+    "kanji": "理由",
+    "reading": "りゆう",
+    "meaning": "reason",
+    "pos": "Noun",
+    "collocations": [
+      "遅れた 理由",
+      "理由を 聞く"
+    ],
+    "example": {
+      "jp": "おくれた りゆうを せんせいに せつめいしました。",
+      "furigana": "おくれた りゆうを せんせいに せつめいしました。",
+      "en": "I explained the reason I was late to the teacher."
+    },
+    "related": [
+      "原因"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0112",
+    "lesson": 17,
+    "level": "N4",
+    "word": "うそ",
+    "kanji": null,
+    "reading": "うそ",
+    "meaning": "lie",
+    "pos": "Noun",
+    "collocations": [
+      "うそを つく"
+    ],
+    "example": {
+      "jp": "そんな うそを ついてはいけません。",
+      "furigana": "そんな うそを ついてはいけません。",
+      "en": "You must not tell such a lie."
+    },
+    "related": [
+      "本当"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0113",
+    "lesson": 17,
+    "level": "N4",
+    "word": "込む",
+    "kanji": "込む",
+    "reading": "こむ",
+    "meaning": "to be crowded",
+    "pos": "う-Verb",
+    "collocations": [
+      "電車が 込む"
+    ],
+    "example": {
+      "jp": "あさの でんしゃは とても こんでいます。",
+      "furigana": "あさの でんしゃは とても こんでいます。",
+      "en": "Morning trains are very crowded."
+    },
+    "related": [
+      "すく"
+    ],
+    "confusedWith": [
+      {
+        "word": "すく",
+        "note": "to become empty/less crowded"
+      }
+    ]
+  },
+  {
+    "id": "v-0114",
+    "lesson": 17,
+    "level": "N4",
+    "word": "決める",
+    "kanji": "決める",
+    "reading": "きめる",
+    "meaning": "to decide (transitive)",
+    "pos": "る-Verb",
+    "collocations": [
+      "時間を 決める"
+    ],
+    "example": {
+      "jp": "りょこうの ひを もう きめましたか。",
+      "furigana": "りょこうの ひを もう きめましたか。",
+      "en": "Have you already decided the date of the trip?"
+    },
+    "related": [
+      "決まる"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0115",
+    "lesson": 18,
+    "level": "N4",
+    "word": "閉まる",
+    "kanji": "閉まる",
+    "reading": "しまる",
+    "meaning": "to close (intransitive)",
+    "pos": "う-Verb",
+    "collocations": [
+      "ドアが 閉まる"
+    ],
+    "example": {
+      "jp": "ろくじに なると、みせの ドアが しまります。",
+      "furigana": "ろくじに なると、みせの ドアが しまります。",
+      "en": "At 6 o'clock, the shop door closes."
+    },
+    "related": [
+      "閉める",
+      "開く"
+    ],
+    "confusedWith": [
+      {
+        "word": "閉める",
+        "note": "transitive: to close something"
+      }
+    ]
+  },
+  {
+    "id": "v-0116",
+    "lesson": 18,
+    "level": "N4",
+    "word": "落とす",
+    "kanji": "落とす",
+    "reading": "おとす",
+    "meaning": "to drop (transitive)",
+    "pos": "う-Verb",
+    "collocations": [
+      "財布を 落とす"
+    ],
+    "example": {
+      "jp": "えきで きっぷを おとしてしまいました。",
+      "furigana": "えきで きっぷを おとしてしまいました。",
+      "en": "I dropped my ticket at the station."
+    },
+    "related": [
+      "落ちる"
+    ],
+    "confusedWith": [
+      {
+        "word": "落ちる",
+        "note": "intransitive: to fall"
+      }
+    ]
+  },
+  {
+    "id": "v-0117",
+    "lesson": 18,
+    "level": "N4",
+    "word": "壊れる",
+    "kanji": "壊れる",
+    "reading": "こわれる",
+    "meaning": "to break (intransitive)",
+    "pos": "る-Verb",
+    "collocations": [
+      "パソコンが 壊れる"
+    ],
+    "example": {
+      "jp": "きゅうに ケータイが こわれてしまいました。",
+      "furigana": "きゅうに ケータイが こわれてしまいました。",
+      "en": "My phone suddenly broke."
+    },
+    "related": [
+      "壊す",
+      "直す"
+    ],
+    "confusedWith": [
+      {
+        "word": "壊す",
+        "note": "transitive: to break something"
+      }
+    ]
+  },
+  {
+    "id": "v-0118",
+    "lesson": 18,
+    "level": "N4",
+    "word": "見つかる",
+    "kanji": "見つかる",
+    "reading": "みつかる",
+    "meaning": "to be found (intransitive)",
+    "pos": "う-Verb",
+    "collocations": [
+      "鍵が 見つかる"
+    ],
+    "example": {
+      "jp": "なくした かぎが ようやく みつかりました。",
+      "furigana": "なくした かぎが ようやく みつかりました。",
+      "en": "The lost key was finally found."
+    },
+    "related": [
+      "見つける"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0119",
+    "lesson": 19,
+    "level": "N4",
+    "word": "社長",
+    "kanji": "社長",
+    "reading": "しゃちょう",
+    "meaning": "company president",
+    "pos": "Noun",
+    "collocations": [
+      "社長に 報告する"
+    ],
+    "example": {
+      "jp": "しゃちょうは いま かいぎに いらっしゃいます。",
+      "furigana": "しゃちょうは いま かいぎに いらっしゃいます。",
+      "en": "The president is currently in a meeting."
+    },
+    "related": [
+      "部長"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0120",
+    "lesson": 19,
+    "level": "N4",
+    "word": "招待する",
+    "kanji": "招待する",
+    "reading": "しょうたいする",
+    "meaning": "to invite",
+    "pos": "する-Verb",
+    "collocations": [
+      "パーティーに 招待する"
+    ],
+    "example": {
+      "jp": "ともだちを けっこんしきに しょうたいしました。",
+      "furigana": "ともだちを けっこんしきに しょうたいしました。",
+      "en": "I invited a friend to the wedding."
+    },
+    "related": [
+      "お礼"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0121",
+    "lesson": 19,
+    "level": "N4",
+    "word": "急用",
+    "kanji": "急用",
+    "reading": "きゅうよう",
+    "meaning": "urgent business",
+    "pos": "Noun",
+    "collocations": [
+      "急用が できる"
+    ],
+    "example": {
+      "jp": "きゅうようで おくれてしまい、すみません。",
+      "furigana": "きゅうようで おくれてしまい、すみません。",
+      "en": "I'm sorry for being late due to urgent business."
+    },
+    "related": [
+      "予定"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0122",
+    "lesson": 19,
+    "level": "N4",
+    "word": "安心する",
+    "kanji": "安心する",
+    "reading": "あんしんする",
+    "meaning": "to feel relieved",
+    "pos": "する-Verb",
+    "collocations": [
+      "それを 聞いて 安心する"
+    ],
+    "example": {
+      "jp": "ぶじに ついたと きいて、あんしんしました。",
+      "furigana": "ぶじに ついたと きいて、あんしんしました。",
+      "en": "I was relieved to hear you arrived safely."
+    },
+    "related": [
+      "心配する"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0123",
+    "lesson": 20,
+    "level": "N4",
+    "word": "連絡する",
+    "kanji": "連絡する",
+    "reading": "れんらくする",
+    "meaning": "to contact",
+    "pos": "する-Verb",
+    "collocations": [
+      "後で 連絡する"
+    ],
+    "example": {
+      "jp": "とうちゃくしたら、すぐに れんらくします。",
+      "furigana": "とうちゃくしたら、すぐに れんらくします。",
+      "en": "I'll contact you right after I arrive."
+    },
+    "related": [
+      "電話"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0124",
+    "lesson": 20,
+    "level": "N4",
+    "word": "返品",
+    "kanji": "返品",
+    "reading": "へんぴん",
+    "meaning": "returning merchandise",
+    "pos": "Noun / する-verb",
+    "collocations": [
+      "返品を お願いする"
+    ],
+    "example": {
+      "jp": "サイズが あわないので、へんぴんしたいです。",
+      "furigana": "サイズが あわないので、へんぴんしたいです。",
+      "en": "The size doesn't fit, so I'd like to return it."
+    },
+    "related": [
+      "交換する"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0125",
+    "lesson": 20,
+    "level": "N4",
+    "word": "住所",
+    "kanji": "住所",
+    "reading": "じゅうしょ",
+    "meaning": "address",
+    "pos": "Noun",
+    "collocations": [
+      "住所を 書く"
+    ],
+    "example": {
+      "jp": "ここに おなまえと じゅうしょを おねがいします。",
+      "furigana": "ここに おなまえと じゅうしょを おねがいします。",
+      "en": "Please write your name and address here."
+    },
+    "related": [
+      "名前"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0126",
+    "lesson": 20,
+    "level": "N4",
+    "word": "特別",
+    "kanji": "特別",
+    "reading": "とくべつ",
+    "meaning": "special",
+    "pos": "な-Adjective",
+    "collocations": [
+      "特別な 日"
+    ],
+    "example": {
+      "jp": "きょうは とくべつな りょうりを つくりました。",
+      "furigana": "きょうは とくべつな りょうりを つくりました。",
+      "en": "Today I made a special dish."
+    },
+    "related": [
+      "普通"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0127",
+    "lesson": 21,
+    "level": "N4",
+    "word": "警察署",
+    "kanji": "警察署",
+    "reading": "けいさつしょ",
+    "meaning": "police station",
+    "pos": "Noun",
+    "collocations": [
+      "警察署へ 行く"
+    ],
+    "example": {
+      "jp": "すぐ けいさつしょに れんらくしました。",
+      "furigana": "すぐ けいさつしょに れんらくしました。",
+      "en": "I contacted the police station immediately."
+    },
+    "related": [
+      "警察"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0128",
+    "lesson": 21,
+    "level": "N4",
+    "word": "踏む",
+    "kanji": "踏む",
+    "reading": "ふむ",
+    "meaning": "to step on",
+    "pos": "う-Verb",
+    "collocations": [
+      "足を 踏む"
+    ],
+    "example": {
+      "jp": "でんしゃで ひとに あしを ふまれました。",
+      "furigana": "でんしゃで ひとに あしを ふまれました。",
+      "en": "Someone stepped on my foot on the train."
+    },
+    "related": [
+      "触る"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0129",
+    "lesson": 21,
+    "level": "N4",
+    "word": "褒める",
+    "kanji": "褒める",
+    "reading": "ほめる",
+    "meaning": "to praise",
+    "pos": "る-Verb",
+    "collocations": [
+      "先生に 褒められる"
+    ],
+    "example": {
+      "jp": "にほんごが じょうずだと ほめられました。",
+      "furigana": "にほんごが じょうずだと ほめられました。",
+      "en": "I was praised for being good at Japanese."
+    },
+    "related": [
+      "叱る"
+    ],
+    "confusedWith": [
+      {
+        "word": "叱る",
+        "note": "to scold (opposite)"
+      }
+    ]
+  },
+  {
+    "id": "v-0130",
+    "lesson": 21,
+    "level": "N4",
+    "word": "飾る",
+    "kanji": "飾る",
+    "reading": "かざる",
+    "meaning": "to decorate; display",
+    "pos": "う-Verb",
+    "collocations": [
+      "花を 飾る"
+    ],
+    "example": {
+      "jp": "げんかんに しゃしんが かざってあります。",
+      "furigana": "げんかんに しゃしんが かざってあります。",
+      "en": "A photo is displayed at the entrance."
+    },
+    "related": [
+      "準備"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0131",
+    "lesson": 22,
+    "level": "N4",
+    "word": "賛成する",
+    "kanji": "賛成する",
+    "reading": "さんせいする",
+    "meaning": "to agree; approve",
+    "pos": "する-Verb",
+    "collocations": [
+      "意見に 賛成する"
+    ],
+    "example": {
+      "jp": "その けいかくに さんせいします。",
+      "furigana": "その けいかくに さんせいします。",
+      "en": "I agree with that plan."
+    },
+    "related": [
+      "反対する"
+    ],
+    "confusedWith": [
+      {
+        "word": "反対する",
+        "note": "to disagree/oppose (antonym)"
+      }
+    ]
+  },
+  {
+    "id": "v-0132",
+    "lesson": 22,
+    "level": "N4",
+    "word": "反対する",
+    "kanji": "反対する",
+    "reading": "はんたいする",
+    "meaning": "to oppose; object",
+    "pos": "する-Verb",
+    "collocations": [
+      "提案に 反対する"
+    ],
+    "example": {
+      "jp": "ちちは りゅうがくに はんたいしませんでした。",
+      "furigana": "ちちは りゅうがくに はんたいしませんでした。",
+      "en": "My father didn't oppose studying abroad."
+    },
+    "related": [
+      "賛成する"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0133",
+    "lesson": 22,
+    "level": "N4",
+    "word": "翻訳家",
+    "kanji": "翻訳家",
+    "reading": "ほんやくか",
+    "meaning": "translator",
+    "pos": "Noun",
+    "collocations": [
+      "翻訳家に なる"
+    ],
+    "example": {
+      "jp": "しょうらい ほんやくかに なりたいです。",
+      "furigana": "しょうらい ほんやくかに なりたいです。",
+      "en": "I want to become a translator in the future."
+    },
+    "related": [
+      "翻訳"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0134",
+    "lesson": 22,
+    "level": "N4",
+    "word": "受験",
+    "kanji": "受験",
+    "reading": "じゅけん",
+    "meaning": "taking an entrance exam",
+    "pos": "Noun / する-verb",
+    "collocations": [
+      "大学を 受験する"
+    ],
+    "example": {
+      "jp": "らいげつ にほんの だいがくを じゅけんします。",
+      "furigana": "らいげつ にほんの だいがくを じゅけんします。",
+      "en": "Next month I'm taking an entrance exam for a Japanese university."
+    },
+    "related": [
+      "試験"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0135",
+    "lesson": 23,
+    "level": "N4",
+    "word": "別れる",
+    "kanji": "別れる",
+    "reading": "わかれる",
+    "meaning": "to part ways; break up",
+    "pos": "る-Verb",
+    "collocations": [
+      "友だちと 別れる"
+    ],
+    "example": {
+      "jp": "えきで ともだちと わかれました。",
+      "furigana": "えきで ともだちと わかれました。",
+      "en": "I parted ways with my friend at the station."
+    },
+    "related": [
+      "会う"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0136",
+    "lesson": 23,
+    "level": "N4",
+    "word": "習慣化",
+    "kanji": "習慣化",
+    "reading": "しゅうかんか",
+    "meaning": "making into a habit",
+    "pos": "Noun / する-verb",
+    "collocations": [
+      "勉強を 習慣化する"
+    ],
+    "example": {
+      "jp": "まいにち よむ ことを しゅうかんかしています。",
+      "furigana": "まいにち よむ ことを しゅうかんかしています。",
+      "en": "I'm making reading every day into a habit."
+    },
+    "related": [
+      "習慣"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0137",
+    "lesson": 23,
+    "level": "N4",
+    "word": "目標",
+    "kanji": "目標",
+    "reading": "もくひょう",
+    "meaning": "goal; target",
+    "pos": "Noun",
+    "collocations": [
+      "目標を 決める"
+    ],
+    "example": {
+      "jp": "JLPT N4 ごうかくが わたしの もくひょうです。",
+      "furigana": "JLPT N4 ごうかくが わたしの もくひょうです。",
+      "en": "Passing JLPT N4 is my goal."
+    },
+    "related": [
+      "予定"
+    ],
+    "confusedWith": []
+  },
+  {
+    "id": "v-0138",
+    "lesson": 23,
+    "level": "N4",
+    "word": "合格する",
+    "kanji": "合格する",
+    "reading": "ごうかくする",
+    "meaning": "to pass (an exam)",
+    "pos": "する-Verb",
+    "collocations": [
+      "試験に 合格する"
+    ],
+    "example": {
+      "jp": "いっしょうけんめい べんきょうして、しけんに ごうかくしました。",
+      "furigana": "いっしょうけんめい べんきょうして、しけんに ごうかくしました。",
+      "en": "I studied hard and passed the exam."
+    },
+    "related": [
+      "失敗する"
+    ],
+    "confusedWith": []
+  }
+]
