@@ -1,6 +1,6 @@
 # NihongoOS — Free JLPT N4 Study Command Center
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/srushtichordia-hash/jlpt-n4-2027-dashboard)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/srushtichordia-hash/nihongo-os)
 
 > **Live Vercel Deployment:** https://nihongo-chi-two.vercel.app/
 
