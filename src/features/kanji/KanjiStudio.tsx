@@ -160,6 +160,16 @@ export function KanjiStudio({
 
   if (!active) return null;
 
+  const speakReading = (raw: string) => {
+    const clean = raw.replace(/[()-]/g, '').trim();
+    if (!clean) return;
+    if (!speakJapanese(clean)) {
+      onToast('Speech synthesis unavailable in this browser.');
+    }
+  };
+
+  const primaryReading = active.kunyomi[0] || active.onyomi[0] || active.char;
+
   const queueKanji = async (k: KanjiItem) => {
     if (queuedIds.has(k.id)) {
       onToast(`${k.char} is already in FSRS.`);
@@ -288,13 +298,54 @@ export function KanjiStudio({
               <div className="text-xs font-semibold" style={{ color: 'var(--muted)' }}>
                 Lesson {active.lesson} · {active.level} · {active.strokes} strokes · Radical: {active.radical}
               </div>
-              <h2 className="text-lg font-extrabold mt-0.5">{active.meanings.join(', ')}</h2>
-              <div className="text-xs mt-1 space-x-3">
-                <span>
-                  <strong>On&apos;yomi:</strong> {active.onyomi.join('・') || '—'}
+              <div className="flex flex-wrap items-center gap-2 mt-0.5">
+                <h2 className="text-lg font-extrabold">{active.meanings.join(', ')}</h2>
+                <button
+                  type="button"
+                  onClick={() => speakReading(primaryReading)}
+                  className="px-2 py-0.5 rounded-lg text-[11px] font-semibold cursor-pointer flex items-center gap-1"
+                  style={{ backgroundColor: 'var(--primary-soft)', color: 'var(--primary)' }}
+                  title="Pronounce kanji reading"
+                >
+                  <Volume2 className="w-3.5 h-3.5" /> Pronounce
+                </button>
+              </div>
+              <div className="text-xs mt-1.5 flex flex-wrap items-center gap-2">
+                <span className="flex flex-wrap items-center gap-1">
+                  <strong>On&apos;yomi:</strong>
+                  {active.onyomi.length > 0 ? (
+                    active.onyomi.map((r) => (
+                      <button
+                        key={`on-${r}`}
+                        type="button"
+                        onClick={() => speakReading(r)}
+                        className="subcard-surface px-1.5 py-0.5 text-[11px] cursor-pointer hover:border-[var(--primary)] inline-flex items-center gap-1"
+                        title={`Pronounce ${r}`}
+                      >
+                        <Volume2 className="w-2.5 h-2.5" style={{ color: 'var(--primary)' }} /> {r}
+                      </button>
+                    ))
+                  ) : (
+                    '—'
+                  )}
                 </span>
-                <span>
-                  <strong>Kun&apos;yomi:</strong> {active.kunyomi.join('・') || '—'}
+                <span className="flex flex-wrap items-center gap-1">
+                  <strong>Kun&apos;yomi:</strong>
+                  {active.kunyomi.length > 0 ? (
+                    active.kunyomi.map((r) => (
+                      <button
+                        key={`kun-${r}`}
+                        type="button"
+                        onClick={() => speakReading(r)}
+                        className="subcard-surface px-1.5 py-0.5 text-[11px] cursor-pointer hover:border-[var(--primary)] inline-flex items-center gap-1"
+                        title={`Pronounce ${r}`}
+                      >
+                        <Volume2 className="w-2.5 h-2.5" style={{ color: 'var(--primary)' }} /> {r}
+                      </button>
+                    ))
+                  ) : (
+                    '—'
+                  )}
                 </span>
               </div>
               {parsedSvg && (
@@ -347,7 +398,16 @@ export function KanjiStudio({
             </div>
             {active.compounds.map((c, i) => (
               <div key={i} className="text-xs flex items-center justify-between gap-2">
-                <span>
+                <span className="flex items-center gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() => speakReading(c.reading)}
+                    className="p-1 rounded cursor-pointer"
+                    style={{ backgroundColor: 'var(--primary-soft)', color: 'var(--primary)' }}
+                    aria-label={`Pronounce ${c.word}`}
+                  >
+                    <Volume2 className="w-3 h-3" />
+                  </button>
                   <strong>{c.word}</strong> ({c.reading})
                 </span>
                 <span style={{ color: 'var(--muted)' }}>{c.meaning}</span>
