@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root {
+  --bg: #F7F4EE;
+  --surface: #FFFDF9;
+  --surface-2: #EFEAE0;
+  --border: #DFD8CC;
+  --text: #1C1917;
+  --muted: #5C554E;
+  --primary: #1E3A5F;
+  --primary-hover: #162C49;
+  --primary-soft: rgba(30, 58, 95, 0.10);
+  --primary-fg: #FFFDF9;
+  --accent-2: #C23B2B;
+  --accent-2-soft: rgba(194, 59, 43, 0.10);
+  --accent-2-fg: #FFFDF9;
+  --success: #2E6B47;
+  --success-soft: rgba(46, 107, 71, 0.11);
+  --warning: #9A5B13;
+  --warning-soft: rgba(154, 91, 19, 0.11);
+  --error: #B42318;
+  --error-soft: rgba(180, 35, 24, 0.10);
+  --p1-bg: rgba(30, 58, 95, 0.11);
+  --p1-bd: rgba(30, 58, 95, 0.40);
+  --p2-bg: rgba(46, 107, 71, 0.11);
+  --p2-bd: rgba(46, 107, 71, 0.40);
+  --p3-bg: rgba(194, 59, 43, 0.11);
+  --p3-bd: rgba(194, 59, 43, 0.40);
+}
+
+[data-theme="dark"] {
+  --bg: #121417;
+  --surface: #1A1D22;
+  --surface-2: #23272E;
+  --border: #2F353F;
+  --text: #F2EFE9;
+  --muted: #A39E93;
+  --primary: #6B9AD0;
+  --primary-hover: #82ADE0;
+  --primary-soft: rgba(107, 154, 208, 0.15);
+  --primary-fg: #0E1115;
+  --accent-2: #E06C5A;
+  --accent-2-soft: rgba(224, 108, 90, 0.15);
+  --accent-2-fg: #0E1115;
+  --success: #5BB982;
+  --success-soft: rgba(91, 185, 130, 0.15);
+  --warning: #E5A94C;
+  --warning-soft: rgba(229, 169, 76, 0.15);
+  --error: #F07167;
+  --error-soft: rgba(240, 113, 103, 0.15);
+  --p1-bg: rgba(107, 154, 208, 0.16);
+  --p1-bd: rgba(107, 154, 208, 0.45);
+  --p2-bg: rgba(91, 185, 130, 0.16);
+  --p2-bd: rgba(91, 185, 130, 0.45);
+  --p3-bg: rgba(224, 108, 90, 0.16);
+  --p3-bd: rgba(224, 108, 90, 0.45);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Plus Jakarta Sans', 'Inter', 'Noto Sans JP', system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+}
+
+.font-kanji {
+  font-family: 'Shippori Mincho', 'Noto Serif JP', 'Noto Sans JP', serif;
+}
+
+.card-surface {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+}
+
+.subcard-surface {
+  background-color: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+}
